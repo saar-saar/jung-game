@@ -100,7 +100,7 @@ Read on 24 December 2026. This is our own reading, not legal advice.
 What that comes to here:
 
 - Every quotation stands in a paragraph that discusses it, in quotation marks, with author, title and place one click away.
-- None is longer than 40 words. Together they are 1742 of the 18,082 words on the pages, about one in ten. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
+- None is longer than 40 words. Together they are 1759 of the 18,406 words on the pages, about one in ten. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
 - *Psychology and Religion* (1938) and *The Integration of the Personality* (1939) are quoted from scans that libraries put on the Internet Archive. The first is marked there as in the public domain, the second carries no such mark. We treat both as protected.
 - Only published texts are quoted. The *Red Book* is quoted only by way of articles that quote it.
 

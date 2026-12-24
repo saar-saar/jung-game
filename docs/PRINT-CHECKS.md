@@ -43,7 +43,7 @@ Of the 84 entries, one rests on abstracts alone: Emma Jung’s desk. The others 
 |---|---|---|
 | Gledhill 2024 (free, but the site asks for a check that you are human), Gledhill 2025 | A house without a telephone, Latin and Greek, Whose book is this? | The most useful gap to close. The order in which the parts were built, with years; what exactly the memoir gets wrong; which stone he calls the Philemon Stone. The game now gives the memoir’s own years, as the memoir’s, and two places where they don’t fit. |
 | Sherry 2010 | A house without a telephone, Latin and Greek | |
-| *Memories, Dreams, Reflections* | A house without a telephone, Latin and Greek | Read on paper: pp. 114–118, 256–263 and 267–271 of the 2019 edition. Page 272 has the Latin on the side of the stone that faces the lake. |
+| *Memories, Dreams, Reflections* | A house without a telephone, Latin and Greek, Whose skulls?, Two deckchairs, “Not bad”, What are dreams for? | Read on paper: pp. 114–118, 158–161, 187–194, 256–263 and 267–271 of the 2019 edition. Other editions have other page numbers: the house dream is on pp. 190–192 here, and on pp. 158–161 in the one that Saban and Lu cite. He doesn’t say why he named his wife and his sister-in-law. Page 272 has the Latin on the side of the stone that faces the lake. |
 | Sengupta 2013/2025 | A house without a telephone | Whether Jung had been to India before 1937–38, or had seen Indian houses elsewhere |
 | Turner and Yang 2021 | A stone in Chinese | Where the stone stands or stood, how the characters read |
 | Zhu 2009, Lopes da Silveira 2025 | The book that stopped a book, Fifteen years, and not a word | |
@@ -78,7 +78,6 @@ Of the 84 entries, one rests on abstracts alone: Emma Jung’s desk. The others 
 | Huskinson 2012 | Upside down | Jung’s passage of 1934 in his own words, and how the rooms came to be swapped |
 | Domino 1976 | What are dreams for? | How strong the connections were |
 | Roesler 2020 | What are dreams for? (further reading) | |
-| *Memories, Dreams, Reflections*, pp. 190–194 in the Collins edition of 2019 that we use (pp. 158–161 in the edition that Saban cites) | Whose skulls? | The scene in full. We have it only in the pieces that Saban, Jones and Lu quote. Why those two women, whether he says more about his marriage there, and how Freud took the answer. |
 | Schellinski 2019 | Whose skulls? | What she bases the two dead children on |
 | Breuer 1895, p. 199 | The house was already there | The words were read; the page number is illegible in the text of the scan and was counted from the pages around it. |
 
@@ -115,8 +114,7 @@ We did not open the book itself, only the article that quotes it. The game names
 |---|---|
 | *Memories, Dreams, Reflections* (the haunted house) | Owens’s introduction to the Seven Sermons |
 | The Red Book (“Your Hell …”) | Shamdasani 2021, p. 170 |
-| *Memories, Dreams, Reflections* (the house, its meaning) | Lu 2012, pp. 6–7 |
-| *Memories, Dreams, Reflections* (Freud’s authority, the skulls); Winnicott’s review of it | Saban 2019, pp. 91, 95 and 101 |
+| Winnicott’s review of *Memories, Dreams, Reflections* | Saban 2019, p. 101 |
 | Jung on dreams, 1934 (§ 330) and 1961 (§ 507) | Zhu 2013, sections 3 and 4 |
 | The 1925 seminar on the house, and on the mind as a room above a cellar; Bennet’s talks with Jung; Homans on Freud’s authority; Noll on Jaffé | Jones 2007, working paper, pp. 9–11, 13 and 15 |
 | The 1925 seminar | Schaller 2019, p. 11; Shamdasani 2021, p. 169 |

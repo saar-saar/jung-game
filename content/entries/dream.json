@@ -33,15 +33,15 @@
     "body": [
       {
         "text": "Jung dreamt that he was in a house he didn’t know, and that it was his. Upstairs was a salon with rococo furniture and old paintings on the walls. “Not bad”, he thought. Then it struck him that he had no idea what it looked like downstairs.",
-        "cites": [{ "s": "lu2012", "at": "pp. 6–7" }]
+        "cites": [{ "s": "lu2012", "at": "pp. 6–7" }, { "s": "mdr1963", "at": "p. 190" }]
       },
       {
         "text": "The ground floor was medieval, with a floor of red brick, and rather dark. Behind a heavy door a stone stairway led to a vaulted cellar. He saw from the bricks in the walls that it was Roman. One of the slabs in the floor had a ring in it. He pulled, climbed down again, and stood in “a low cave cut into the rock”. In the dust lay bones, broken pots and two skulls. “Then I awoke”.",
-        "cites": [{ "s": "lu2012", "at": "pp. 6–7" }]
+        "cites": [{ "s": "lu2012", "at": "pp. 6–7" }, { "s": "mdr1963", "at": "pp. 190–191" }]
       },
       {
         "text": "This is how he tells it in the memoir, the last version and the most complete. He dreamt it in 1909, on the way back from America with Freud, and told it to him at once. To Jung the house was a picture of the mind, with the salon for consciousness and the rest underneath. “The deeper I went, the more alien and the darker the scene became.”",
-        "cites": [{ "s": "lu2012", "at": "pp. 6–7" }, { "s": "jones2007", "at": "pp. 6 and 8" }]
+        "cites": [{ "s": "lu2012", "at": "pp. 6–7" }, { "s": "mdr1963", "at": "p. 192" }, { "s": "jones2007", "at": "pp. 6 and 8" }]
       }
     ],
     "question": "What is on the lowest floor you have ever been to in a dream?",
@@ -62,8 +62,8 @@
         "cites": [{ "s": "freud1914", "at": "pp. 22–23" }]
       },
       {
-        "text": "On that journey they told each other their dreams. Once, by Jung’s account, he couldn’t make anything of a dream of Freud’s without knowing more about his private life. Freud gave him a suspicious look: “But I cannot risk my authority!” At that moment he lost it altogether, says Jung, and the end of the friendship was already in that sentence.",
-        "cites": [{ "s": "saban2019", "at": "p. 91" }]
+        "text": "On that journey they told each other their dreams, every day. Once, by Jung’s account, he had explained a dream of Freud’s as well as he could, and added that he could do more if he knew something about his private life. Freud gave him a suspicious look: “But I cannot risk my authority!” “At that moment he lost it altogether”, says Jung, and the end of the friendship was already in that sentence. What Freud had dreamt he keeps to himself. He doesn’t think it would be right to tell.",
+        "cites": [{ "s": "mdr1963", "at": "pp. 189–190" }, { "s": "saban2019", "at": "p. 91" }]
       },
       {
         "text": "This comes from a memoir made some fifty years later, and we have found no second witness. But the same word turns up with Freud. In 1914 he wrote that Jung was “incapable of tolerating the authority of another”, and “still less fitted to be himself an authority”. Peter Homans, who wrote a book on Jung, turns the reproach round as well: it was Jung who couldn’t cope with so much self-confidence, and who called it dogma to defend himself.",
@@ -87,7 +87,11 @@
         "cites": [{ "s": "zhu2013", "at": "sections 2 and 3" }]
       },
       {
-        "text": "In 1961, the year he died, the law was gone. “There is no rule, let alone a law, of dream interpretation, although it does look as if the general purpose of dream is compensation.” At least, he added, it was the most promising hypothesis.",
+        "text": "Jung tells how he once woke up with a stiff neck. He had dreamt of a castle on a hill, so high up that he had to put his head right back to see who was sitting at the top of the tower. It was a patient of his, a very bright woman. Her treatment had started well, but lately he couldn’t get hold of her dreams, and their talks were getting thin. He had meant to bring that up with her the next day. If he had to look up so high at her by night, he concluded, then by day he must have looked down on her. He told her the dream, and what he made of it. After that, he says, things moved again.",
+        "cites": [{ "s": "mdr1963", "at": "p. 161" }]
+      },
+      {
+        "text": "In 1961, the year he died, it was no longer a law. “There is no rule, let alone a law, of dream interpretation, although it does look as if the general purpose of dream is compensation.” At least, he added, it was the most promising hypothesis.",
         "cites": [{ "s": "zhu2013", "at": "section 4" }]
       }
     ],
@@ -98,6 +102,7 @@
     "question": "Who were you in the last dream you remember? Do you leave that person at home by day?",
     "further": [
       { "s": "zhu2013", "note": "How his view of dreams changed in three steps, from follower to law to hypothesis." },
+      { "s": "mdr1963", "note": "Page 161 for the woman in the tower, and page 193 for why he couldn’t agree with Freud that a dream is a front." },
       { "s": "roesler2023", "note": "The 96 dreams one patient brought to her analysis, sorted by what the dreamer does in them." },
       { "s": "roesler2020", "note": "What the same method found in the dreams of people in Jungian therapy." }
     ]
@@ -204,26 +209,30 @@
         "cites": [{ "s": "freud1900", "at": "pp. 112 and 210–211" }]
       },
       {
-        "text": "In Jung’s dream nobody died. There were only two old skulls. But as Jung tells it, Freud heard a wish like that in them, and wanted to know whose they were. It had come up between them before. In Bremen in 1909, before they sailed, Jung kept coming back to some corpses that had been found in the peat bogs. Freud fainted, and said later that “all this chatter about corpses” meant that Jung wished him dead. It doesn’t surprise Raya Jones that the skulls troubled him after that.",
-        "cites": [{ "s": "lu2012", "at": "pp. 6–7" }, { "s": "saban2019", "at": "pp. 91 and 94–95" }, { "s": "jones2007", "at": "p. 13" }]
+        "text": "In Jung’s dream nobody died. There were only two old skulls. But as Jung tells it, Freud kept coming back to them. Jung was to look for a wish in them, and whose were they? Death wishes had come up between the two of them before. In Bremen in 1909, before they sailed for America, Jung kept talking about the corpses that turn up in the peat bogs there, and Freud was thoroughly annoyed by it. Over dinner he fainted. Afterwards he said that “all this chatter about corpses” meant that Jung wished him dead. It doesn’t surprise Raya Jones that the skulls troubled him after that.",
+        "cites": [{ "s": "mdr1963", "at": "pp. 187–188 and 191" }, { "s": "jones2007", "at": "p. 13" }]
       },
       {
-        "text": "Everything in Jung resisted it. To him the skulls belonged to the earliest people. Still he gave an answer: “My wife and my sister-in-law”. By his own account that was a deception. He “had to name someone whose death was worth the wishing”. And he gives his reasons. He didn’t trust his own judgement yet. He wasn’t up to a quarrel, and was afraid of losing Freud’s friendship. And he wanted to see what Freud would do with an answer that suited his theories.",
-        "cites": [{ "s": "saban2019", "at": "pp. 94–95, quoting the memoir" }, { "s": "jones2007", "at": "p. 13" }]
+        "text": "Jung knew what Freud was after, and everything in him resisted it. He had an inkling of what the dream meant, but he didn’t trust his own judgement yet, and hoped to learn something. So he said: “My wife and my sister-in-law”. The reason he gives is that “after all, I had to name someone whose death was worth the wishing!” Why it was these two he doesn’t say. He does say that he was newly married, and sure that he had no such wish. The wedding had been in 1903.",
+        "cites": [{ "s": "mdr1963", "at": "p. 191" }, { "s": "grafnold2005", "at": "first paragraph" }]
       },
       {
-        "text": "Whose were they, then? Everyone who writes about it sees something else. Jones sees a pair: an ancestral mother and father. Kristina Schellinski looks closer to home. Jung was born after three children who had died, and Freud had lost a little brother, and she thinks that each of them brought a dead other to that dream. D. W. Winnicott, a psychoanalyst, was more interested in the lie. It did Jung good, he thought, to have something of his own to hide. Mark Saban thinks that it shut him up with his secrets again.",
+        "text": "He could have told Freud so. But he wasn’t up to a quarrel, and was afraid that it would cost him the friendship. He was curious as well: what would Freud do with an answer that suited his theories? “And so I told him a lie.” It wasn’t a fine thing to do, and he knew it, but to him the two of them were too far apart for the truth. Freud, he says, was very relieved. To Jung that showed that Freud was at a loss with a dream like this, and that he would have to work it out alone. What he found had nothing to do with his family. The cave was the world of the earliest people, and it was still there in him.",
+        "cites": [{ "s": "mdr1963", "at": "pp. 191–192" }]
+      },
+      {
+        "text": "Whose were they, then? Everyone who writes about it sees something else. Jones sees a pair: an ancestral mother and father. Kristina Schellinski looks closer to home. Jung was born after three children who had died, and Freud had lost a little brother, and she thinks that each of them brought a dead other to that dream. Others are more interested in the lie. Mark Saban finds Jung’s reasons less convincing the more of them he gives, and thinks that it shut him up with his secrets again. D. W. Winnicott, a psychoanalyst, thought it did him good to have something of his own to hide.",
         "cites": [{ "s": "jones2007", "at": "p. 13" }, { "s": "schellinski2019", "at": "abstract" }, { "s": "saban2019", "at": "pp. 94–96 and 101" }]
       }
     ],
-    "unknown": "how Freud told it. We have only found Jung’s side, written down some fifty years later.",
+    "unknown": "why Jung named those two, and how Freud told it. We have only found Jung’s side, written down some fifty years later.",
     "question": "When did you last give the answer that was wanted, and what was the real one?",
     "further": [
       { "s": "freud1900", "note": "Pages 210 to 226, on dreams in which people we love die. Judge for yourself how good his case is." },
+      { "s": "mdr1963", "note": "Pages 187 to 194: Bremen, the dream, the lie, and what Jung made of it all." },
       { "s": "jones2007", "note": "In a way Freud was right, Jones thinks. Something did die of this dream: his theory, for Jung." },
       { "s": "schellinski2019", "note": "On children born after a child that died, Freud and Jung among them." },
-      { "s": "saban2019", "note": "Pages 91 to 101, on what the lie did." },
-      { "s": "lu2012", "note": "The dream as Jung told it, skulls included." }
+      { "s": "saban2019", "note": "Pages 91 to 101, on what the lie did." }
     ]
   }
 ]
