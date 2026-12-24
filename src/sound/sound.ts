@@ -5,7 +5,7 @@ import { Synth, type Air, type Effect, type Ground } from './synth.ts';
 
 export interface Scene { tune: TuneId; air: readonly Air[]; /** How many half steps lower than written. */ lower?: number }
 /** What each of the three volumes comes to when it is fully open. */
-export const FULL = { music: 2, air: 1.8, small: 2 };
+export const FULL = { music: 1.25, air: 1.8, small: 2 };
 export const level = (volume: number) => (volume / 10) ** 2;
 
 const AHEAD = 1.2; // seconds written in advance, so that a busy moment doesn't make a hole
