@@ -163,7 +163,7 @@ function settle(sign: boolean) {
 const everything = (): Heard => [
   ...[...read].reverse().flatMap((id) => {
     const e = entries.get(id);
-    return e ? [{ key: id, text: [e.title, ...e.body.map((p) => p.text), e.since?.text ?? '', e.question].join(' ') }] : [];
+    return e ? [{ key: id, text: [e.title, ...e.body.map((p) => p.text), e.since?.text ?? '', e.unknown ?? '', e.question].join(' ') }] : [];
   }),
   ...[...met].reverse().flatMap((key) => {
     const thing = WHERE.get(key)?.spot.thing;

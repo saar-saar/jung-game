@@ -182,6 +182,7 @@ async function seeThrough(page: any, thing: Sight, where: string, next: string) 
     const entry = entries.find((e) => e.id === thing.id)!;
     check((await page.locator('.entry h2').textContent({ timeout: 3000 })) === entry.title, `${thing.id}: opens`);
     check((await page.locator('.entry .sources li').count()) > 0, `${thing.id}: lists sources`);
+    check((await page.locator('.entry .unknown').allTextContents()).join() === (entry.unknown ? `What we don’t know: ${entry.unknown}` : ''), `${thing.id}: says what we don’t know, if there is anything`);
     check((await page.locator('.entry .when p b').textContent())!.startsWith(String(entry.when[0])), `${thing.id}: says when`);
     check(await page.evaluate(() => { const d = document.querySelector('dialog')!; return d.scrollWidth <= d.clientWidth; }), `${thing.id}: fits its width`);
     if (['complex', 'shoemaker', 'africa', 'page9', 'presidency', 'october1913', 'spielrein', 'sun', 'verdicts', 'toni', 'hero', 'philemon', 'types', 'redbook', 'marriages', 'beetle', 'goldenflower', 'lullaby', 'job'].includes(thing.id)) await page.screenshot({ path: shot(`entry-${thing.id}`) });

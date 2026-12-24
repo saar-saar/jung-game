@@ -87,6 +87,7 @@
       { "text": "He exempted nobody. “Every human mind contains much that is unacknowledged and hence unconscious as such; and no one can boast that he stands completely above his complexes.”", "cites": [{ "s": "cp1920", "at": "ch. II, lecture I, p. 113" }] }
     ],
     "since": { "text": "A French-language study repeated the original experiment with healthy volunteers and again found that slow answers and complex-laden answers went closely together (r = 0.93). That supports the pattern. It does not prove that something called a complex is sitting behind it. Two studies have since put the test together with brain recording. Jung himself attached less and less importance to the method as his thinking changed.", "cites": [{ "s": "guibert2018", "at": "abstract" }, { "s": "petchkovsky2019", "at": "abstract" }, { "s": "bennet1973", "at": "text of the review" }] },
+    "unknown": "how many people took part in that French study. The summary gives a strong result and no number.",
     "question": "Which word would you rather not be asked about quickly?",
     "further": [
       { "s": "cp1920", "note": "Chapter II, first lecture. The last pages are where the experiment turns into a view of human beings." },

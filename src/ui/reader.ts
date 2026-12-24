@@ -76,6 +76,7 @@ export function openEntry(entry: Entry, palette: Palette, actions: Record<Action
       h('div', { class: 'text' },
         entry.body.map(paragraph),
         entry.since && [h('h3', null, 'How it has fared'), paragraph(entry.since)],
+        entry.unknown && h('p', { class: 'unknown' }, h('b', null, 'What we don’t know:'), ' ', marked(entry.unknown, terms)),
         h('p', { class: 'question' }, entry.question),
         h('div', { class: 'actions' },
           entry.action && h('button', { type: 'button', class: 'main', onclick: () => { close(); actions[entry.action!](); } }, TRY[entry.action]),

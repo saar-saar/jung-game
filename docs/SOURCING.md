@@ -21,7 +21,8 @@
 8. A quotation taken from an article that quotes it is cited to that article. `docs/PRINT-CHECKS.md` lists them.
 9. Wikipedia is a signpost to sources, never a source.
 10. ● Every page says when it was: one year, or a first and a last. Each of those years must stand in the title, the text or the place cited, or be the year of a source the page cites. That way no date gets in on its own. The year is that of what the page is about. For a dream or a memory that is the year it belongs to, not the year in which Jung told it.
-11. ● `content/life.json` follows the same rules. It holds the chapters of his life and a line on each place, and every one of them names its source. Its dates come from research first. Where only the page of the International Association for Analytical Psychology has them, that page is named; it carries no date and no author.
+11. ● Where something definite is missing, a page may say so in one line, `unknown`: “What we don’t know: where this stone stands.” It has no source, so it quotes nothing and claims nothing about Jung. It isn’t for sources we have read only in part; the list of sources says that already. A test keeps it to one page in five, because a warning on every page is read on none.
+12. ● `content/life.json` follows the same rules. It holds the chapters of his life and a line on each place, and every one of them names its source. Its dates come from research first. Where only the page of the International Association for Analytical Psychology has them, that page is named; it carries no date and no author.
 
 ## The second reading
 
@@ -33,6 +34,7 @@ Some twenty places said more than their source, or something slightly different.
 - one author's view told as a fact, or one side of a disagreement left out
 - a date or a silence rounded off (White went on writing; it was Jung who stopped)
 - a page number that stops one page too early
+- “nothing we have read says so”. Look in all the sources, not only in the one the paragraph cites. The page on Siegfried said this of the link with Sabina Spielrein, while Saban, p. 174, discusses it. The second reading missed that, because it laid each paragraph beside its own source only.
 
 ## Chance
 
@@ -55,7 +57,7 @@ Read on 24 December 2026. This is our own reading, not legal advice.
 What that comes to here:
 
 - Every quotation stands in a paragraph that discusses it, in quotation marks, with author, title and place one click away.
-- None is longer than 40 words. Together they are 1357 of the 12,310 words on the pages, about one in nine. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
+- None is longer than 40 words. Together they are 1382 of the 12,428 words on the pages, about one in nine. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
 - Only published texts are quoted. The *Red Book* is quoted only by way of articles that quote it.
 
 Where the rules leave room for argument:

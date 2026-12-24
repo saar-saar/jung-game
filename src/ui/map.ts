@@ -34,7 +34,7 @@ const entryDoc = (id: string): Doc => {
     key: id,
     title: e.title,
     parts: [
-      ...e.body.map((p) => p.text), ...(e.since ? [e.since.text] : []), e.question,
+      ...e.body.map((p) => p.text), ...(e.since ? [e.since.text] : []), ...(e.unknown ? [`What we don’t know: ${e.unknown}`] : []), e.question,
       ...e.further.map((f) => `Read further: ${source(f.s).author}, ${source(f.s).title}. ${f.note}`),
       ...used.map((s) => `Source: ${s.author}, ${s.title}`),
     ],

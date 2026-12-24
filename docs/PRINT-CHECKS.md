@@ -1,5 +1,7 @@
 # Still to check
 
+Ten pages say in the game itself what we don’t know: “What we don’t know: …”, the field `unknown` in the entry. Whoever closes one of the gaps below should look whether that line can go.
+
 ## Read only as an abstract
 Of the 66 entries, three rest on abstracts alone: Emma Jung’s desk, in Bollingen A house without a telephone, and in the dreamt house Upside down. The others below use an abstract for part of what they say, and only for what it says itself. That is not always safe. Launer’s abstract finds “little evidence” for a long affair between Jung and Spielrein; the article behind it describes an affair of five months and its aftermath.
 
@@ -41,7 +43,7 @@ Of the 66 entries, three rest on abstracts alone: Emma Jung’s desk, in Bolling
 | Zhu 2009, Lopes da Silveira 2025 | The book that stopped a book, Fifteen years, and not a word | |
 | Călian 2010 (free, PhilPapers) | Fifteen years, and not a word | The passages on Newman and Principe |
 | Lindorff 1995, Zabriskie 1995 | The physicist’s dreams | How Pauli himself looked back on it |
-| de Moura 2014 | A beetle at the window | The date of the hour with the beetle |
+| de Moura 2014 | A beetle at the window | The date of the hour with the beetle. Zeng 2024, p. 183, says the late 1940s, citing de Moura 2019, which we haven’t opened. |
 | Reefschläger 2024 | Connected, but not by a cause | |
 | Bluhm 2006, McDonnell 2024 | Spirit against spirit | The letters of 1926. How the second letter from Wilson was dated. |
 | Fike 2022 (free, asks for a check that you are human), Geppert 2012 | Things seen in the sky | Fike believes that a cover-up went on. We use him only for the dates of the letter and the visit. |
@@ -78,9 +80,8 @@ The sums under “What lay on your path” are ours too. What chance would have 
 - **Bleuler and eugenics.** Swissinfo describes him as a supporter of the eugenics movement and of sterilisation. The entry on Bleuler is one-sided until this is sourced and added.
 - **The house in Küsnacht.** Its own museum's site could not be opened. The game says that the family moved in in the spring of 1909 (Huggins 2021). It doesn't say when the house was built, does not quote the inscription over the door and does not say that you can visit it. The rooms, the garden and the boathouse are ours.
 - **When which part of the tower was built.** Only the beginning, 1923, is sourced. Commonly given are 1927, 1931, 1935 and 1955, but those years come from the memoir, in the chapter that Gledhill calls inaccurate.
-- **The year of the stone with the inscriptions,** commonly 1950, and what is carved on it.
+- **What is carved on the stone with the inscriptions.** Its year is sourced: Jung was finishing it in the summer of 1950, for his seventy-fifth birthday (Myers 2017, p. 144, after Oakes).
 - **Where Toni Wolff’s stone stands.** In the game it’s in the garden at Bollingen. The abstract doesn’t say, and the page doesn’t either.
-- **The content of the Siegfried dream.** That he told it in 1925 is sourced. What happens in it is not, so the game doesn't say.
 
 ## Quoted at second hand
 We did not open the book itself, only the article that quotes it. The game names the article.

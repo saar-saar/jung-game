@@ -18,6 +18,7 @@
         "cites": [{ "s": "huskinson2012", "at": "abstract" }]
       }
     ],
+    "unknown": "how the two passages read next to each other. We know them only from the summary of Huskinson’s article.",
     "question": "What do you keep upstairs that belongs downstairs?",
     "further": [{ "s": "huskinson2012", "note": "Also on the houses Jung lived in or meant to build, and what they have to do with this one." }]
   },
@@ -173,8 +174,8 @@
         "cites": [{ "s": "breuer1895", "at": "p. 199" }]
       },
       {
-        "text": "Steve Myers thinks that Breuer’s house had stayed with Jung without his knowing where he had got it. That the picture was in his head before the dream Jung said himself, in 1925: “I thought of the conscious as of a room above, with the unconscious as a cellar underneath”. There is a word for borrowing without knowing it, cryptomnesia, and he had written about that in his thesis. “How often it misleads the investigator, the author or the composer into believing his ideas original, whilst the critic quite well recognises their source!”",
-        "cites": [{ "s": "myers2009", "at": "abstract" }, { "s": "jones2007", "at": "p. 9" }, { "s": "cp1920", "at": "ch. I, section The Unconscious Additional Creative Work" }]
+        "text": "Steve Myers thinks that Breuer’s house had stayed with Jung without his knowing where he had got it. He did know the book: in their word study he and Franz Riklin thank it for “valuable stimulus”. That the picture was in his head before the dream Jung said himself, in 1925: “I thought of the conscious as of a room above, with the unconscious as a cellar underneath”. There is a word for borrowing without knowing it, cryptomnesia, and he had written about that in his thesis. “How often it misleads the investigator, the author or the composer into believing his ideas original, whilst the critic quite well recognises their source!”",
+        "cites": [{ "s": "myers2009", "at": "abstract" }, { "s": "swa1919", "at": "p. 168, footnote" }, { "s": "jones2007", "at": "p. 9" }, { "s": "cp1920", "at": "ch. I, section The Unconscious Additional Creative Work" }]
       },
       {
         "text": "Later Jung connected the dream with a real house as well. An uncle of his lived beside the cathedral in Basel, in a very old building with two cellars, of which “the lower one was very dark and like a cave”. In 1960 people dug there and found that it stood on Roman remains. That interested Jung very much, his friend E. A. Bennet noted: “that somehow it was in the family”.",

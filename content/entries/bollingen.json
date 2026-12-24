@@ -24,6 +24,7 @@
       { "text": "His memoir gives the tower a chapter of its own and tells how one part followed another. Martin Gledhill, who wrote his doctoral thesis about the building, calls that chapter incomplete and inaccurate, and surprisingly short. The order in which the parts were added was tidied up afterwards, he argues, until it fitted a theory.", "cites": [{ "s": "gledhill2024", "at": "abstract" }, { "s": "gledhill2025", "at": "abstract of the chapter Constructing the Tower" }] },
       { "text": "Nor did one man think it up alone in the rain. An uncle, a cousin, a son and a son-in-law of Jung’s were architects. In the design Gledhill sees the influence of Emma Jung, of Franz Jung, of Toni Wolff and of Marie-Louise von Franz.", "cites": [{ "s": "gledhill2025", "at": "abstracts of the chapter Constructing the Tower and of the last chapter" }, { "s": "gledhill2024", "at": "abstract" }] }
     ],
+    "unknown": "which part was built when, and what exactly the memoir gets wrong. We have only read summaries of Gledhill’s work.",
     "question": "Which story about your own life have you told so often that the order has become better than it was?",
     "further": [
       { "s": "gledhill2024", "note": "Free, but the page asks whether you are human, so we have only read the abstract. You can do better." },
@@ -52,12 +53,13 @@
     "id": "stone",
     "title": "Latin and Greek",
     "grade": "documented",
-    "when": [1951],
+    "when": [1950],
     "body": [
       { "text": "Of the stones Jung carved at Bollingen, one became famous. It carries alchemical inscriptions in Latin and Greek. Jay Sherry connects it with a daydream that Jung remembered from his schooldays, when he walked to school along the Rhine: a castle on a rock in an enormous lake, with a library in it, and a laboratory for alchemy.", "cites": [{ "s": "sherry2010", "at": "abstract" }] },
-      { "text": "The artist and anthropologist Maud Oakes, whom an analysis had led to Jung’s work, came to see him here in 1951 and again in 1957. The book she published in 1987 is called The Stone Speaks.", "cites": [{ "s": "myers2017", "at": "p. 143, and the list of works cited" }] },
+      { "text": "In the summer of 1950 he was finishing a stone for his seventy-fifth birthday. The artist and anthropologist Maud Oakes, whom an analysis had led to Jung’s work, came to see him here in 1951 and again in 1957. The book she published in 1987 is called The Stone Speaks.", "cites": [{ "s": "myers2017", "at": "pp. 143–144, and the list of works cited" }] },
       { "text": "Martin Gledhill compares one of Jung’s stones, the one for Philemon, with a monument of Goethe’s, the Agathe Tyche. Jung, he finds, was fond of strict geometry.", "cites": [{ "s": "gledhill2025", "at": "abstract of the last chapter" }] }
     ],
+    "unknown": "what the inscriptions say. None of our sources quotes them.",
     "question": "You have one stone and all the time you need. What do you carve, and in which language?",
     "further": [
       { "s": "oakes1987", "note": "Thirty years with one stone. The book itself is only in libraries." },
@@ -90,6 +92,7 @@
       { "text": "Kevin Turner and Chia-Wei Yang find that earlier attempts to read the stone settled nothing. Their own reading goes by way of Chinese linguistics, kundalini yoga, Tibetan mysticism, synchronicity, Goethe, alchemy and the philosophers’ stone. That is a long road to one inscription.", "cites": [{ "s": "turner2021", "at": "abstract" }] },
       { "text": "In plain German it had been easier to say nothing. The interviews for the memoir yielded a chapter about her part in his life. According to Alan Elms, as Mark Saban reports, it was cut.", "cites": [{ "s": "saban2019", "at": "p. 135" }] }
     ],
+    "unknown": "where this stone stands. We put it in the garden.",
     "question": "What would you rather say in a script that hardly anybody around you can read?",
     "further": [
       { "s": "turner2021", "note": "The characters, one by one." },
@@ -268,12 +271,13 @@
     "id": "beetle",
     "title": "A beetle at the window",
     "grade": "account",
-    "when": [1919],
+    "when": [1919, 1951],
     "body": [
       { "text": "A woman was telling Jung a dream in which she had been given a golden scarab. Behind him something knocked on the window. He opened it and caught the insect as it flew in: a rose chafer, green and gold. “Here is your scarab”, he said, and gave it to her. By his account that broke the ice. She had been too sensible for her own good, and now the treatment could go on.", "cites": [{ "s": "saban2019", "at": "pp. 208–209" }] },
-      { "text": "Vicente de Moura found out who she was. Maggy Reichstein was born in Indonesia in 1894, brought her sister to Zurich for treatment in 1919, and later went to Jung herself. Jung wrote that her case had remained the only one of its kind he had met with.", "cites": [{ "s": "demoura2014", "at": "abstract" }] },
+      { "text": "Vicente de Moura found out who she was. Maggy Reichstein was born in Indonesia in 1894, brought her sister to Zurich for treatment in 1919, and later went to Jung herself. In 1951 he presented her case in an article, and wrote that it had remained the only one of its kind he had met with. Jingchao Zeng puts the hour with the beetle in the late 1940s.", "cites": [{ "s": "demoura2014", "at": "abstract" }, { "s": "zeng2024", "at": "p. 183" }] },
       { "text": "It wasn’t just any insect to him. A scarab had appeared in the vision of 1913 with which the Red Book years began. Roderick Main, and Mark Saban after him, conclude that the beetle came for the doctor as well as for the patient. Jung tells it as something that happened, above all, in her.", "cites": [{ "s": "saban2019", "at": "pp. 209 and 211" }] }
     ],
+    "unknown": "whether that date is right. The other articles here don’t give one.",
     "question": "How often has an insect knocked at your window while nobody was telling a dream?",
     "further": [
       { "s": "saban2019", "note": "Pages 207 to 214. Has Jung’s account in full." },
@@ -292,7 +296,7 @@
       { "text": "He was thinking of the things people tell after a death: “die Uhr steht still, ein Bild fällt von der Wand, ein Glas zerspringt”. The clock stops, a picture falls off the wall, a glass cracks. To call such things telepathy, he wrote, explains nothing, and neither does comparing them with radar. He had never heard of a radar wave that could take a bearing on the future.", "cites": [{ "s": "jung1958", "at": "letter to the editor, p. 83" }] },
       { "text": "Behind it lies a bold idea, in which Pauli had his share. Mind and matter would be two sides of one reality that is neither. And what ties a coincidence together isn’t a force. It’s the meaning that somebody finds in it.", "cites": [{ "s": "atmanspacher2020", "at": "pp. 527 and 533–534" }] }
     ],
-    "since": { "text": "It is one of his most popular ideas and one of the least supported. Gunnar Immo Reefschläger collects such moments from therapies and thinks they can help. He regrets, all the same, that there is no empirical evidence for them so far.", "cites": [{ "s": "reefschlaeger2024", "at": "abstract" }] },
+    "since": { "text": "Gunnar Immo Reefschläger collects such moments from therapies and thinks they can help. He regrets, all the same, that there is no empirical evidence for synchronicity so far.", "cites": [{ "s": "reefschlaeger2024", "at": "abstract" }] },
     "question": "What was the last coincidence you told somebody about? What did you leave out, to make it better?",
     "further": [
       { "s": "main2020", "note": "Whether a beetle can bring myth back into the world. Free, and good to read." },

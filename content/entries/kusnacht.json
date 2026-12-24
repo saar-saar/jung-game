@@ -215,6 +215,7 @@
         ]
       }
     ],
+    "unknown": "what is in those journals. We have read what the publisher says about the book, and not the book.",
     "question": "What does someone close to you do well that you have only ever mentioned in passing?",
     "further": [
       { "s": "emma2024", "note": "Her own notebooks, drawings and lectures, in English for the first time." },
@@ -251,6 +252,7 @@
         "cites": [{ "s": "roberts2020", "at": "abstract" }]
       }
     ],
+    "unknown": "how she put it herself. We have only a few lines of her diary, in a Portuguese translation.",
     "question": "Three people knew this arrangement from the inside. Whose account would you want to read first, and what do you expect it to leave out?",
     "further": [
       { "s": "perussolo2025", "note": "About what she wrote and not about the affair. In Portuguese, with an English summary." },
@@ -347,6 +349,7 @@
         ]
       }
     ],
+    "unknown": "where exactly the record is worse than people assume, and where better. We could only read the summary of Lammers’s article.",
     "question": "What would he have had to do in 1933 for you to call it enough? Would you have done it?",
     "further": [
       { "s": "sorge2016", "note": "Takes the usual claims, for and against him, one at a time and holds them against the files. In German." },
@@ -420,6 +423,7 @@
         ]
       }
     ],
+    "unknown": "what the book says where nobody has quoted it. We haven’t had it in our hands.",
     "question": "What have you made that you would only show to three people? Which three?",
     "further": [
       { "s": "redbook2009", "note": "Look for the large facsimile in a library. The paintings are under copyright, so you won’t find them here." },
@@ -558,12 +562,19 @@
     "id": "hero",
     "title": "The hero has to go",
     "grade": "account",
-    "when": [1925],
+    "when": [1913],
     "body": [
       {
-        "text": "In 1925 Jung told a seminar about a dream from this time: the murder of Siegfried. That was also the name of the son Sabina Spielrein had once imagined having with him, who was to be “the greatest genius”. Nothing we have read says that the one has to do with the other.",
+        "text": "On 18 December 1913 Jung dreamt that he murdered the hero Siegfried, with the help of a brown-skinned man. In 1925 he explained it to a seminar. Thinking was his strongest side, and it had to step down: “as soon as the main function is deposed, there is a chance for other sides of the personality to be born into life”. Why it should be Siegfried puzzled him. Wagner’s hero was far too extraverted for his taste.",
         "cites": [
-          { "s": "schaller2019", "at": "p. 9" },
+          { "s": "saban2019", "at": "pp. 166–167 and 173" },
+          { "s": "schaller2019", "at": "p. 9" }
+        ]
+      },
+      {
+        "text": "Others look for a person behind the hero. Frank McLynn thinks it’s obviously Freud. Ronald Hayman thinks of Sabina Spielrein, who had once imagined having a son with Jung, a Siegfried who was to be “the greatest genius”. Mark Saban finds both readings shallow by themselves, but would keep them as parts of a larger one.",
+        "cites": [
+          { "s": "saban2019", "at": "p. 174" },
           { "s": "launer2015", "at": "What was their relationship like prior to their affair?" }
         ]
       },
@@ -579,7 +590,8 @@
     "question": "Which of your victories would you be better off without?",
     "further": [
       { "s": "shamdasani2021", "note": "Follows him through Hell, with Dante, Swedenborg and Blake for company." },
-      { "s": "shamdasani2010", "note": "The conversation in which they work this out." }
+      { "s": "shamdasani2010", "note": "The conversation in which they work this out." },
+      { "s": "saban2019", "note": "Pages 165 to 174, on who this Siegfried may have been." }
     ]
   },
   {

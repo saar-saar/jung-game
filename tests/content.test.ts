@@ -13,7 +13,10 @@ const problems = (e: Partial<Entry>, s: Partial<Source> = {}) => findProblems([e
 
 describe('sourcing rules', () => {
   it('pass for the real content', () => expect(findProblems(entries, sources, life)).toEqual([]));
-  it('accept a well-formed entry', () => expect(problems({})).toEqual([]));
+  it('accept a well-formed entry', () => expect(problems({ unknown: 'where it stands.' })).toEqual([]));
+  it('keep the line on what we don’t know rare enough to be read', () => {
+    expect(entries.filter((e) => e.unknown).length).toBeLessThanOrEqual(entries.length / 5);
+  });
   it.each([
     ['a paragraph without a source', { body: [{ text: 'x', cites: [] }] }, {}, /no source/],
     ['a citation without a location', { body: [{ text: 'x', cites: [{ s: 'a', at: ' ' }] }] }, {}, /no location/],
@@ -24,6 +27,9 @@ describe('sourcing rules', () => {
     ['a missing evidence mark', { grade: undefined }, {}, /no evidence mark/],
     ['an idea without a line on how it fared', { grade: 'idea' }, {}, /how it has fared/],
     ['a year that comes from nowhere', { when: [1913] }, {}, /1913 is neither/],
+    ['a gap in our knowledge told as a sentence', { unknown: 'Where it stands.' }, {}, /starts small/],
+    ['a gap in our knowledge that goes on too long', { unknown: `${'word '.repeat(31).trim()}.` }, {}, /a line or two/],
+    ['a gap in our knowledge with a quotation', { unknown: 'who said “no”.' }, {}, /can’t quote/],
     ['no further reading', { further: [] }, {}, /no further reading/],
   ] as [string, Partial<Entry>, Partial<Source>, RegExp][])('refuse %s', (_, e, s, message) => {
     expect(problems(e, s).join('\n')).toMatch(message);

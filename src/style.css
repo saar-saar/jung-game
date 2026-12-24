@@ -92,6 +92,9 @@ body.under.walking #wake { display: block; }
 .mark { width: 27px; height: 27px; image-rendering: pixelated; flex: none; }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.4em; }
 .question { font-style: italic; font-size: 1.24em; line-height: 1.35; margin-top: 1.4em !important; max-width: 27em !important; }
+/* The game speaking again, as at the top of the page. */
+.entry .unknown { margin-top: 1.4em; font: 1.8rem/1.35 'Pixelify', sans-serif; color: var(--mid); }
+.unknown b { font-weight: 400; color: var(--ink); }
 .status, .checked, .at { color: var(--mid); }
 
 .entry h2 { margin: 0 0 .6em; }

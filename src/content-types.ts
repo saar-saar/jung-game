@@ -35,6 +35,8 @@ export interface Entry {
   body: Paragraph[];
   /** How the idea or claim has fared since. Required for grade "idea". */
   since?: Paragraph;
+  /** What we couldn't find out, in a line that follows "What we don’t know:". Only where there is something definite to say. */
+  unknown?: string;
   question: string;
   further: { s: string; note: string }[];
 }
