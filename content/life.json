@@ -274,6 +274,18 @@
           }
         ]
       }
+    },
+    "above": {
+      "what": "Jung’s dream",
+      "body": {
+        "text": "A dream about his dead father, who takes him upstairs to a hall that he had seen in India. When he dreamt it, he doesn’t say.",
+        "cites": [
+          {
+            "s": "mdr1963",
+            "at": "pp. 257–261"
+          }
+        ]
+      }
     }
   }
 }

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { FIGURE_NAMES, figure, SCENERY_CHARS, VISITOR_PARTS, visitor } from '../src/art/below.ts';
+import { FIGURE_NAMES, figure, kneeling, SCENERY_CHARS, VISITOR_PARTS, visitor } from '../src/art/below.ts';
 import { BODY_H, bodyAt, CELL, cellOf, holds, step, type Cells, type Held } from '../src/modes/body.ts';
 import { LEVELS } from '../src/world/levels.ts';
 import { PLACES } from '../src/world/places.ts';
@@ -61,14 +61,29 @@ describe('moving in the descent', () => {
   });
 });
 
+describe('kneeling in the council hall', () => {
+  const SKIN = 6;
+  const lowest = (p: ReturnType<typeof visitor>) => Math.max(...[...p.data].flatMap((c, i) => (c === SKIN ? [Math.floor(i / p.w)] : [])));
+  it('brings his father’s head to the floor, and yours to one line of pixels above it', () => {
+    const [father, you] = [figure('bowed'), kneeling('low')];
+    expect(lowest(father)).toBe(father.h - 1);
+    expect(lowest(you)).toBe(you.h - 2);
+    const head = [...you.data.slice((you.h - 2) * you.w, (you.h - 1) * you.w)].flatMap((c, x) => (c === SKIN ? [x] : []));
+    for (const x of head) expect(you.data[(you.h - 1) * you.w + x], 'light under the forehead').toBe(15);
+  });
+});
+
 describe.each(LEVELS.map((l) => [l.plan.name, l] as const))('%s', (_, level) => {
   const { rows, placed, plan: { marks } } = level;
   it('has rows of equal length and only known characters', () => {
     for (const [y, row] of rows.entries()) {
       expect(row.length, `row ${y}`).toBe(rows[0].length);
-      for (const ch of row) expect(' #-H%S'.includes(ch) || SCENERY_CHARS.includes(ch) || ch in marks, `row ${y}: "${ch}"`).toBe(true);
+      for (const ch of row) expect(' #-=H%S'.includes(ch) || SCENERY_CHARS.includes(ch) || ch in marks, `row ${y}: "${ch}"`).toBe(true);
     }
-    for (const ch of Object.keys(marks)) expect(placed.filter((m) => m.ch === ch).length, `mark "${ch}"`).toBe(1);
+    for (const ch of Object.keys(marks)) {
+      expect(placed.filter((m) => m.ch === ch).length, `mark "${ch}"`).toBe(1);
+      expect(SCENERY_CHARS, 'a mark would be drawn as scenery too').not.toContain(ch);
+    }
   });
   it('stands every figure on something', () => {
     for (const m of placed) if (!m.ladder) expect(holds(level.cellAt, m.x, m.y + 1), `"${m.ch}"`).toBe(true);

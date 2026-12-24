@@ -18,10 +18,11 @@ describe('Jung’s life', () => {
     expect(meanwhile(life, [1906])).toBe('Jung turned 31 that year. He was a doctor at the Burghölzli.');
     expect(meanwhile(life, [1904, 1910])).toMatch(/^Jung turned 29 in 1904\./);
     expect(meanwhile(life, [1961])).toBe('The year Jung died.');
+    expect(meanwhile(life, [1938, 1951], true)).toBe('Nobody knows when exactly. Jung was between 63 and 76 years old.');
     expect(chapterOf(life, 1913).id).toBe('down');
   });
   it('writes years and measures them', () => {
-    expect([years([1909]), years([1904, 1910])]).toEqual(['1909', '1904–1910']);
+    expect([years([1909]), years([1904, 1910]), years([1938, 1951], true)]).toEqual(['1909', '1904–1910', '1938–1951?']);
     expect([along(life, 1875), along(life, 1962), along(life, 1800)]).toEqual([0, 1, 0]);
   });
 });

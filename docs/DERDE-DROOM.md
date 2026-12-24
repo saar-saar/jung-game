@@ -1,15 +1,17 @@
 # Ontwerp: de derde droomwereld
 
-Werktitel in het spel: **A stair too many**. Nog niet gebouwd. De plaat hieronder is een schets, getekend met de tekencode van het spel.
+In het spel heet hij **A stair too many**. Gebouwd op 24 december 2026, op de werktak. Hij staat nog niet online: eerst moet iemand die zelf zo bidt ernaar kijken. De plaat hieronder komt uit het spel zelf.
 
-![Schets van de drie lagen](derde-droom.png)
+Het level staat in `src/world/hall.ts`, de pagina’s in `content/entries/hall.json`. Intern heet het level `above`, want `hall` was de naam van de gang in Küsnacht al.
+
+![De drie lagen, met de speler naast de vader](derde-droom.png)
 
 ## Het idee
 
 De twee droomwerelden die er zijn, gaan naar beneden en worden donkerder. Deze gaat omhoog. Hij volgt de droom waarin Jungs overleden vader hem meeneemt naar de raadszaal van Akbar en daar knielt. Jung knielt mee, maar komt met zijn voorhoofd een millimeter te kort.
 
 - **Ingang:** boven in de ronde toren van Bollingen (`loft`). Naast de trap naar beneden staat er nog een, naar boven, terwijl daar geen verdieping meer is. Nergens een aanwijzing.
-- **De buiging:** naast de vader kun je buigen. Hoe lang je de toets ook inhoudt, er blijft één beeldpunt licht tussen je hoofd en de vloer. Kleiner kan op dit scherm niet.
+- **De buiging:** naast de vader kun je buigen, met omlaag. Hoe lang je dat ook inhoudt, er blijft één beeldpunt licht tussen je hoofd en de vloer. Kleiner kan op dit scherm niet.
 - **Je hoeft niet te buigen, en het levert niets op.** Het gaat hier over vrijheid, en een gebedshouding is geen sleutel.
 - **De trap** loopt steil van het midden naar een deurtje hoog in de muur. In het echte gebouw bestaat hij niet. Hij is er vanaf het begin.
 - **Het deurtje gaat niet open.** Wie het probeert, wordt boven in de toren wakker. Jung vertelt niet dat hij naar binnen ging. Hij wist alleen opeens wie er woonde.
@@ -66,7 +68,7 @@ Vier kussens, omdat Akbars raadgevers op de galerij zaten. Bij Havell op de vier
 
 **Wanneer hij dit droomde.** Het boek noemt geen jaar. Wel een volgorde: hij had de zaal in India gezien (1937–38), en *Answer to Job* moest nog komen (voorjaar 1951, Miranda p. 114). Daar passen Burniston (1948), Tanaka (eind jaren veertig of begin jaren vijftig) en Olson (vóór juli 1945) alle drie in. Sartorius’ jaartal, 1920 in Tunis, valt af. Waarschijnlijk haalt hij twee dromen door elkaar. Herrmann dateert een andere droom, over een Arabische prins, wél in 1920 in Tunis (Nouriani 2026). In zijn laatste nacht in Tunesië droomde Jung van een Arabische stad met een vierkante burcht in het midden, “een volmaakte mandala” (Raffaelli p. 51, uit de memoires). Dat is ons vermoeden; het komt niet op een pagina. Zijn uitleg leunt voor een deel daarop, dus die nemen we alleen over waar ze er los van staat.
 
-Dit wordt een regel “What we don’t know” op pagina 5, bijvoorbeeld: *in which year he dreamt it. The memoir gives none, and those who have written about it give three different answers.*
+Op pagina 5 staan de drie antwoorden naast elkaar, en eronder de regel “What we don’t know”. Boven de pagina’s over de droom staat “1938–1951? Nobody knows when exactly.”
 
 ## Grenzen
 
@@ -84,7 +86,7 @@ Dit wordt een regel “What we don’t know” op pagina 5, bijvoorbeeld: *in wh
 
 Zes van de elf pagina’s steunen op het boek zelf. Pagina 7 is de enige die aan één schrijver hangt: Burniston, in 2024 op Qeios, een site waar vakgenoten pas na publicatie reageren, en in 2026 in *Psychological Perspectives*. Dat zijn twee teksten, maar geen twee getuigen. Het is te verdedigen, want het is de mening van één schrijver, en zo staat het er ook. De droom blijft iets wat alleen Jung ons kan vertellen, in een boek dat Aniela Jaffé samenstelde. Daarom staat bij alles wat in de droom gebeurt “Jungs verhaal”.
 
-Dit kan nog beter, maar is niet nodig om te bouwen:
+Dit kan nog beter:
 
 1. *Jung’s Life and Work: Interviews for Memories, Dreams, Reflections with Aniela Jaffé*, Princeton, december 2025. Vertelt hij deze droom daar ook, met welke woorden, en noemt hij een datum?
 2. Giegerich 2020, “Jung’s Millimeter”, hoofdstuk in *“Dreaming the Myth Onwards”* (Routledge), pp. 3–46. De samenvatting van de uitgever is gelezen: de millimeter is een compromis, en Jung wilde het met zijn eigen ervaring af kunnen, zonder iets daarbuiten.
@@ -94,7 +96,7 @@ Dit kan nog beter, maar is niet nodig om te bouwen:
 
 Vrij te lezen, maar de sites weigeren programma’s: York en Salura 2026 (link.springer.com), Gaillard 2002 (shs.cairn.info).
 
-Het onderwerp van het proefschrift van de vader verschilt: de Arabische versie van het Hooglied (MDR p. 115), of de Karaïeten (Burniston, p. 3). Het kan allebei waar zijn. De catalogus van Göttingen zou het zeggen; die is nog niet geraadpleegd.
+Het onderwerp van het proefschrift van de vader verschilt: de Arabische versie van het Hooglied (MDR p. 115), of de Karaïeten (Burniston, p. 3). Het kan allebei waar zijn, en waarschijnlijk is dat ook zo. Volgens een zoekresultaat noemt een Zweeds artikel het proefschrift: over het commentaar van de Karaïet Jefet op het Hooglied, Göttingen 1867 (*Orientalia Suecana* 61, supplement, 2012). Dat artikel hebben we nog niet gelezen, want de site is hier geblokkeerd. Zolang dat zo is, staat er op pagina 2 alleen dat het een het ander niet uitsluit.
 
 Raffaelli 2009 is op 24 december 2026 helemaal gelezen: *Jung, mandala e arquitetura islâmica*, Psicologia USP 20(1), pp. 47–66, https://doi.org/10.1590/S0103-65642009000100004, in het Portugees. Over het gebouw steunt hij op handboeken over architectuur. Over de droom zelf zegt hij weinig: de vader, de buiging en Uria noemt hij niet. Foutloos is hij ook niet: hij laat *Mysterium Coniunctionis* postuum verschijnen, in 1968 (p. 63, noot 52), maar het kwam uit in 1955–56 (Main 2020). Jaartallen nemen we dus niet alleen van hem over.
 
@@ -104,7 +106,7 @@ De transcripten staan op cross.center, in het archief van *Psychology & The Cros
 
 ## Indeling
 
-Gespeeld met de echte natuurkunde van het spel: alles is vanaf het begin bereikbaar, nergens zit je vast, en er zijn twee uitgangen (`=` is een trede van de trap, `y` het deurtje, `x` het bed, `e` de vergeten vis).
+Gespeeld met de echte natuurkunde van het spel: alles is vanaf het begin bereikbaar, nergens zit je vast, en er zijn twee uitgangen (`=` is een trede van de trap, `y` het deurtje, `x` het bed, `e` de vergeten vis, `k` de plek naast de vader).
 
 ```
 ########################################
@@ -124,7 +126,7 @@ Gespeeld met de echte natuurkunde van het spel: alles is vanaf het begin bereikb
 ##                   ===            ####
 ##                                  ####
 ##                  ==              ####
-##H  6    7       m        8    9  H####
+##H  6    7      k         8    9  H####
 ##H-------------######-------------H####
 ##H#                              #H####
 ##H#                              #H####
@@ -159,4 +161,4 @@ Gespeeld met de echte natuurkunde van het spel: alles is vanaf het begin bereikb
 ########################################
 ```
 
-Nieuw in de code: een vader en een speler die buigen, muren van rode zandsteen, en muziek die per laag stijgt in plaats van daalt.
+Nieuw in de code: een vader en een speler die buigen, muren van rode zandsteen, en een gezang dat per laag hoger klinkt in plaats van lager.

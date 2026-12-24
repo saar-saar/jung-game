@@ -1,4 +1,4 @@
-/** A level seen from the side: what it is made of, and how to ask it what is where. The levels themselves are in descent.ts and dream.ts. */
+/** A level seen from the side: what it is made of, and how to ask it what is where. The levels themselves are in descent.ts, dream.ts and hall.ts. */
 import type { FigureName } from '../art/below.ts';
 import { CELL, type Cell } from '../modes/body.ts';
 import type { TuneId } from '../sound/music.ts';
@@ -7,8 +7,8 @@ import type { Thing } from './types.ts';
 
 export type Door = Extract<Thing, { kind: 'door' }>;
 export type BelowThing = Extract<Thing, { kind: 'entry' | 'say' | 'door' }>;
-export interface BelowMark { thing: BelowThing; figure?: FigureName; /** Squares between the mark and its figure. */ aside?: number; ladder?: boolean; /** Stopping here opens the slab in the floor ("S"). */ lifts?: true; /** How far it shines in the dark, in pixels. */ glow?: number }
-export type Look = 'stage' | 'cellar' | 'deep' | 'attic' | 'salon' | 'hall' | 'vault' | 'cave';
+export interface BelowMark { thing: BelowThing; figure?: FigureName; /** Squares between the mark and its figure. */ aside?: number; ladder?: boolean; /** Stopping here opens the slab in the floor ("S"). */ lifts?: true; /** How far it shines in the dark, in pixels. */ glow?: number; /** Hold down here to kneel beside the figure. */ kneel?: true }
+export type Look = 'stage' | 'cellar' | 'deep' | 'attic' | 'salon' | 'hall' | 'vault' | 'cave' | 'divan';
 export interface Layer {
   name: string;
   /** Its first row. */
@@ -31,7 +31,7 @@ interface Plan {
   /** Where you wake up. */
   wake: Door;
   layers: Layer[];
-  /** "#" is solid, "-" a ledge you can jump up through, "H" a ladder, "%" solid but covered by a figure, "S" a slab that opens onto a ladder. Scenery is listed in src/art/below.ts. */
+  /** "#" is solid, "-" a ledge you can jump up through, "=" a step of the stair in the council hall, "H" a ladder, "%" solid but covered by a figure, "S" a slab that opens onto a ladder. Scenery is listed in src/art/below.ts. */
   rows: string[];
   marks: Record<string, BelowMark>;
 }
@@ -65,7 +65,7 @@ export class Level {
     const ch = this.charAt(x, y);
     if (ch === '#' || ch === '%') return 'solid';
     if (ch === 'S') return this.open ? 'ladder' : 'solid';
-    if (ch === '-') return 'ledge';
+    if (ch === '-' || ch === '=') return 'ledge';
     return ch === 'H' || this.plan.marks[ch]?.ladder ? 'ladder' : 'air';
   };
 }

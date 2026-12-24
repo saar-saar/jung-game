@@ -125,7 +125,7 @@ export function openMap(view: MapView, known: Known, palette: Palette, touch: bo
       lifeBar([c.from, lastYear(life, c)]),
       c.body.map(cited),
       h('ol', null, all.filter((e) => has.has(e.id)).map((e) => h('li', null, h('button', { type: 'button', class: 'title', 'data-id': e.id, onclick: () => go(e.id) },
-        h('span', { class: 'year' }, years(e.when)), h('span', null, e.title), mark(e.id))))),
+        h('span', { class: 'year' }, years(e.when, e.between)), h('span', null, e.title), mark(e.id))))),
       missing.size > 0 && h('p', { class: 'quiet' }, `Not read yet: ${[...missing].map(([name, n]) => `${n} (${name})`).join(', ')}`));
   });
 

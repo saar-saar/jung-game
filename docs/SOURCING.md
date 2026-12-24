@@ -20,7 +20,7 @@
 7. *Memories, Dreams, Reflections* never counts as independent confirmation of something Jung said elsewhere. Aniela Jaffé compiled and edited it.
 8. A quotation taken from an article that quotes it is cited to that article. `docs/PRINT-CHECKS.md` lists them.
 9. Wikipedia is a signpost to sources, never a source.
-10. ● Every page says when it was: one year, or a first and a last. Each of those years must stand in the title, the text or the place cited, or be the year of a source the page cites. That way no date gets in on its own. The year is that of what the page is about. For a dream or a memory that is the year it belongs to, not the year in which Jung told it.
+10. ● Every page says when it was: one year, or a first and a last. Each of those years must stand in the title, the text or the place cited, or be the year of a source the page cites. That way no date gets in on its own. The year is that of what the page is about. For a dream or a memory that is the year it belongs to, not the year in which Jung told it. If nobody knows the year, `between` says so: the page then shows “1938–1951?”, and one of the pages with those two years has to explain them.
 11. ● Where something definite is missing, a page may say so in one line, `unknown`: “What we don’t know: where this stone stands.” It has no source, so it quotes nothing and claims nothing about Jung. It isn’t for sources we have read only in part; the list of sources says that already. A test keeps it to one page in five, because a warning on every page is read on none.
 12. ● `content/life.json` follows the same rules. It holds the chapters of his life and a line on each place, and every one of them names its source. Its dates come from research first. Where only the page of the International Association for Analytical Psychology has them, that page is named; it carries no date and no author.
 
@@ -63,7 +63,7 @@ Read on 24 December 2026. This is our own reading, not legal advice.
 What that comes to here:
 
 - Every quotation stands in a paragraph that discusses it, in quotation marks, with author, title and place one click away.
-- None is longer than 40 words. Together they are 1402 of the 12,621 words on the pages, about one in nine. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
+- None is longer than 40 words. Together they are 1521 of the 14,734 words on the pages, about one in ten. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
 - Only published texts are quoted. The *Red Book* is quoted only by way of articles that quote it.
 
 Where the rules leave room for argument:
@@ -71,4 +71,5 @@ Where the rules leave room for argument:
 - “March 1917” is almost half quotation, 47 words of 99. It is short and it does discuss them, but it is the page to shorten first if anyone objects.
 - The word test uses 24 of the 100 words on Jung's list. The visitor answers them, so this is use and not quotation, and article 25 doesn't cover it. Single words are nobody's property; the choice and the order of a list may be. We think a quarter of a list, for a test like his, is a small risk, and it is one.
 - The dreams are more than quotation: the visitor walks through them. What someone reports as having happened is free to retell, and a dream told as fact should come under that. But nobody else saw it, and the telling is his. We know of no European ruling on a dream. The nearest case we found is Dutch: Amsterdam Court of Appeal, 24 January 2017, ECLI:NL:GHAMS:2017:207, on a television series and a lawyer’s book about his own life. The claim failed, because composition, storyline, way of telling, language and order of events differed. We read summaries of it, not the ruling. We think the risk is small, and it is one.
+- That goes most of all for A stair too many. The Bible in fish skin, the narrow stair, the stair to the little door and the millimetre are known from the memoir only. So: the hall is drawn after Havell’s guide, the fish comes from the Quran and the letter from the Bible; the two psychiatrists, the crypt and the haunted shed aren’t in the level; the pages don’t follow the order of the dream; and only two short quotations come from the book, both from Jung’s explanation and none from the dream. Five of the eleven pages are about what others found or think.
 - Elsewhere other rules apply. In the United States that is fair use, which we didn’t look into.

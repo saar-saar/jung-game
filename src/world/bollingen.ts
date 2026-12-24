@@ -122,7 +122,7 @@ export const bollingen: Place = {
         ' WWMv___2MWW ',
         ' WM_______MW ',
         ' W_________W ',
-        ' W_1_____x_W ',
+        ' W_1_____xzW ',
         ' W_________W ',
         ' W_____rrr_W ',
         ' WWs___rrrWW ',
@@ -131,6 +131,8 @@ export const bollingen: Place = {
       ],
       marks: {
         x: { tile: 'X', thing: { kind: 'door', map: 'hearth', mark: 'u', facing: 'down' } },
+        // There is no floor above this one.
+        z: { tile: 'U', thing: { kind: 'descent', to: 'above' } },
         1: { tile: 'b', thing: { kind: 'entry', id: 'visions' } },
         2: { tile: '▭', thing: { kind: 'entry', id: 'ravenna' } },
         h: { tile: '◎', thing: { kind: 'say', lines: ['Somebody has painted on the plaster, up here, where hardly anybody comes.', 'Who do you make things for that nobody sees?'] } },

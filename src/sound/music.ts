@@ -2,15 +2,16 @@
  * The music, as notes only: nothing here makes a sound, so it can be tested.
  * Every piece opens with the same four notes of its own scale (the first, the fifth, the fourth, the second). By the
  * lake it's a walking tune, in the hospital it runs on a clock, below ground it is turned upside down, in
- * the dreamt house it's a minuet from a music box, and in Bollingen it comes back at half speed. All of it was written for this game.
+ * the dreamt house it's a minuet from a music box, and in Bollingen it comes back at half speed. In the house of Jung's father, who was
+ * a pastor, it's a hymn, which climbs as you do. All of it was written for this game.
  */
-export type TuneId = 'ward' | 'path' | 'house' | 'below' | 'dream' | 'tower';
+export type TuneId = 'ward' | 'path' | 'house' | 'below' | 'dream' | 'tower' | 'hall';
 export type Voice = 'lead' | 'second' | 'bass' | 'tick';
 export interface Note { /** In beats from the start of the bar. */ at: number; beats: number; midi: number; voice: Voice; /** 0 to 1 */ loud: number }
 
 /** What happens in eight bars: the tune, the tune higher up, turned over, only its accompaniment, or nothing at all. */
 type Pass = 'tune' | 'high' | 'turned' | 'alone' | 'rest';
-type Figure = 'walk' | 'clock' | 'waltz' | 'minuet' | 'drone' | 'open';
+type Figure = 'walk' | 'clock' | 'waltz' | 'minuet' | 'drone' | 'open' | 'hymn';
 export interface Tune {
   /** Seconds. */
   beat: number;
@@ -72,6 +73,12 @@ export const TUNES: Record<TuneId, Tune> = {
     bars: ['0h 4h', '3h 1h', '0h 5h', '4w', '6h 4h', '5h 3h', '4q 2q 1h', '0w'],
     chords: [0, 1, 5, 0, 2, 1, 4, 0],
     passes: ['tune', 'alone', 'rest', 'high', 'alone', 'turned', 'rest'],
+  },
+  hall: {
+    beat: 0.74, beats: 4, root: 69, scale: MAJOR, figure: 'hymn', wave: 0.5, hold: 0.95, echo: 0.3,
+    bars: ['0h 4q 3q', '1d rq', '2q 3q 4h', '5d rq', '7q 6q 5h', '4q 3q 2h', '1q 2q 1h', '0d rq'],
+    chords: [0, 4, 0, 3, 5, 0, 4, 0],
+    passes: ['tune', 'alone', 'rest', 'tune', 'turned', 'alone', 'rest'],
   },
 };
 
@@ -135,6 +142,8 @@ function under(t: Tune, i: number, chord: number, alone: boolean): Note[] {
       return [n(0, 0.8, low(chord, 24), 'bass', 0.6), ...[2, 4].map((s, k) => n(k + 1, 0.4, low(chord + s), 'second', 0.28)), ...(alone ? [n(2.5, 0.3, low(chord + 7), 'second', 0.24)] : [])];
     case 'drone':
       return i % 2 ? [] : [n(0, 7.5, low(chord, 24), 'bass', 0.6), n(1, 5, low(chord + 4, 24), 'second', 0.22)];
+    case 'hymn':
+      return [0, 2].flatMap((at) => [n(at, 1.9, low(chord + (at && i % 2 === 0 ? 2 : 0), 24), 'bass', 0.55), n(at, 1.85, low(chord + 2), 'second', 0.22), n(at, 1.85, low(chord + 4), 'second', 0.22)]);
     case 'open':
       return [n(0, 3.8, low(chord, 24), 'bass', 0.6), n(0, 3.6, low(chord + 4, 24), 'second', 0.2), ...(alone ? [n(2, 1.8, low(chord + 7 + (i % 4 === 1 ? 2 : 0)), 'second', 0.26)] : [])];
   }

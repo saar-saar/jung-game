@@ -3,7 +3,7 @@
 Ten pages say in the game itself what we don’t know: “What we don’t know: …”, the field `unknown` in the entry. Whoever closes one of the gaps below should look whether that line can go.
 
 ## Read only as an abstract
-Of the 66 entries, three rest on abstracts alone: Emma Jung’s desk, in Bollingen A house without a telephone, and in the dreamt house Upside down. The others below use an abstract for part of what they say, and only for what it says itself. That is not always safe. Launer’s abstract finds “little evidence” for a long affair between Jung and Spielrein; the article behind it describes an affair of five months and its aftermath.
+Of the 77 entries, two rest on abstracts alone: Emma Jung’s desk, and in the dreamt house Upside down. The others below use an abstract for part of what they say, and only for what it says itself. That is not always safe. Launer’s abstract finds “little evidence” for a long affair between Jung and Spielrein; the article behind it describes an affair of five months and its aftermath.
 
 ### Burghölzli
 
@@ -72,6 +72,19 @@ Of the 66 entries, three rest on abstracts alone: Emma Jung’s desk, in Bolling
 | Domino 1976 | What are dreams for? | How strong the connections were |
 | Roesler 2020 | What are dreams for? (further reading) | |
 | Breuer 1895, p. 199 | The house was already there | The words were read; the page number is illegible in the text of the scan and was counted from the pages around it. |
+
+### A stair too many
+
+| Source | Used in | What to look for |
+|---|---|---|
+| Giegerich 2020 | A millimetre, Pretending, or unable? | Whether he says that Jung was faking. We have that from Burniston, and only the publisher’s summary of the chapter itself. |
+| Burniston 2026 | The other man on the floor, Pretending, or unable? | The argument about the father. We know the publisher’s summary and Nouriani’s. |
+| Olson 2020 | He comes back, A millimetre | Why she puts the dream in Jung’s sixties, so before the summer of 1945 |
+| Hannah 1976 | Round or square? | The mosque in Cairo, and what Jung said about it in 1933. We have it through Raffaelli. |
+| Bair 2003, p. 354 | The forgotten fish | Jung’s remark about Islam, quoted by Burniston. To whom did he say it, and when? |
+| Herrmann 2026 | The forgotten fish | His case for a deep influence of Islam. We know only Nouriani’s summary. |
+| *Jung’s Life and Work*, the interviews with Jaffé (Princeton, 2025) | A millimetre | Whether he tells this dream there too, and whether he gives a year |
+| The father’s dissertation, Göttingen | The man who knew Arabic | Its title. Jung says an Arabic version of the Song of Songs, Burniston the Karaites. |
 
 ## Our own arithmetic
 The sums in “Three packets” are not from a source. Each of fifty combinations has a chance of 16 in 360, which gives Müller’s 4.4 per cent, and they are treated as independent of each other. Real horoscopes are not: Venus is never far from the sun, and an ascendant always has its descendant opposite. The chances for the highest of fifty (6, 0.3 and 80 in 100) are therefore approximate. Someone who knows statistics should look at the page, `src/chance.ts` and the text in `src/ui/chance.ts`.

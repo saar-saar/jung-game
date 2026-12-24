@@ -48,7 +48,27 @@ export function visitor(pose: Pose): Pixels {
   return p.stamp(HEAD, HEX, 0, 1).stamp(coat, HEX, 0, 10).stamp(legs, HEX, 0, 18);
 }
 
+/**
+ * Kneeling, sitting back on the heels, leaning forward, and as far down as it goes. However long you wait, one line of pixels
+ * stays between your forehead and the floor. This screen has nothing smaller.
+ */
+export type Kneeling = 'heels' | 'lean' | 'low';
+export function kneeling(how: Kneeling): Pixels {
+  const legs = (p: Pixels, y: number) => p.rect(0, y, 15, 5, 0).rect(1, y + 1, 13, 3, 7).rect(0, y + 2, 3, 3, 0).rect(1, y + 2, 2, 2, 4);
+  if (how === 'heels') return P(24, 21).rect(1, 17, 15, 4, 0).rect(2, 18, 13, 2, 7).rect(1, 18, 3, 2, 4).rect(7, 14, 14, 5, 0).rect(8, 15, 12, 3, 7).stamp(HEAD, HEX, 4, 0).stamp(COAT.still.slice(0, 7), HEX, 4, 9);
+  if (how === 'lean') {
+    const p = legs(P(30, 20), 15).oval(8, 12, 7, 6, 0).oval(8, 12, 6, 5, 9).oval(15, 9, 9, 6, 0).oval(15, 9, 8, 5, 9);
+    return p.rect(18, 11, 4, 9, 0).rect(19, 11, 2, 7, 9).rect(19, 18, 3, 1, 6).oval(23.5, 7.5, 5, 5.5, 0).oval(23.5, 7.5, 4, 4.5, 6).oval(22, 5, 4, 3, 8);
+  }
+  const p = legs(P(32, 17), 12).oval(8, 9, 7.5, 7, 0).oval(8, 9, 6.5, 6, 9).oval(15, 9, 10, 6, 0).oval(15, 9, 9, 5, 9).rect(12, 9, 11, 4, 9);
+  p.oval(26, 10.5, 5.5, 5, 0).oval(26, 10.5, 4.5, 4, 6).oval(25, 8.4, 4.4, 2.6, 8).rect(14, 13, 10, 3, 0).rect(15, 13, 9, 2, 9).rect(23, 14, 3, 2, 6);
+  // the line of light
+  return p.rect(21, 15, 11, 1, -1).rect(23, 14, 6, 2, 6).rect(20, 16, 12, 1, 15);
+}
+
 /* ---------- figures, standing on their bottom edge ---------- */
+/** A seat on the gallery, with a sheet of paper over it. */
+const cushion = (dark: number, light: number) => P(28, 30).oval(14, 24, 13, 6, 0).oval(14, 23, 12, 5, dark).oval(14, 21, 10, 3, light).rect(6, 0, 16, 12, 0).rect(7, 1, 14, 10, 15).rect(9, 3, 10, 1, 8).rect(9, 5, 8, 1, 8).rect(9, 7, 9, 1, 8);
 const FIGURES = {
   mask: () => P(34, 40).rect(15, 26, 4, 14, 6).rect(15, 26, 1, 14, 14).rect(8, 37, 18, 3, 6).rect(8, 37, 18, 1, 14)
     .rect(2, 6, 3, 22, 4).rect(29, 6, 3, 22, 4).rect(3, 26, 1, 5, 12).rect(30, 26, 1, 5, 12)
@@ -250,6 +270,41 @@ const FIGURES = {
     }
     return p;
   },
+  /* ---- a stair too many ---- */
+  bible: () => {
+    const p = P(46, 40).rect(6, 30, 34, 3, 0).rect(7, 30, 32, 2, 6).rect(20, 32, 6, 8, 0).rect(21, 32, 4, 7, 6).rect(12, 38, 22, 2, 6).rect(1, 6, 44, 24, 0).rect(2, 7, 42, 22, 3);
+    // scales, row over row
+    for (let r = 0; r < 5; r++) for (let i = 0; i < 9; i++) {
+      const [x, y] = [4 + i * 5 + (r % 2) * 2.5, 9 + r * 4];
+      p.oval(x, y, 2.6, 2.4, 0).oval(x, y - 0.6, 2.2, 2, (i + r) % 3 ? 11 : 15);
+    }
+    return p.rect(0, 6, 1, 24, 0).rect(45, 6, 1, 24, 0).rect(22, 6, 3, 24, 1).rect(22, 6, 1, 24, 9).rect(1, 26, 44, 4, 15).rect(1, 28, 44, 1, 7).rect(0, 5, 46, 1, 0);
+  },
+  mirror: () => P(24, 40).oval(12, 16, 12, 16, 0).oval(12, 16, 10.6, 14.6, 14).oval(12, 16, 8.6, 12.6, 8).oval(12, 16, 7.6, 11.6, 7).rect(10, 32, 4, 8, 6).rect(5, 38, 14, 2, 6)
+    // somebody, but not very clearly
+    .oval(12, 13, 3, 4, 8).rect(8, 18, 8, 9, 8).rect(9, 17, 6, 1, 8),
+  // the column with its four bridges, drawn on a board
+  plate: () => P(44, 34).rect(0, 0, 44, 30, 0).rect(1, 1, 42, 28, 14).rect(3, 3, 38, 24, 15).rect(20, 13, 4, 12, 4).rect(18, 11, 8, 2, 4).rect(15, 9, 14, 2, 4).rect(5, 8, 34, 1, 4).rect(5, 4, 1, 21, 4).rect(38, 4, 1, 21, 4).rect(5, 25, 34, 1, 4)
+    .dots('9,6 13,6 31,6 35,6 8,14 8,18 35,14 35,18 21,6 22,6', 7).rect(8, 30, 3, 4, 6).rect(33, 30, 3, 4, 6),
+  shoes: () => {
+    const p = P(60, 10);
+    for (const [x, c] of [[1, 4], [15, 1], [30, 8], [45, 6]]) p.oval(x + 4, 7, 4.5, 3, 0).oval(x + 4, 7, 3.6, 2.2, c).oval(x + 9, 6, 4.5, 3, 0).oval(x + 9, 6, 3.6, 2.2, c).rect(x + 3, 6, 3, 1, 0).rect(x + 8, 5, 3, 1, 0);
+    return p;
+  },
+  // Jung's father, with his forehead on the floor. From here you see his back.
+  bowed: () => P(40, 18).oval(9, 10, 8, 7.5, 0).oval(9, 10, 7, 6.5, 8).oval(19, 9, 13, 7, 0).oval(19, 9, 12, 6, 8).oval(18, 6, 9, 2, 7).rect(15, 9, 15, 5, 8)
+    .rect(1, 13, 15, 5, 0).rect(2, 14, 13, 3, 8).rect(1, 16, 3, 2, 0).oval(33, 12.5, 5.5, 5.5, 0).oval(33, 12.5, 4.5, 4.5, 6).oval(32, 10, 4.6, 2.8, 15).rect(28, 9, 1, 4, 15).rect(18, 15, 12, 3, 0).rect(19, 15, 11, 2, 8).rect(29, 15, 3, 2, 6).rect(30, 16, 6, 2, 6),
+  cushionA: () => cushion(2, 10),
+  cushionB: () => cushion(1, 9),
+  cushionC: () => cushion(5, 13),
+  cushionD: () => cushion(6, 14),
+  littledoor: () => {
+    const p = P(30, 40).oval(15, 14, 15, 14, 14).rect(0, 14, 30, 26, 14).oval(15, 15, 12, 12, 0).rect(3, 15, 24, 25, 0).oval(15, 15, 11, 11, 6).rect(4, 15, 22, 23, 6).rect(4, 38, 22, 2, 15);
+    for (const x of [9, 15, 20]) p.rect(x, 6, 1, 32, 0);
+    return p.rect(22, 22, 2, 4, 15).rect(3, 15, 1, 25, 15).rect(26, 15, 1, 25, 15);
+  },
+  envelope: () => P(20, 10).rect(0, 0, 20, 10, 0).rect(1, 1, 18, 8, 15).rect(1, 1, 18, 1, 7).oval(10, 5, 2.6, 2.6, 4),
+  fish: () => P(30, 14).oval(12, 7, 11, 5.5, 0).oval(12, 7, 10, 4.5, 3).oval(11, 5.5, 8, 2, 11).rect(21, 5, 3, 4, 0).rect(23, 3, 3, 8, 0).rect(25, 1, 4, 12, 0).rect(22, 6, 3, 2, 3).rect(24, 4, 2, 6, 3).rect(26, 2, 2, 10, 3).rect(4, 5, 2, 2, 15).rect(4, 5, 1, 1, 0).rect(8, 4, 1, 6, 1),
 } satisfies Record<string, () => Pixels>;
 export type FigureName = keyof typeof FIGURES;
 export const figure = (name: FigureName): Pixels => FIGURES[name]();
@@ -280,6 +335,14 @@ function backdrop(look: Look, x: number, y: number, row: number): Pixels {
     p.rect(0, 7, T, 1, 8).rect(0, 15, T, 1, 8).rect(x % 2 ? 4 : 10, 0, 1, 7, 8).rect(x % 2 ? 12 : 2, 8, 1, 7, 8);
     if (chance(x, y) < 0.25) p.rect(x % 2 ? 6 : 12, 2, 3, 3, 8);
     if (row === 0) p.rect(0, 0, T, 4, 6).rect(0, 4, T, 1, 0);
+  } else if (look === 'divan') {
+    // red sandstone with pierced screens between the ribs, under a row of niches
+    if (row < 3) {
+      p.rect(0, 0, T, T, 4).rect(0, 15, T, 1, 0);
+      for (let i = 4; i < T; i += 8) p.oval(i, 8, 3, 5, 6).oval(i, 9, 2, 4, 0);
+    } else if (x % 6 === 5) p.rect(6, 0, 4, T, 4).rect(6, 0, 1, T, 6);
+    else if (row < 15 && (x % 6 === 2 || x % 6 === 3)) for (let j = 0; j < T; j += 2) p.stamp([j % 4 ? '6.4.6.4.6.4.6.4.' : '.6.4.6.4.6.4.6.4'], HEX, 0, j);
+    else if (row % 2) p.rect(0, 15, T, 1, 8);
   } else if (look === 'vault') {
     // three round arches, eight squares wide each
     for (let j = 0; j < T; j++) for (let i = 0; i < T; i++) {
@@ -301,7 +364,7 @@ function backdrop(look: Look, x: number, y: number, row: number): Pixels {
 function ground(look: Look, x: number, y: number, level: Level): Pixels {
   const { cellAt } = level;
   const open = (dx: number, dy: number) => { const c = cellAt(x + dx, y + dy); return c !== 'solid' && c !== 'ladder'; };
-  const p = new Pixels(T, T, ({ stage: 6, cellar: 8, deep: 1, attic: 6, salon: 6, hall: 8, vault: 7, cave: 8 } as const)[look]);
+  const p = new Pixels(T, T, ({ stage: 6, cellar: 8, deep: 1, attic: 6, salon: 6, hall: 8, vault: 7, cave: 8, divan: 4 } as const)[look]);
   const floor = open(0, -1);
   if (look === 'attic') {
     const inside = [-1, 0, 1].some((i) => [-1, 0, 1].some((j) => open(i, j)));
@@ -333,6 +396,9 @@ function ground(look: Look, x: number, y: number, level: Level): Pixels {
   } else if (look === 'cave') {
     for (let i = 0; i < 6; i++) { const [a, b] = [Math.floor(chance(x, y, 70 + i) * 13), Math.floor(chance(x, y, 80 + i) * 13)]; line(p, a, b, a + 3, b + 1 + (i % 2), i % 3 ? 0 : 7); }
     if (floor) for (let i = 0; i < T; i++) p.rect(i, 0, 1, 2 + Math.floor(chance(x * 16 + i, y) * 2.4), i % 4 ? 7 : 15); // dust
+  } else if (look === 'divan') {
+    p.rect(0, 7, T, 1, 0).rect(0, 15, T, 1, 0).rect(x % 2 ? 5 : 12, 0, 1, 7, 0).rect(x % 2 ? 11 : 3, 8, 1, 7, 0).dots('2,3 9,4 7,11 14,12', 6);
+    if (floor && cellAt(x, y - 1) === 'air') p.rect(0, 0, T, 3, 12).rect(0, 0, T, 1, 14).rect(0, 3, T, 1, 0);
   } else if (look === 'stage') {
     p.rect(0, 7, T, 1, 0).rect(0, 15, T, 1, 0).rect(x % 2 ? 5 : 12, 0, 1, 7, 0).rect(x % 2 ? 11 : 3, 8, 1, 7, 0).dots('2,3 9,4 7,11 14,12', 4);
     if (open(0, -1)) p.rect(0, 0, T, 1, 15).rect(0, 1, T, 2, 14).rect(0, 3, T, 1, 0);
@@ -350,7 +416,7 @@ function ground(look: Look, x: number, y: number, level: Level): Pixels {
   return p;
 }
 
-function ledge(look: Look, x: number, y: number, { cellAt }: Level): Pixels {
+function ledge(look: Look, x: number, y: number, { cellAt, rows }: Level): Pixels {
   const p = P(T, T);
   const end = (dx: number) => cellAt(x + dx, y) !== 'ledge';
   if (look === 'stage') {
@@ -363,6 +429,11 @@ function ledge(look: Look, x: number, y: number, { cellAt }: Level): Pixels {
     p.rect(0, 0, T, 7, 0).rect(0, 0, T, 5, 6).rect(0, 0, T, 1, 14).rect(x % 2 ? 4 : 10, 2, 5, 1, 0);
     if (end(-1)) line(p, 3, 6, 9, 14, 6, 2);
     if (end(1)) line(p, 11, 6, 5, 14, 6, 2);
+  } else if (rows[y][x] === '=') {
+    // the stair that isn't there in the real hall has no colour either
+    return p.rect(0, 0, T, 6, 0).rect(0, 0, T, 5, 7).rect(0, 0, T, 2, 15);
+  } else if (look === 'divan') {
+    return p.rect(0, 0, T, 9, 0).rect(0, 0, T, 2, 14).rect(0, 2, T, 5, 4).rect(0, 4, T, 1, 12).rect(x % 2 ? 3 : 9, 7, 4, 3, 4);
   } else if (look === 'vault' || look === 'cave') {
     p.rect(0, 0, T, 9, 0).rect(0, 0, T, 7, look === 'vault' ? 7 : 8).rect(0, 0, T, 1, look === 'vault' ? 15 : 7).rect(x % 2 ? 5 : 11, 1, 1, 6, 0).dots('2,3 8,4 14,5', 0);
   } else {
@@ -374,7 +445,7 @@ function ledge(look: Look, x: number, y: number, { cellAt }: Level): Pixels {
 }
 
 const ladder = (look: Look) => {
-  const [rail, rung] = ({ stage: [14, 6], cellar: [6, 14], deep: [9, 11], attic: [6, 14], salon: [14, 15], hall: [6, 14], vault: [8, 7], cave: [8, 7] } as const)[look];
+  const [rail, rung] = ({ stage: [14, 6], cellar: [6, 14], deep: [9, 11], attic: [6, 14], salon: [14, 15], hall: [6, 14], vault: [8, 7], cave: [8, 7], divan: [6, 14] } as const)[look];
   const p = P(T, T).rect(2, 0, 2, T, rail).rect(12, 0, 2, T, rail);
   for (const y of [2, 7, 12]) p.rect(4, y, 8, 2, rung).rect(4, y + 2, 8, 1, 0);
   return p;
@@ -407,6 +478,18 @@ const SCENERY: Record<string, (x: number, y: number) => Pixels> = {
     for (let x = 9; x < 32; x += 6) p.rect(x, 5, 1, 43, 0);
     return p.rect(4, 18, 24, 3, 8).rect(4, 38, 24, 3, 8).dots('7,19 13,19 19,19 25,19 7,39 13,39 19,39 25,39', 7).oval(27, 30, 2.4, 2.4, 14).oval(27, 30, 1, 1, 0);
   },
+  // The column in the council hall: slim below, and at the top a capital of brackets, wider than your arms can reach.
+  // Its square is the foot.
+  K: () => {
+    const p = P(112, 144).rect(44, 116, 24, 28, 0).rect(45, 117, 22, 27, 4).rect(42, 136, 28, 8, 6).rect(47, 50, 18, 68, 0).rect(48, 50, 16, 68, 6);
+    for (let y = 54; y < 116; y += 8) p.rect(48, y, 16, 1, 0).dots(`52,${y + 4} 56,${y + 3} 60,${y + 4}`, 14);
+    for (let i = 0; i < 7; i++) {
+      const [w, y] = [24 + i * 13, 48 - i * 8];
+      p.rect(56 - (w >> 1), y, w, 8, 0).rect(57 - (w >> 1), y, w - 2, 7, i % 2 ? 6 : 4);
+      for (let x = 60 - (w >> 1); x < 54 + (w >> 1); x += 8) p.oval(x + 2, y + 4, 2, 2, 14);
+    }
+    return p;
+  },
   w: () => P(T, T).rect(0, 4, T, 12, 1).rect(0, 4, T, 1, 11).rect(1, 7, 6, 1, 9).rect(9, 10, 5, 1, 9).rect(3, 13, 4, 1, 3),
 };
 export const SCENERY_CHARS = Object.keys(SCENERY);
@@ -419,7 +502,8 @@ export function scene(level: Level): Pixels {
   each((_, x, y, look) => paste(out, backdrop(look, x, y, y - level.layerAt(y).from), x * T, y * T));
   const curtain = (x: number, y: number) => rows[y]?.[x] === 'c';
   each((ch, x, y) => {
-    if (ch in SCENERY && ch !== 'w') paste(out, SCENERY[ch](x, y), x * T, y * T);
+    if (ch === 'K') paste(out, SCENERY.K(x, y), x * T - 48, (y + 1) * T - 144);
+    else if (ch in SCENERY && ch !== 'w') paste(out, SCENERY[ch](x, y), x * T, y * T);
     else if (ch === '-' && (curtain(x, y - 1) || curtain(x, y + 1))) paste(out, SCENERY.c(x, y), x * T, y * T);
   });
   each((ch, x, y, look) => {

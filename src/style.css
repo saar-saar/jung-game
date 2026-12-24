@@ -194,7 +194,7 @@ input[type='range']:disabled { opacity: .4; cursor: default; }
 .about-place { margin-bottom: 1.2em; }
 .from { color: var(--mid); font-size: 1.55rem; }
 .year, .span { font-variant-numeric: lining-nums tabular-nums; }
-.chapter .year { flex: none; white-space: nowrap; width: 5.2em; color: var(--mid); }
+.chapter .year { flex: none; white-space: nowrap; width: 6em; color: var(--mid); }
 .chapter h3 { margin-bottom: .3em; }
 .chapter .span { display: block; font: 400 1.8rem/1.2 'Pixelify', sans-serif; color: var(--mid); }
 .chapter .bar-of-life { margin-bottom: 1em; }

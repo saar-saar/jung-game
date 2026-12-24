@@ -30,8 +30,9 @@ export const checkedLine = (s: Source) => h('span', { class: 'checked' }, CHECKE
 const TRY: Record<Action, string> = { test: 'Sit down and try it', chance: 'Open the packets', finds: 'See what lay on your path' };
 
 /** Jung's life as a bar, one piece for each chapter, with these years marked on it. */
-export function lifeBar(when: readonly number[]) {
-  const now = chapterOf(life, when[0]);
+/** Where nobody knows the year, no chapter stands out. */
+export function lifeBar(when: readonly number[], between = false) {
+  const now = between ? undefined : chapterOf(life, when[0]);
   const [from, to] = [along(life, when[0]), along(life, (when[1] ?? when[0]) + 1)];
   return h('div', { class: 'bar-of-life', 'aria-hidden': 'true' },
     life.chapters.map((c) => h('i', { class: c === now ? 'now' : '', style: `flex-grow:${lastYear(life, c) - c.from + 1}` })),
@@ -70,8 +71,8 @@ export function openEntry(entry: Entry, palette: Palette, actions: Record<Action
     // The game speaking about the page, in its own lettering. The page itself starts at the title.
     h('p', { class: 'grade' }, h('span', { class: 'tag' }, markImage(entry.grade, palette)), h('span', null, h('b', null, `${grade.name}.`), ` ${grade.meaning}`)),
     h('h2', null, entry.title),
-    h('div', { class: 'when' }, lifeBar(entry.when),
-      h('p', null, h('b', null, `${years(entry.when)}.`), ` ${meanwhile(life, entry.when)} `, h('button', { type: 'button', class: 'inline', onclick: () => { close(); actions.life(); } }, 'His life, year by year'))),
+    h('div', { class: 'when' }, lifeBar(entry.when, entry.between),
+      h('p', null, h('b', null, `${years(entry.when, entry.between)}${entry.between ? '' : '.'}`), ` ${meanwhile(life, entry.when, entry.between)} `, h('button', { type: 'button', class: 'inline', onclick: () => { close(); actions.life(); } }, 'His life, year by year'))),
     h('div', { class: 'columns' },
       h('div', { class: 'text' },
         entry.body.map(paragraph),

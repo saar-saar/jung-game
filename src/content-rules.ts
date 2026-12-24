@@ -52,7 +52,10 @@ export function findProblems(entries: Entry[], sources: Sources, life?: Life): s
       if (e.unknown.split(/\s+/).length > MAX_UNKNOWN_WORDS) out.push(`${e.id}: what we don’t know should fit in a line or two`);
       if (/["“”]/.test(e.unknown)) out.push(`${e.id}: what we don’t know has no source, so it can’t quote`);
     }
-    const known = `${e.title} ` + [...(e.body ?? []), ...(e.since ? [e.since] : [])]
+    if (e.between && e.when?.length !== 2) out.push(`${e.id}: “between” needs two years`);
+    // Pages about the same undated event share their years, so one of them may do the explaining.
+    const kin = e.between ? entries.filter((k) => k.between && String(k.when) === String(e.when)) : [e];
+    const known = `${e.title} ` + kin.flatMap((k) => [...(k.body ?? []), ...(k.since ? [k.since] : [])])
       .flatMap((p) => [p.text, ...(p.cites ?? []).flatMap((c) => [c.at, String(sources[c.s]?.year)])]).join(' ');
     if (!e.when?.length) out.push(`${e.id}: no year`);
     for (const y of e.when ?? []) if (!known.includes(String(y))) out.push(`${e.id}: ${y} is neither in the text nor the year of a source`);

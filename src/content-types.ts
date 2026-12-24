@@ -32,6 +32,8 @@ export interface Entry {
   grade: Grade;
   /** The year it is about, or the first and the last. It has to be in the text, or be the year of a source. */
   when: [number] | [number, number];
+  /** Nobody knows the year. It lies somewhere between the two in "when", and a page with the same two says why. */
+  between?: true;
   /** Something to try: the word test, the marriage packets, or what chance has put on the path. */
   action?: Action;
   body: Paragraph[];

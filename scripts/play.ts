@@ -1,6 +1,6 @@
 /**
  * Plays the built game in a real browser: walks with key presses, opens every entry, talks to everyone, takes the word
- * test, goes into both dreams and comes out both ways, finds things back on the map, and repeats the essentials on
+ * test, goes into every dream and comes out both ways, finds things back on the map, and repeats the essentials on
  * a phone. Also listens to the real output, changes the settings, and tries the largest text on a phone.
  * Screenshots go to shots/.
  */
@@ -276,7 +276,7 @@ async function lieDown() {
   const page = await open(wide, { read: [], notebook: '', at: { map: 'upstairs', x: 27, y: 10, facing: 'up' } });
   await page.click('#start');
   await page.keyboard.press('m');
-  check((await page.locator('.way').count()) === 2, 'map: says which two rooms lead somewhere new');
+  check((await page.locator('.way').count()) === 3, 'map: says which three rooms lead somewhere new');
   check((await page.locator('#area-dream').count()) === 0, 'map: does not say where');
   await page.keyboard.press('Escape');
   await page.waitForSelector('dialog', { state: 'detached' });
@@ -292,7 +292,7 @@ async function lieDown() {
   await page.keyboard.up('ArrowLeft');
   await isAt(page, 'still$', 'stands up');
   await page.keyboard.press('m');
-  check((await page.locator('.way').count()) === 1, 'map: one room left that leads somewhere new');
+  check((await page.locator('.way').count()) === 2, 'map: two rooms left that lead somewhere new');
   check((await page.locator('#area-dream').count()) === 1, 'map: shows the house once you have been there');
   await page.screenshot({ path: shot('map-dream') });
   await page.context().close();
@@ -325,6 +325,53 @@ async function lieDown() {
   await down.context().close();
 }
 
+/** Up the second stair at Bollingen, out of bed again, kneeling beside his father, and out by the little door. */
+async function goUp() {
+  const page = await open(wide, { read: [], notebook: '', at: { map: 'loft', x: 10, y: 6, facing: 'down' } });
+  await page.click('#start');
+  await page.waitForTimeout(400);
+  await page.screenshot({ path: shot('loft') });
+  await page.keyboard.down('ArrowUp');
+  await isAt(page, '^above:33,47:', 'takes the stair that goes up');
+  check(/^running:hall:\d+:clock:/.test(await heard(page)), `sound: his father’s house has its own music, not ${await heard(page)}`);
+  await page.keyboard.up('ArrowUp');
+  await page.waitForTimeout(500);
+  await page.screenshot({ path: shot('above-arrive') });
+  await page.keyboard.press('m');
+  await page.waitForSelector('.map');
+  await page.screenshot({ path: shot('map-above') });
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('dialog', { state: 'detached' });
+  await page.keyboard.down('ArrowRight');
+  await isAt(page, '^loft:10,6:', 'gets out of bed beside the stair');
+  await page.keyboard.up('ArrowRight');
+  await page.context().close();
+
+  const kneel = await open(wide, { read: ['millimetre'], notebook: '', at: { map: 'above', x: 16, y: 17, facing: 'down' } });
+  await kneel.click('#start');
+  await kneel.waitForTimeout(400);
+  await kneel.keyboard.down('ArrowDown');
+  await kneel.waitForTimeout(250);
+  await kneel.screenshot({ path: shot('above-kneel-1') });
+  await kneel.waitForTimeout(600);
+  await kneel.screenshot({ path: shot('above-kneel-2') });
+  await kneel.waitForTimeout(900);
+  await kneel.screenshot({ path: shot('above-kneel-3') });
+  check((await at(kneel)).startsWith('above:17,17:'), `kneels beside him, not at ${await at(kneel)}`);
+  await kneel.keyboard.up('ArrowDown');
+  await kneel.keyboard.down('ArrowLeft');
+  await isAt(kneel, '^above:1[0-4],17:', 'gets up and walks off');
+  await kneel.keyboard.up('ArrowLeft');
+  await kneel.context().close();
+
+  const door = await open(wide, { read: [], notebook: '', at: { map: 'above', x: 31, y: 5, facing: 'down' } });
+  await door.click('#start');
+  await door.keyboard.down('ArrowRight');
+  await isAt(door, '^loft:10,6:', 'the little door leads back to the tower');
+  await door.keyboard.up('ArrowRight');
+  await door.context().close();
+}
+
 /** What you've read can be found back: by searching, by place and by time. */
 async function findBack() {
   const gone = async (page: any, what: string) => page.waitForSelector('dialog', { state: 'detached', timeout: 2000 }).catch(() => problems.push(`${what}: should close`));
@@ -338,8 +385,8 @@ async function findBack() {
   await page.keyboard.press('Escape');
   await page.keyboard.press('m');
   check((await page.locator('.room .title').count()) === 3, 'map: lists the three pages read');
-  const dreamt = LEVELS.find((l) => l.id === 'dream')!.placed.filter((m) => m.thing.kind === 'entry').length;
-  check((await page.locator('.plan .nr').count()) === entries.length - dreamt, 'map: every page has its number on a plan, except in the dream not yet dreamt');
+  const asleep = LEVELS.filter((l) => l.id !== 'below').flatMap((l) => l.placed.filter((m) => m.thing.kind === 'entry')).length;
+  check((await page.locator('.plan .nr').count()) === entries.length - asleep, 'map: every page has its number on a plan, except in the dreams not yet dreamt');
   check((await page.locator('.plan .nr.read').count()) === 3, 'map: three numbers are filled in');
   check((await page.locator('#area-below').count()) === 1, 'map: shows the descent to someone who has read something there');
   check((await page.locator('.you').count()) === 1, 'map: shows where you are');
@@ -667,9 +714,9 @@ async function largest() {
 
 const part = Math.ceil(things.length / 4);
 const figures = LEVELS.flatMap((level) => level.placed.filter((m) => m.thing.kind !== 'door').map((mark) => ({ level, mark })));
-const results = await Promise.allSettled([walkThrough(), boatAndPackets(), goDown(), lieDown(), titles(), findBack(), phone(), onThePath(), lakeAndLife(), listenIn(), otherwise(), largest(), ...[0, 1, 2, 3].map((i) => visitEverything(things.slice(i * part, (i + 1) * part))),
+const results = await Promise.allSettled([walkThrough(), boatAndPackets(), goDown(), lieDown(), goUp(), titles(), findBack(), phone(), onThePath(), lakeAndLife(), listenIn(), otherwise(), largest(), ...[0, 1, 2, 3].map((i) => visitEverything(things.slice(i * part, (i + 1) * part))),
   ...[0, 1, 2].map((i) => visitFigures(figures.filter((_, n) => n % 3 === i)))]);
 for (const r of results) if (r.status === 'rejected') problems.push(String(r.reason));
 await browser.close();
 if (problems.length) { console.error(`Playthrough found problems:\n${problems.map((p) => `  - ${p}`).join('\n')}`); process.exit(1); }
-console.log(`Playthrough passed: ${things.length + figures.length} things visited, word test and packets completed, the boat taken both ways, both dreams entered and left both ways, pages found back on the map and in his life, something found on the path, five shapes of screen, phone and largest text checked, sound heard and silenced, keys changed.`);
+console.log(`Playthrough passed: ${things.length + figures.length} things visited, word test and packets completed, the boat taken both ways, all three dreams entered and left both ways, pages found back on the map and in his life, something found on the path, five shapes of screen, phone and largest text checked, sound heard and silenced, keys changed.`);

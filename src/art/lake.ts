@@ -33,10 +33,10 @@ export const LYING: Drawing = {
   water: [[34, 86, 9], [62, 86, 19], [108, 84, 24], [158, 82, 22], [188, 78, 9], [201, 76, 2.6], [209, 76, 2.6], [222, 80, 10], [248, 81, 9]],
   path: [[34, 56], [40, 62], [66, 59], [96, 53], [130, 53], [166, 54], [190, 62], [205, 66], [220, 63], [230, 60]],
   at: { burgholzli: [34, 55], kusnacht: [128, 51], boathouse: [157, 62], bollingen: [232, 60] },
-  dreams: { dream: [84, 19], below: [157, 85] },
-  dots: { dream: [[59, 30], [64, 26]], below: [[157, 66], [157, 70]] },
-  signs: { burgholzli: [34, 9], dream: [84, 32], kusnacht: [128, 5], shore: [182, 34], bollingen: [203, 9], below: [157, 98] },
-  you: { burgholzli: [46, 63], shore: [92, 56], kusnacht: [140, 57], upper: [192, 65], bollingen: [214, 65], dream: [103, 30], below: [138, 96] },
+  dreams: { dream: [84, 19], below: [157, 85], above: [247, 87] },
+  dots: { dream: [[59, 30], [64, 26]], below: [[157, 66], [157, 70]], above: [[235, 64], [238, 71]] },
+  signs: { burgholzli: [34, 9], dream: [84, 32], kusnacht: [128, 5], shore: [182, 34], bollingen: [203, 9], below: [157, 98], above: [238, 100] },
+  you: { burgholzli: [46, 63], shore: [92, 56], kusnacht: [140, 57], upper: [192, 65], bollingen: [214, 65], dream: [103, 30], below: [138, 96], above: [222, 97] },
   trees: [[8, 30], [62, 48], [108, 40], [150, 30], [170, 26], [258, 40], [8, 70], [14, 108], [44, 112], [196, 104], [206, 110], [240, 106], [258, 98], [260, 70]],
   boat: [226, 79],
 };
@@ -45,10 +45,10 @@ export const STANDING: Drawing = {
   water: [[18, 78, 8], [26, 96, 19], [38, 124, 25], [54, 152, 18], [68, 172, 8], [76, 181, 2.6], [82, 184, 2.6], [94, 189, 8], [112, 190, 7]],
   path: [[28, 48], [36, 60], [50, 76], [62, 96], [74, 114], [80, 130], [80, 150], [82, 170], [92, 178]],
   at: { burgholzli: [28, 48], kusnacht: [96, 112], boathouse: [66, 118], bollingen: [100, 180] },
-  dreams: { dream: [88, 34], below: [36, 118] },
-  dots: { dream: [[55, 36], [61, 34]], below: [[55, 117], [59, 117]] },
-  signs: { burgholzli: [28, 5], dream: [87, 47], kusnacht: [96, 65], shore: [94, 121], bollingen: [99, 138], below: [38, 134] },
-  you: { burgholzli: [44, 56], shore: [54, 86], kusnacht: [82, 116], upper: [80, 156], bollingen: [82, 178], dream: [108, 44], below: [16, 128] },
+  dreams: { dream: [88, 34], below: [36, 118], above: [24, 170] },
+  dots: { dream: [[55, 36], [61, 34]], below: [[55, 117], [59, 117]], above: [[76, 191], [66, 188], [56, 184]] },
+  signs: { burgholzli: [28, 5], dream: [87, 47], kusnacht: [96, 65], shore: [94, 121], bollingen: [99, 138], below: [38, 134], above: [30, 184] },
+  you: { burgholzli: [44, 56], shore: [54, 86], kusnacht: [82, 116], upper: [80, 156], bollingen: [82, 178], dream: [108, 44], below: [16, 128], above: [47, 180] },
   trees: [[8, 58], [58, 62], [114, 70], [70, 80], [114, 104], [8, 160], [20, 172], [34, 184], [14, 192], [56, 192], [66, 60]],
   boat: [100, 189],
 };
@@ -87,6 +87,9 @@ const SCENES: Record<string, () => Pixels> = {
   // curtains, a stage and a mask, and dark water below
   below: () => new Pixels(25, 17, 1).rect(0, 0, 25, 2, 4).rect(0, 0, 4, 11, 4).rect(21, 0, 4, 11, 4).rect(1, 0, 1, 11, 12).rect(23, 0, 1, 11, 12).rect(3, 10, 19, 1, 6)
     .stamp(['.wwwww.', 'wwwwwww', 'w..w..w', 'wwwwwww', '.w...w.', '..www..'], { w: 15 }, 9, 3).rect(0, 11, 25, 6, 0).dots('4,13 5,13 11,14 12,14 18,13 19,13 8,16 15,16', 3),
+  // the column, the gallery, and the stair up to the little door
+  above: () => new Pixels(25, 17, 0).rect(0, 0, 3, 17, 4).rect(22, 0, 3, 17, 4).rect(3, 9, 19, 1, 14).rect(3, 10, 19, 1, 4).rect(8, 11, 9, 1, 6).rect(10, 12, 5, 1, 4).rect(11, 13, 3, 4, 6)
+    .rect(12, 8, 2, 1, 15).rect(14, 7, 2, 1, 15).rect(16, 6, 2, 1, 15).rect(18, 5, 4, 1, 15).rect(19, 2, 2, 3, 14),
 };
 const UNKNOWN = ['.ooooo.', 'oo...oo', '.....oo', '...ooo.', '...oo..', '.......', '...oo..'];
 

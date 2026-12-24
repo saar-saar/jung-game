@@ -127,7 +127,7 @@ export class Synth {
   room(id: TuneId, to: AudioNode) {
     const t = TUNES[id];
     const soft = this.filter('lowpass', id === 'below' ? 1500 : id === 'ward' ? 2600 : 3000, 0.3, to);
-    const input = this.gain({ path: 1, ward: 1.6, house: 1.15, below: 0.75, dream: 1.3, tower: 0.75 }[id], soft);
+    const input = this.gain({ path: 1, ward: 1.6, house: 1.15, below: 0.75, dream: 1.3, tower: 0.75, hall: 0.9 }[id], soft);
     const echo = this.ctx.createDelay(3);
     echo.delayTime.value = t.beat * (t.beats === 3 ? 1 : 1.5);
     const back = this.gain(0.35, echo);
@@ -146,7 +146,7 @@ export class Synth {
     const at = when + n.at * t.beat;
     const long = n.beats * t.beat;
     const midi = n.midi - (n.voice === 'tick' ? 0 : lower);
-    const slow = id === 'below' || id === 'tower';
+    const slow = id === 'below' || id === 'tower' || id === 'hall';
     if (n.voice === 'tick') this.burst(room, at, 0.035, n.loud * 1.1, midi * 30, midi * 26, 4);
     else if (n.voice === 'bass') this.tone(room, at, long, midi, n.loud * (slow ? 0.24 : 0.2), 'triangle', { attack: slow ? 0.09 : 0.012, fall: slow ? 0.25 : 0.5, release: slow ? 0.5 : 0.1 });
     else if (n.voice === 'second') this.tone(room, at, long, midi, n.loud * 0.2, slow ? 'triangle' : 0.125, { attack: slow ? 0.2 : 0.01, fall: 0.5, release: slow ? 0.6 : 0.1 });

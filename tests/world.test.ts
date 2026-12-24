@@ -12,7 +12,10 @@ const reached = explore(maps, { map: maps.find((m) => m.id === begin.map)!, x: b
 const canStand = (map: string, x: number, y: number) => reached.has(`${map}:${x},${y}`);
 
 describe('maps', () => {
-  it('have names of their own across all places', () => expect(new Set(maps.map((m) => m.id)).size).toBe(maps.length));
+  it('have names of their own across all places and dreams', () => {
+    const names = [...maps, ...LEVELS].map((m) => m.id);
+    expect(new Set(names).size).toBe(names.length);
+  });
   it('can all be reached on foot from the first gate', () => {
     const seen = new Set([...reached.values()].map((r) => r.spot.map.id));
     expect([...seen].sort()).toEqual(maps.map((m) => m.id).sort());
