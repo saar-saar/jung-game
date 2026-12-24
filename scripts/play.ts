@@ -1,13 +1,15 @@
 /**
- * Plays the built game in a real browser: walks from the gate to the desk upstairs with key presses, opens every
- * entry, talks to everyone, takes the word test, and repeats the essentials on a phone. Screenshots go to shots/.
+ * Plays the built game in a real browser: walks with key presses, opens every entry, talks to everyone, takes the word
+ * test, goes down into the descent and comes out both ways, and repeats the essentials on a phone.
+ * Screenshots go to shots/.
  */
 import { createRequire } from 'node:module';
 import { mkdirSync } from 'node:fs';
 import { WORDS } from '../src/association.ts';
 import type { Facing } from '../src/art/people.ts';
-import type { Thing, WorldMap } from '../src/world/types.ts';
-import { burgholzli as place } from '../src/world/burgholzli.ts';
+import { marksBelow } from '../src/world/descent.ts';
+import { PLACES } from '../src/world/places.ts';
+import { isWay, type Sight, type WorldMap } from '../src/world/types.ts';
 import { explore, STEP } from '../src/world/world.ts';
 import { entries } from './load-content.ts';
 
@@ -19,11 +21,13 @@ mkdirSync(new URL('../shots/', import.meta.url), { recursive: true });
 const problems: string[] = [];
 const check = (ok: unknown, what: string) => { if (!ok) problems.push(what); };
 const KEY: Record<Facing, string> = { up: 'ArrowUp', down: 'ArrowDown', left: 'ArrowLeft', right: 'ArrowRight' };
-const mapById = (id: string) => place.maps.find((m) => m.id === id)!;
-const startSpot = { map: mapById(place.start.map), x: place.start.x, y: place.start.y };
+const maps = PLACES.flatMap((p) => p.maps);
+const mapById = (id: string) => maps.find((m) => m.id === id)!;
+const begin = PLACES[0].start;
+const startSpot = { map: mapById(begin.map), x: begin.x, y: begin.y };
 
 /** A square to stand on, and the direction to face, for each thing in the world. */
-const reachable = [...explore(place.maps, startSpot).values()];
+const reachable = [...explore(maps, startSpot).values()];
 function besides(map: WorldMap, ch: string) {
   for (const { spot, path } of reachable) {
     if (spot.map !== map) continue;
@@ -33,7 +37,7 @@ function besides(map: WorldMap, ch: string) {
   }
   throw new Error(`cannot stand beside "${ch}"`);
 }
-const things = place.maps.flatMap((m) => Object.entries(m.marks).filter(([, k]) => k.thing.kind !== 'door').map(([ch, k]) => ({ map: m, ch, thing: k.thing as Thing })));
+const things = maps.flatMap((m) => Object.entries(m.marks).filter(([, k]) => !isWay(k.thing)).map(([ch, k]) => ({ map: m, ch, thing: k.thing as Sight })));
 
 const browser = await chromium.launch();
 async function open(options: object, save?: object) {
@@ -106,23 +110,96 @@ async function visitEverything(list: typeof things) {
     const page = await open(wide, { read: [], notebook: '', at: spot });
     await page.click('#start');
     await page.waitForTimeout(80);
-    if (['1', '4', '6', 'q', 'a'].includes(ch)) await page.screenshot({ path: shot(`world-${map.id}-${ch}`) });
+    if (['1', '6', 'q', 'a', 'x', '9'].includes(ch)) await page.screenshot({ path: shot(`world-${map.id}-${ch}`) });
     await page.keyboard.press('Space');
-    if (thing.kind === 'entry') {
-      const entry = entries.find((e) => e.id === thing.id)!;
-      check((await page.locator('.entry h2').textContent({ timeout: 3000 })) === entry.title, `${thing.id}: opens`);
-      check((await page.locator('.entry .sources li').count()) > 0, `${thing.id}: lists sources`);
-      check(await page.evaluate(() => { const d = document.querySelector('dialog')!; return d.scrollWidth <= d.clientWidth; }), `${thing.id}: fits its width`);
-      if (['complex', 'spielrein', 'shoemaker'].includes(thing.id)) await page.screenshot({ path: shot(`entry-${thing.id}`) });
-      await page.keyboard.press('Escape');
-      await page.waitForSelector('dialog', { state: 'detached', timeout: 2000 }).catch(() => problems.push(`${thing.id}: Escape should close it`));
-    } else if (thing.kind !== 'door') {
-      for (const line of thing.lines) {
-        check((await page.locator('#talk-line').textContent()) === line, `${map.id} "${ch}": says "${line}"`);
-        if (ch === 'j') await page.screenshot({ path: shot('talk') });
-        await page.keyboard.press('Space');
-      }
-      check(await page.locator('#talk').isHidden(), `${map.id} "${ch}": conversation ends`);
+    await seeThrough(page, thing, `${map.id} "${ch}"`, 'Space');
+    await page.context().close();
+  }
+}
+/** Reads an entry or a conversation to its end. */
+async function seeThrough(page: any, thing: Sight, where: string, next: string) {
+  if (thing.kind === 'entry') {
+    const entry = entries.find((e) => e.id === thing.id)!;
+    check((await page.locator('.entry h2').textContent({ timeout: 3000 })) === entry.title, `${thing.id}: opens`);
+    check((await page.locator('.entry .sources li').count()) > 0, `${thing.id}: lists sources`);
+    check(await page.evaluate(() => { const d = document.querySelector('dialog')!; return d.scrollWidth <= d.clientWidth; }), `${thing.id}: fits its width`);
+    if (['complex', 'shoemaker', 'africa', 'philemon', 'types', 'redbook'].includes(thing.id)) await page.screenshot({ path: shot(`entry-${thing.id}`) });
+    await page.keyboard.press('Escape');
+    await page.waitForSelector('dialog', { state: 'detached', timeout: 2000 }).catch(() => problems.push(`${thing.id}: Escape should close it`));
+    return;
+  }
+  for (const line of thing.lines) {
+    check((await page.locator('#talk-line').textContent()) === line, `${where}: says "${line}"`);
+    if (thing.kind === 'person' && thing.name === 'Porter') await page.screenshot({ path: shot('talk') });
+    await page.keyboard.press(next);
+  }
+  check(await page.locator('#talk').isHidden(), `${where}: conversation ends`);
+}
+
+const isAt = (page: any, pattern: string, what: string, timeout = 8000) =>
+  page.waitForFunction((p: string) => new RegExp(p).test(document.documentElement.dataset.at!), pattern, { polling: 'raf', timeout })
+    .catch(async () => { throw new Error(`${what}: still at ${await at(page)}`); });
+
+/** Down the hatch, across the stage to the mask, and awake again. All with real key presses. */
+async function goDown() {
+  const page = await open(wide, { read: [], notebook: '', at: { map: 'boathouse', x: 7, y: 5, facing: 'up' } });
+  await page.click('#start');
+  await page.keyboard.down('ArrowUp');
+  await isAt(page, '^below:', 'steps onto the hatch');
+  await page.keyboard.up('ArrowUp');
+  await page.waitForTimeout(500);
+  await page.screenshot({ path: shot('below-arrive') });
+  await page.keyboard.down('ArrowDown');
+  await isAt(page, '^below:6,10:.*still', 'climbs down');
+  await page.keyboard.up('ArrowDown');
+  await page.keyboard.down('ArrowRight');
+  await isAt(page, '^below:14,10', 'walks right');
+  await page.keyboard.down('Space');
+  await isAt(page, '^below:1[5-8],9', 'jumps onto the platform');
+  await page.keyboard.up('Space');
+  await page.keyboard.up('ArrowRight');
+  await isAt(page, 'still$', 'lands');
+  const [x] = (await at(page)).split(':')[1].split(',').map(Number);
+  if (x > 16) { await page.keyboard.down('ArrowLeft'); await isAt(page, '^below:16,', 'steps back'); await page.keyboard.up('ArrowLeft'); }
+  await isAt(page, 'still$', 'stands');
+  await page.screenshot({ path: shot('below-stage') });
+  check((await page.locator('#prompt').textContent()) === 'Enter to look', 'below: says how to look');
+  await page.keyboard.press('Enter');
+  check((await page.locator('.entry h2').textContent({ timeout: 3000 })) === 'The mask', 'below: the mask opens');
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('dialog', { state: 'detached', timeout: 2000 });
+  check((await at(page)).startsWith('below:'), 'below: closing a page does not wake you');
+  await page.keyboard.press('Escape');
+  await isAt(page, '^boathouse:7,4:.*still', 'Escape wakes you in the boathouse');
+  await page.waitForTimeout(300);
+  await page.screenshot({ path: shot('boathouse') });
+  await page.context().close();
+}
+
+/** Every figure below, then out through the monster. */
+async function visitBelow() {
+  const gate = reachable.find((r) => r.spot.map.id === 'garden')!;
+  for (const [name, at] of [['title-kusnacht', { map: 'garden', x: gate.spot.x, y: gate.spot.y }], ['title-below', { map: 'below', x: 14, y: 10 }]] as const) {
+    const page = await open(wide, { read: [], notebook: '', at: { ...at, facing: 'down' } });
+    await page.waitForTimeout(300);
+    await page.screenshot({ path: shot(name) });
+    await page.context().close();
+  }
+  for (const m of marksBelow) {
+    if (m.thing.kind === 'door') continue;
+    const page = await open(wide, { read: [], notebook: '', at: { map: 'below', x: m.x, y: m.y, facing: 'down' } });
+    await page.click('#start');
+    await isAt(page, `^below:${m.x},${m.y}:.*still$`, `below "${m.ch}": starts where it was saved`);
+    await page.waitForTimeout(350);
+    if (['2', '3', '4', '5', '6', '8', 'a', 'd'].includes(m.ch)) await page.screenshot({ path: shot(`below-${m.ch}`) });
+    await page.keyboard.press('Enter');
+    await seeThrough(page, m.thing as Sight, `below "${m.ch}"`, 'Space');
+    if (m.ch === '8') {
+      await page.keyboard.down('ArrowRight');
+      await isAt(page, '^garden:', 'walks out through the monster');
+      await page.keyboard.up('ArrowRight');
+      await page.waitForTimeout(500);
+      await page.screenshot({ path: shot('garden-after') });
     }
     await page.context().close();
   }
@@ -150,11 +227,26 @@ async function phone() {
   await page.locator('#open-about').tap();
   await page.screenshot({ path: shot('phone-about') });
   await page.context().close();
+
+  const down = await open(devices['iPhone 13'], { read: [], notebook: '', at: { map: 'below', x: 14, y: 10, facing: 'down' } });
+  await down.tap('#start');
+  await isAt(down, '^below:14,10:.*still$', 'phone: starts below');
+  await down.waitForTimeout(400);
+  await down.screenshot({ path: shot('phone-below') });
+  const jump = (await down.locator('#jump').boundingBox())!;
+  await down.mouse.move(jump.x + 40, jump.y + 40);
+  await down.mouse.down();
+  await isAt(down, '^below:14,[89]:', 'phone: the button jumps');
+  await down.mouse.up();
+  await isAt(down, 'still$', 'phone: lands');
+  await down.tap('#wake');
+  await isAt(down, '^boathouse:', 'phone: the button wakes you');
+  await down.context().close();
 }
 
-const third = Math.ceil(things.length / 3);
-const results = await Promise.allSettled([walkThrough(), phone(), ...[0, 1, 2].map((i) => visitEverything(things.slice(i * third, (i + 1) * third)))]);
+const part = Math.ceil(things.length / 4);
+const results = await Promise.allSettled([walkThrough(), goDown(), visitBelow(), phone(), ...[0, 1, 2, 3].map((i) => visitEverything(things.slice(i * part, (i + 1) * part)))]);
 for (const r of results) if (r.status === 'rejected') problems.push(String(r.reason));
 await browser.close();
 if (problems.length) { console.error(`Playthrough found problems:\n${problems.map((p) => `  - ${p}`).join('\n')}`); process.exit(1); }
-console.log(`Playthrough passed: ${things.length} things visited, word test completed, phone checked.`);
+console.log(`Playthrough passed: ${things.length + marksBelow.filter((m) => m.thing.kind !== 'door').length} things visited, word test completed, descent entered and left both ways, phone checked.`);

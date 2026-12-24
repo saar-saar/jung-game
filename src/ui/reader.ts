@@ -7,7 +7,7 @@ import { h, openSheet } from './dom.ts';
 const CHECKED: Record<Source['checked'], string> = {
   passages: 'We read the cited passages in the source itself.',
   abstract: 'We read the abstract or summary only, so nothing is quoted from it.',
-  unopened: 'Not read yet.',
+  unopened: 'We haven’t opened this one.',
 };
 
 export function markImage(grade: Grade, palette: Palette) {
@@ -53,7 +53,7 @@ export function openEntry(entry: Entry, palette: Palette, actions: { write(): vo
         h('h3', null, 'Read further'),
         h('ul', null, entry.further.map((f) => {
           const s = source(f.s);
-          return h('li', null, h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.title), ` (${s.author.replace(/ \(ed\.\)$/, '')}, ${s.year}). ${f.note}`);
+          return h('li', null, h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.title), ` (${s.author.replace(/ \(ed\.\)$/, '')}, ${s.year}). ${f.note}`, s.checked === 'unopened' && h('span', { class: 'checked' }, ` ${CHECKED.unopened}`));
         })),
         h('h3', null, 'Sources'),
         h('ol', { class: 'sources' }, order.map((id, i) => h('li', { id: `source-${i + 1}`, tabindex: '-1' }, sourceLine(source(id)), source(id).checked === 'passages' && h('span', { class: 'at' }, `Used here: ${places(id)}. `), checkedLine(source(id))))))),

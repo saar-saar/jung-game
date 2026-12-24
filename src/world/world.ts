@@ -1,7 +1,7 @@
 /** Everything about moving through a map that can be reasoned about without a screen. */
 import type { Facing } from '../art/people.ts';
 import { TILES } from '../art/tiles.ts';
-import type { Thing, WorldMap } from './types.ts';
+import { isWay, type Thing, type WorldMap } from './types.ts';
 
 export const STEP: Record<Facing, [number, number]> = { up: [0, -1], down: [0, 1], left: [-1, 0], right: [1, 0] };
 const OUTSIDE = ' ';
@@ -48,6 +48,7 @@ export function explore(maps: WorldMap[], start: Spot): Map<string, { spot: Spot
       const [nx, ny] = [s.x + STEP[f][0], s.y + STEP[f][1]];
       if (isSolid(s.map, nx, ny)) continue;
       const thing = thingAt(s.map, nx, ny);
+      if (isWay(thing) && thing?.kind !== 'door') continue; // the descent has its own search
       const next: Spot = thing?.kind === 'door' ? arrival(maps, thing) : { map: s.map, x: nx, y: ny };
       if (seen.has(key(next))) continue;
       seen.set(key(next), { spot: next, path: [...path, f] });

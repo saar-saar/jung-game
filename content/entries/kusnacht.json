@@ -1,0 +1,599 @@
+[
+  {
+    "id": "march1917",
+    "title": "Signed at Küsnacht, March 1917",
+    "grade": "documented",
+    "body": [
+      {
+        "text": "In the third year of the war Jung finished a short book on the unconscious and dated the preface from this village. “This war has inexorably shown to the man of culture that he is still a barbarian.” It showed as well, he thought, what comes of holding a neighbour “responsible for his own bad qualities”.",
+        "cites": [{ "s": "cp1920", "at": "ch. XIV, preface, p. 353" }]
+      },
+      {
+        "text": "What nations do, individuals do, and it won’t stop in the one before it stops in the other. “The great problems of humanity have never been solved by universal laws, but always and only by a remodelling of the attitude of the individual.”",
+        "cites": [{ "s": "cp1920", "at": "ch. XIV, preface, p. 353" }]
+      }
+    ],
+    "question": "He wrote this sixteen years before the papers on the desk upstairs. Read those too. Does this page still say the same thing?",
+    "further": [{ "s": "cp1920", "note": "The preface to chapter XIV. Two pages, from the middle of the war." }]
+  },
+  {
+    "id": "knife",
+    "title": "New hilt, new blade",
+    "grade": "disputed",
+    "body": [
+      {
+        "text": "Freud had picked his successor. Looking back in 1914, he wrote that he had felt “this person could be only C. G. Jung”, and that it had been “a very unfortunate choice”.",
+        "cites": [{ "s": "freud1914", "at": "p. 35" }]
+      },
+      {
+        "text": "Did Jung leave, or was he told he had left? In September 1912 he lectured in New York on where he and Freud differed. In the introduction he denies that anything has broken: “It has been wrongly assumed that my attitude denotes a ‘split’ in the psychoanalytic movement. Such a schism can only exist where faith is concerned.” He calls what he is doing “a modest and moderate criticism”.",
+        "cites": [{ "s": "fordham1915", "at": "Introduction, p. 2" }]
+      },
+      {
+        "text": "Freud answered with an old joke about a knife. Jung “has changed the hilt, has inserted into it a new blade, and because the same trademark is engraved on it he requires of us that we regard the instrument as the former one”.",
+        "cites": [{ "s": "freud1914", "at": "p. 58" }]
+      },
+      {
+        "text": "Christine Doran reads the quarrel through what the two men felt as much as through what they taught. Rage and anxiety ran high on both sides, and by this account they got into the theories too.",
+        "cites": [{ "s": "doran2017", "at": "abstract" }]
+      }
+    ],
+    "question": "The last time you fell out with someone over an idea, how much of it was the idea?",
+    "further": [
+      { "s": "freud1914", "note": "Freud’s version, written while it still hurt. The last part is about Jung." },
+      { "s": "fordham1915", "note": "Jung’s version, two years earlier and much more polite." },
+      { "s": "letters", "note": "Jung’s side of the correspondence: 193 letters in German, in his own handwriting." }
+    ]
+  },
+  {
+    "id": "munich",
+    "title": "Munich, September 1913",
+    "grade": "documented",
+    "body": [
+      {
+        "text": "The psychoanalysts met in Munich with Jung in the chair. He was re-elected president, but two fifths of those present refused him their support. Freud, who thought he had run the meeting badly, remembered how it ended: “We took leave from one another without feeling the need to meet again!”",
+        "cites": [{ "s": "freud1914", "at": "p. 37" }]
+      },
+      {
+        "text": "At that same congress Jung read a paper on two ways of facing the world, one turned outward and one turned inward. He proposed to call them “extroversion” and “introversion”. Then he applied it to the profession. Freud’s theory leans one way, he said, and that of Alfred Adler the other. “The difficult task of elaborating a psychology which should pay equal attention to the two types of mentality belongs to the future.”",
+        "cites": [{ "s": "cp1920", "at": "ch. XI, pp. 288 and 297–298" }]
+      },
+      {
+        "text": "He stepped down as president the next May. The Zurich society left in July.",
+        "cites": [{ "s": "zervas2025", "at": "abstract" }]
+      }
+    ],
+    "question": "Think of a quarrel you never settled. Could each of you have been describing the same thing from where you stood?",
+    "further": [
+      { "s": "cp1920", "note": "Chapter XI is the Munich paper. Twelve pages, and two words you know." },
+      { "s": "zervas2025", "note": "The months between Munich and the outbreak of war." }
+    ]
+  },
+  {
+    "id": "libido",
+    "title": "Nothing but energy",
+    "grade": "idea",
+    "body": [
+      {
+        "text": "This is what the break was about on paper. Libido, for Freud, was sexual. Jung thought the word had long outgrown that meaning in Freud’s own school, and he wanted to say so openly: “We conceive libido now simply as energy”.",
+        "cites": [{ "s": "fordham1915", "at": "pp. 35 and 40" }]
+      },
+      {
+        "text": "He means “that energy which manifests itself by vital processes, which is subjectively perceived as aspiration, longing and striving”. In a small child all of it goes into feeding. As the body grows it finds other places to go. Sexuality is the last of them, and the strongest.",
+        "cites": [{ "s": "fordham1915", "at": "pp. 40–41" }]
+      }
+    ],
+    "since": {
+      "text": "Freud found the new libido “equally mysterious and incomprehensible alike to fools and to the wise”. Mental energy, his own version included, was later attacked from inside psychoanalysis. By 1977, Don Swanson notes, most critics wanted to drop it, while many practising analysts called it essential.",
+      "cites": [
+        { "s": "freud1914", "at": "p. 54" },
+        { "s": "swanson1977", "at": "abstract" }
+      ]
+    },
+    "question": "What did you use to want badly that you no longer want at all? Where did the wanting go?",
+    "further": [
+      { "s": "fordham1915", "note": "The chapter called “The Conception of Libido”, from page 27." },
+      { "s": "swanson1977", "note": "Why the word energy explains less than it seems to." }
+    ]
+  },
+  {
+    "id": "types",
+    "title": "Psychological Types",
+    "grade": "idea",
+    "body": [
+      {
+        "text": "The book, he says, is “the fruit of nearly twenty years’ work” and of “personal dealings with friend and with foe”. It starts with the pair he had put forward in Munich, and with a warning people tend to skip: “every individual possesses both mechanisms”. Only the balance between them makes a type.",
+        "cites": [{ "s": "types1923", "at": "Foreword, p. 7; Introduction, p. 10" }]
+      },
+      {
+        "text": "To these he adds four functions: thinking, feeling, sensation and intuition. Why four? “I can give no a priori reason for selecting just these four as basic functions”. Long experience had suggested them, and that was all he claimed.",
+        "cites": [{ "s": "types1923", "at": "ch. XI, definition 22, p. 547" }]
+      },
+      {
+        "text": "He doesn’t leave himself out. “One sees what one can best see from oneself”, he writes about psychologists. A theory of the mind is also a self-portrait.",
+        "cites": [{ "s": "types1923", "at": "ch. I, p. 16" }]
+      }
+    ],
+    "since": {
+      "text": "The Myers-Briggs questionnaire was built on this theory, and the types have not come out of it well. McCrae and Costa found no separate kinds of people, only four scales on which people differ by degrees. They concluded that Jung’s theory is wrong or that the questionnaire doesn’t capture it. When Tammy Bess and colleagues rescored about 12,000 people, most landed near the middle.",
+      "cites": [
+        { "s": "mccrae1989", "at": "abstract" },
+        { "s": "bess2002", "at": "abstract" }
+      ]
+    },
+    "question": "Introvert or extravert? Now think of the last time the other one was true.",
+    "further": [
+      { "s": "types1923", "note": "Start with the introduction, then the definitions at the back. The type portraits people quote are in chapter X." },
+      { "s": "mccrae1989", "note": "The study itself: 468 people and two questionnaires." }
+    ]
+  },
+  {
+    "id": "moltzer",
+    "title": "A footnote on page 569",
+    "grade": "documented",
+    "body": [
+      {
+        "text": "It stands under the definition of intuition, in small type. “The merit of having discovered the existence of this type is due to Miss M. Moltzer.” The type is the intuitive.",
+        "cites": [{ "s": "types1923", "at": "ch. XI, definition 35, p. 569 n. 1" }]
+      },
+      {
+        "text": "Mary Moltzer was his assistant. He thanks her for helping to translate the New York lectures. The analysis of an eleven-year-old girl that fills the end of that book was her work, as he says. When he came to define libido in his Munich paper, the footnote that explains it is a quotation signed with her name.",
+        "cites": [
+          { "s": "fordham1915", "at": "Introduction, p. 3; pp. 112–113" },
+          { "s": "cp1920", "at": "ch. XI, p. 288 and note" }
+        ]
+      }
+    ],
+    "question": "Whose name belongs in the footnote to your best idea?",
+    "further": [
+      { "s": "types1923", "note": "Page 569. In the index she has one line." },
+      { "s": "fordham1915", "note": "The girl’s case, from page 113." }
+    ]
+  },
+  {
+    "id": "emma",
+    "title": "Emma Jung’s desk",
+    "grade": "documented",
+    "body": [
+      {
+        "text": "Emma Jung (1882–1955) lived and worked with him, and saw patients of her own. One of the first was a patient of his who had dreamed that Emma had something for her. After that, many people in their circle were analysed by at least two of the three: him, her and Toni Wolff.",
+        "cites": [
+          { "s": "emma2024", "at": "publisher’s description" },
+          { "s": "anthony2017a", "at": "abstract" }
+        ]
+      },
+      {
+        "text": "Her first publication came in 1931, twenty-seven years into the marriage. Much else stayed in the family archive: journals, dreams, drawings, lectures. A selection came out in 2024. According to its publisher she may have been the one who came up with the animus, an idea that carries his name.",
+        "cites": [
+          { "s": "anthony2017a", "at": "abstract" },
+          { "s": "emma2024", "at": "publisher’s description" }
+        ]
+      }
+    ],
+    "question": "What does someone close to you do well that you have only ever mentioned in passing?",
+    "further": [
+      { "s": "emma2024", "note": "Her own notebooks, drawings and lectures, in English for the first time." },
+      { "s": "anthony2017a", "note": "The people who gathered around the house, and what Emma and Toni Wolff did there." }
+    ]
+  },
+  {
+    "id": "toni",
+    "title": "The third chair",
+    "grade": "documented",
+    "body": [
+      {
+        "text": "Toni Wolff, born in 1888, came to Jung for analysis. She became his assistant, then an analyst herself, and his lover. Her work for him, as Maggy Anthony describes it, was mostly research into the images that were coming up out of his own unconscious.",
+        "cites": [
+          { "s": "anthony2017b", "at": "abstract" },
+          { "s": "stephens2018", "at": "abstract" },
+          { "s": "adams2003", "at": "abstract" }
+        ]
+      },
+      {
+        "text": "Gerhard Wehr credits her with the idea of the Psychological Club in Zurich, where people met to work on this psychology together. The first scholarly book about her appeared in 2017.",
+        "cites": [
+          { "s": "adams2003", "at": "abstract" },
+          { "s": "stephens2018", "at": "abstract" }
+        ]
+      },
+      {
+        "text": "What the arrangement cost, and whom, is told differently by different people. Susan Roberts puts her in a line with Helene Preiswerk and Sabina Spielrein: women who guided Jung into the unconscious and whom he then left behind.",
+        "cites": [{ "s": "roberts2020", "at": "abstract" }]
+      }
+    ],
+    "question": "Three people knew this arrangement from the inside. Whose account would you want to read first, and what do you expect it to leave out?",
+    "further": [
+      { "s": "stephens2018", "note": "A review of Nan Savage Healy’s biography. A good way to decide whether to read the book." },
+      { "s": "roberts2020", "note": "The case against him, argued with some anger." }
+    ]
+  },
+  {
+    "id": "presidency",
+    "title": "The journal on the desk, 1933",
+    "grade": "documented",
+    "body": [
+      {
+        "text": "In the year Hitler came to power, Jung became president of the General Medical Society for Psychotherapy and editor of its journal, the Zentralblatt für Psychotherapie. He made it a condition that the society be rebuilt as an international and politically neutral body, outside the laws that brought German organisations into line with Nazism.",
+        "cites": [
+          { "s": "lammers2012", "at": "abstract" },
+          { "s": "moriarty2021", "at": "abstract" }
+        ]
+      },
+      {
+        "text": "In Germany it was a threatened profession with ambitions, and it did well out of being led by a relative of Hermann Göring. Jung had ambitions too. Besides keeping psychotherapy alive there and keeping it in touch with other countries, William Schoenl shows, he wanted his own school to gain ground.",
+        "cites": [
+          { "s": "cocks1997", "at": "abstract" },
+          { "s": "schoenl2016", "at": "abstract" }
+        ]
+      },
+      {
+        "text": "In 1934 he worked with a Zurich lawyer, Wladimir Rosenbaum, to soften what the anti-Jewish laws did to German Jewish colleagues. In that first period he also said things now and then that Schoenl, who does not think he was antisemitic as the Nazis were, calls antisemitic all the same.",
+        "cites": [
+          { "s": "lammers2012", "at": "abstract" },
+          { "s": "schoenl2016", "at": "abstract" }
+        ]
+      }
+    ],
+    "question": "At what point does staying in the room in order to help become lending the room your name?",
+    "further": [
+      { "s": "lammers2012", "note": "Works from letters of the 1930s that had not been published before, some of them printed in translation." },
+      { "s": "cocks1997", "note": "The history of the whole profession under Nazism. Jung is one figure in it, not the centre." }
+    ]
+  },
+  {
+    "id": "verdicts",
+    "title": "What they concluded",
+    "grade": "disputed",
+    "body": [
+      {
+        "text": "Criticism came early. In February 1934 Gustav Bally took him on in the Neue Zürcher Zeitung, and Schoenl finds him warier from that spring on, both of the Nazis and of what he said about Jews. Maurice Léon, of a Wall Street law firm, wanted him tried at Nuremberg.",
+        "cites": [
+          { "s": "schoenl2016", "at": "abstract" },
+          { "s": "moriarty2021", "at": "abstract" }
+        ]
+      },
+      {
+        "text": "Schoenl and Danielle Peck hold that nobody can maintain he was a Nazi sympathiser after May 1934. For January 1933 to February 1934, they say, one can still argue it either way. By October 1936 he was telling an audience in London worse things about Nazi Germany than he had ever said before.",
+        "cites": [
+          { "s": "schoenl2012", "at": "abstract" },
+          { "s": "schoenl2014", "at": "abstract" }
+        ]
+      },
+      {
+        "text": "Daniel Burston puts the question further back. In 1914 Freud wrote that Jung had seemed ready, for his sake, to give up “certain race-prejudices which he had so far permitted himself to indulge”. Jung denied it. Burston holds that his publications, speeches and letters bear Freud out, and finds next to it a warmth that Jung kept for Jewish mystics.",
+        "cites": [
+          { "s": "freud1914", "at": "p. 35" },
+          { "s": "burston2025", "at": "abstract" }
+        ]
+      },
+      {
+        "text": "Ann Lammers, with the unpublished letters in hand, came away thinking the record is in some places worse than people assume and in others better.",
+        "cites": [{ "s": "lammers2012", "at": "abstract" }]
+      }
+    ],
+    "question": "What would he have had to do in 1933 for you to call it enough? Would you have done it?",
+    "further": [
+      { "s": "schoenl2012", "note": "Takes the years 1933 to 1936 apart, which is the only way this question makes sense." },
+      { "s": "burston2025", "note": "The strongest case against him among these." }
+    ]
+  },
+  {
+    "id": "africa",
+    "title": "Page 434",
+    "grade": "documented",
+    "body": [
+      {
+        "text": "The short book of 1917 is one of the places where Jung sets out the collective unconscious. He wants an image for the part of the modern mind that has stayed undeveloped, and takes a Black man. What we have, he writes, is “a crust of civilization over a dark-skinned brute”.",
+        "cites": [{ "s": "cp1920", "at": "ch. XIV, p. 434" }]
+      },
+      {
+        "text": "In 1988 Farhad Dalal argued that this is no slip of the pen. Such views, in Dalal’s reading, are built into the foundations of two of the main ideas: the collective unconscious and individuation.",
+        "cites": [{ "s": "dalal1988", "at": "abstract" }]
+      },
+      {
+        "text": "Thirty years later, in November 2018, thirty-five Jungian clinicians and academics published an open letter in the journal that had printed Dalal. No adequate acknowledgement or apology had come from their field, they wrote. They named harm to the people Jung had written about, and racism in the structure of Jungian organisations.",
+        "cites": [
+          { "s": "openletter2019", "at": "abstract" },
+          { "s": "samuels2019", "at": "abstract" }
+        ]
+      },
+      {
+        "text": "Giovanni Sorge read the manuscript Jung wrote about his African journey of 1925–26, which has not been published. He finds the common equation of so-called primitive people with children and the mentally ill, and beside it doubt about the superiority of the white man. Andrew Samuels, who signed the letter, has no patience with the defence that Jung was only a man of his time.",
+        "cites": [
+          { "s": "sorge2024", "at": "abstract" },
+          { "s": "samuels2025", "at": "abstract" }
+        ]
+      }
+    ],
+    "question": "The idea many people love and the sentence nobody would defend are in the same chapter. What do you do with the chapter?",
+    "further": [
+      { "s": "openletter2019", "note": "The letter itself, with what its writers propose to do." },
+      { "s": "dalal1988", "note": "The paper it answers, thirty years late." },
+      { "s": "sorge2024", "note": "Uses the unpublished African manuscript. Doesn’t acquit him." }
+    ]
+  },
+  {
+    "id": "redbook",
+    "title": "The book he kept back",
+    "grade": "documented",
+    "body": [
+      {
+        "text": "From 1913 Jung wrote down what he met in fantasies he had brought on deliberately. He worked it up by hand, in German, in the manner of a medieval manuscript, with his own paintings, and was still at it around 1930. He called it Liber Novus. Everyone else calls it the Red Book.",
+        "cites": [
+          { "s": "mcniff2011", "at": "text of the review" },
+          { "s": "shamdasani2010", "at": "abstract" }, { "s": "lopes2024", "at": "abstract" }
+        ]
+      },
+      {
+        "text": "In his lifetime only a small circle saw it. According to its editor, Sonu Shamdasani, he feared for his standing as a scientist. After his death in 1961 the family kept it in a vault. It was published in 2009.",
+        "cites": [
+          { "s": "mcniff2011", "at": "text of the review" },
+          { "s": "lopes2024", "at": "abstract" }
+        ]
+      },
+      {
+        "text": "What does it change? In 1957 Jung said that everything he did afterwards had been working out what broke over him in those years. Mark Saban warns against taking that as permission to skip the rest. The mature psychology, as Saban sees it, comes from experience and reflection meeting each other, and is not a pale copy of the Red Book.",
+        "cites": [
+          { "s": "owens2011", "at": "abstract" },
+          { "s": "saban2026", "at": "abstract" }
+        ]
+      }
+    ],
+    "question": "What have you made that you would only show to three people? Which three?",
+    "further": [
+      { "s": "redbook2009", "note": "Look for the large facsimile in a library. The paintings are under copyright, so you won’t find them here." },
+      { "s": "shamdasani2010", "note": "The editor and a Jungian analyst talking it over, three months after it came out." }
+    ]
+  },
+  {
+    "id": "october1913",
+    "title": "October 1913",
+    "grade": "disputed",
+    "body": [
+      {
+        "text": "A month after Munich the visions began, and he started writing them down in a journal. Three more came in June and early July of 1914. In August came the war. To Jung that proved the visions right: they had been about more than himself.",
+        "cites": [
+          { "s": "zervas2025", "at": "abstract" },
+          { "s": "odajnyk2010", "at": "abstract" }
+        ]
+      },
+      {
+        "text": "He had been afraid that he was losing his mind. Those who have studied it don’t agree on what to call it. Lucinda Hill writes of a breakdown that lasted from 1912 to 1916. Fatih Incekara and Jan Dirk Blom went through the published journals and see no psychosis. They see a man with extraordinarily vivid mental images, something for which there was no word at the time.",
+        "cites": [
+          { "s": "ferrell2015", "at": "abstract" },
+          { "s": "lhill2022", "at": "abstract" },
+          { "s": "incekara2024", "at": "abstract" }
+        ]
+      }
+    ],
+    "question": "If an image came to you that strongly, whom would you tell? What would you want that person not to say?",
+    "further": [
+      { "s": "incekara2024", "note": "Two researchers read his journals for what he saw, heard and sensed, and in what state he was at the time. Free to read." },
+      { "s": "odajnyk2010", "note": "How he himself tied the visions to the war." }
+    ]
+  },
+  {
+    "id": "drop",
+    "title": "Letting yourself drop",
+    "grade": "idea",
+    "body": [
+      {
+        "text": "Between 1913 and 1916 Jung experimented on himself. He would let himself drop into a fantasy, watch what came, and if a figure in it spoke, he answered. Later he called it active imagination.",
+        "cites": [{ "s": "lopes2024", "at": "abstract" }]
+      },
+      {
+        "text": "In public he gave the theory and kept the diary to himself. Fantasy, he told his Zurich colleagues in 1916, has a bad name because people take it literally. Yet it is “the creative soil for everything that has ever brought development to humanity”.",
+        "cites": [
+          { "s": "cp1920", "at": "ch. XV, p. 468" },
+          { "s": "mcniff2011", "at": "text of the review" }
+        ]
+      }
+    ],
+    "since": {
+      "text": "By 1927 his students were using it, not all of them convinced, and later it went out of fashion. Murray Stein still counts it among the pillars of Jungian work and insists that it is a conversation you are answerable for, not a daydream. We found no controlled test of the method. As of 2018 there had been no randomised trial of Jungian therapy as a whole either, though the simpler studies that exist do show people getting better.",
+      "cites": [
+        { "s": "loscalzo2025", "at": "abstract" },
+        { "s": "stein2026", "at": "abstract" },
+        { "s": "roesler2018", "at": "abstract" }
+      ]
+    },
+    "question": "What you are walking through is a drawing, made from what others have written about his journals. What would yours look like?",
+    "further": [
+      { "s": "loscalzo2025", "note": "What the method is, step by step, and where it came from." },
+      { "s": "stein2026", "note": "Also covers what can go wrong." }
+    ]
+  },
+  {
+    "id": "persona",
+    "title": "The mask",
+    "grade": "idea",
+    "body": [
+      {
+        "text": "The word persona, Jung told his colleagues in 1916, is an excellent one, because it “was originally the mask which an actor wore, that served to indicate the character in which he appeared”. You take it for your own face. He thinks it is “a mask which simulates individuality”.",
+        "cites": [{ "s": "cp1920", "at": "ch. XV, p. 457" }]
+      },
+      {
+        "text": "Look behind it and you don’t find a truer you. You find what everybody has. The persona “was only the mask of the collective psyche”.",
+        "cites": [{ "s": "cp1920", "at": "ch. XV, pp. 457–458" }]
+      }
+    ],
+    "since": {
+      "text": "By 1921 it had become something more everyday: a role that has “come into existence for reasons of adaptation or necessary convenience”. That part is easy to recognise. What he put behind the mask, a layer of images shared by all of us, is what later researchers have found hardest to support.",
+      "cites": [
+        { "s": "types1923", "at": "ch. XI, definition 48, p. 591" },
+        { "s": "roesler2012", "at": "abstract" }
+      ]
+    },
+    "question": "Which of your roles would you keep up if nobody were watching?",
+    "further": [
+      { "s": "cp1920", "note": "Chapter XV, “The Conception of the Unconscious”. The lecture where the word gets its Jungian meaning." },
+      { "s": "types1923", "note": "Definition 48, on soul and persona, with a man who is an angel in the street and a devil at home." }
+    ]
+  },
+  {
+    "id": "layers",
+    "title": "Below the personal",
+    "grade": "idea",
+    "body": [
+      {
+        "text": "First comes what you yourself have forgotten or pushed away. Jung calls that the personal unconscious, and it can be brought back up. Under it he puts a second layer, “quite detached from what is personal”. Its contents may be found in every head. In 1917 he still called it “the absolute or collective unconscious”.",
+        "cites": [{ "s": "cp1920", "at": "ch. XIV, p. 410; ch. XV, p. 457" }]
+      },
+      {
+        "text": "He was careful about one thing, and it often gets lost. He did not say that we inherit pictures. “I do not hereby assert the transmission of representations, but only of the possibility of such representations, which is a very different thing.”",
+        "cites": [{ "s": "cp1920", "at": "ch. XIV, p. 410" }]
+      }
+    ],
+    "since": {
+      "text": "Christian Roesler, himself a Jungian, reviewed the debate and found no firm scientific foundation for the claim that complex patterns such as the hero myth reach every human being. At a conference in Basel in 2018 most speakers on the subject doubted the biological version and looked elsewhere, to culture for example. For an unconscious mind as such, and for complexes, they saw solid evidence.",
+      "cites": [
+        { "s": "roesler2012", "at": "abstract" },
+        { "s": "roesler2019", "at": "abstract" }
+      ]
+    },
+    "question": "Think of an image that has always frightened you and that you never met in real life. Where could you have got it?",
+    "further": [
+      { "s": "cp1920", "note": "Chapter XIV, section V, where the second layer comes in." },
+      { "s": "roesler2012", "note": "How such patterns might travel, if not through inheritance." }
+    ]
+  },
+  {
+    "id": "hero",
+    "title": "The hero has to go",
+    "grade": "account",
+    "body": [
+      {
+        "text": "In the Red Book Jung finds that he must give up the hero in himself. Sonu Shamdasani and John Beebe don’t read that as a private matter only. By their reading, Jung thought he had had a share in the self-regarding spirit that led up to the war, and meant to answer for it.",
+        "cites": [{ "s": "shamdasani2010", "at": "abstract" }]
+      },
+      {
+        "text": "Then the way goes down. He is led on a journey to Hell, in fantasy, and takes up what he calls the lament of the dead.",
+        "cites": [{ "s": "shamdasani2010", "at": "abstract" }]
+      }
+    ],
+    "question": "Which of your victories would you be better off without?",
+    "further": [{ "s": "shamdasani2010", "note": "The conversation in which they work this out." }]
+  },
+  {
+    "id": "elijah",
+    "title": "An old man and Salome",
+    "grade": "account",
+    "body": [
+      {
+        "text": "Two figures from the Bible who never meet there turn up here together: the prophet Elijah, and Salome. Jung talked with both.",
+        "cites": [
+          { "s": "boechat2017", "at": "abstract" },
+          { "s": "boccassini2025", "at": "abstract" }
+        ]
+      },
+      {
+        "text": "Walter Boechat uses this meeting to show that the Red Book works on two levels, the first of which simply tells what happened, in plain and emotional language. Daniela Boccassini follows the two backwards. Elijah belongs with Philemon, she finds, Salome with what Jung would call the anima, and their family tree runs through Islamic and Gnostic sources to ancient Egypt.",
+        "cites": [
+          { "s": "boechat2017", "at": "abstract" },
+          { "s": "boccassini2025", "at": "abstract" }
+        ]
+      }
+    ],
+    "question": "If two people who have never met turned up side by side in a dream of yours, who would they be?",
+    "further": [
+      { "s": "boechat2017", "note": "How the Red Book is put together. Useful before you open it." },
+      { "s": "boccassini2025", "note": "The ancestry of the figures, as far back as Jung tried to trace it." }
+    ]
+  },
+  {
+    "id": "philemon",
+    "title": "Philemon",
+    "grade": "account",
+    "body": [
+      {
+        "text": "Of all the figures he talked with, this old man became one of the most important. He didn’t come from nowhere. Fabiana Lopes da Silveira shows that Jung remade him from Ovid’s Metamorphoses and Goethe’s Faust, with a good deal of late antique magic, alchemy and Hermetic writing that Jung had been reading.",
+        "cites": [{ "s": "lopes2024", "at": "abstract" }]
+      },
+      {
+        "text": "From him the line runs on to what Jung later described as the archetype of the wise old man. First came the figure, then the theory.",
+        "cites": [{ "s": "lopes2024", "at": "abstract" }]
+      }
+    ],
+    "question": "When you give yourself good advice, whose voice is it in? Which books has that voice been reading?",
+    "further": [{ "s": "lopes2024", "note": "Follows Philemon from the Roman poem to the Red Book." }]
+  },
+  {
+    "id": "dead",
+    "title": "What the dead asked for",
+    "grade": "account",
+    "body": [
+      {
+        "text": "In December 1915 a dead woman speaks to him in the journal. She tells him to seek community with the dead and teaches him a prayer for them.",
+        "cites": [{ "s": "ghill2025", "at": "abstract" }]
+      },
+      {
+        "text": "Ginny Hill thinks these pages set him the work of the second half of his life: making the Red Book, and founding a community around his psychology. The same study asks how far he took one of his dreams about the dead as a prompt to begin his relationship with Toni Wolff.",
+        "cites": [{ "s": "ghill2025", "at": "abstract" }]
+      },
+      {
+        "text": "It wasn’t the first time. In 1899 and 1900 he had sat at a table where dead relatives were said to speak, and then he made it his medical dissertation.",
+        "cites": [{ "s": "cp1920", "at": "ch. I, p. 16" }, { "s": "shamdasani2015", "at": "abstract" }]
+      }
+    ],
+    "question": "Whom would you let speak, if it could only be one sentence?",
+    "further": [
+      { "s": "ghill2025", "note": "Goes through the first volumes of the journals, dream by dream." },
+      { "s": "shamdasani2015", "note": "The séances of his student years, and how they stayed with him." }
+    ]
+  },
+  {
+    "id": "monster",
+    "title": "Out through the monster",
+    "grade": "idea",
+    "body": [
+      {
+        "text": "Leo Frobenius had collected stories in which a sea monster swallows the hero. Jung borrows the pattern in 1917. While the creature swims towards the sunrise, the man inside cuts away part of it, the heart for instance. It drifts ashore, and he “steps forth, often in company with all those beings whom the monster had previously swallowed”.",
+        "cites": [{ "s": "cp1920", "at": "ch. XIV, p. 436" }]
+      },
+      {
+        "text": "The monster stands for the unconscious, and the myth, “the dream of a people”, for what one of his patients was going through. That he had been making such a journey himself was something his readers were not told.",
+        "cites": [
+          { "s": "cp1920", "at": "ch. XIV, p. 436" },
+          { "s": "lopes2024", "at": "abstract" },
+          { "s": "mcniff2011", "at": "text of the review" }
+        ]
+      }
+    ],
+    "since": {
+      "text": "Lucinda Hill finds that he understood his own worst years by the old Greek word for such a journey, nekyia: down to the underworld and back. Whether the story really is the same everywhere is another matter. The hero myth is exactly the example Christian Roesler picks when he says the evidence isn’t there.",
+      "cites": [
+        { "s": "lhill2022", "at": "abstract" },
+        { "s": "roesler2012", "at": "abstract" }
+      ]
+    },
+    "question": "What did you bring back up with you last time?",
+    "further": [
+      { "s": "cp1920", "note": "Pages 435–437, at the end of a long analysis of a dream about a crab." },
+      { "s": "lhill2022", "note": "On the journey down as Jung’s way of making sense of himself, and of Picasso." }
+    ]
+  },
+  {
+    "id": "feet",
+    "title": "Firm feet",
+    "grade": "idea",
+    "body": [
+      {
+        "text": "He told his colleagues that this can go wrong. When the mask dissolves, fantasy pours in. It is hard to hold your own against it, and he calls it “one of the real dangers of analysis”. People dream “of flying through space like a comet”. Awake they turn dogmatic and look down on everybody who hasn’t been analysed.",
+        "cites": [{ "s": "cp1920", "at": "ch. XV, pp. 458–459" }]
+      },
+      {
+        "text": "What he sets against it is not mystical at all. To tell yourself apart from what comes up, you have to stand “upon firm feet”, and by that he means that you do your ordinary duty towards life. Whatever you neglect there sinks, and feeds the thing that might swallow you.",
+        "cites": [{ "s": "cp1920", "at": "ch. XIV, p. 416" }]
+      }
+    ],
+    "since": {
+      "text": "The warning has lasted. In a chapter published in 2026 Murray Stein still lists what can go wrong: inflation, illness, misuse.",
+      "cites": [{ "s": "stein2026", "at": "abstract" }]
+    },
+    "question": "What have you left undone this week? That may be the way out.",
+    "further": [
+      { "s": "cp1920", "note": "Chapter XV, pages 458–459. A dry and funny list of symptoms." },
+      { "s": "stein2026", "note": "How the method is taught now, with its risks." }
+    ]
+  }
+]

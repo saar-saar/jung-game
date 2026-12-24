@@ -174,5 +174,458 @@
     "where": "Consensus record",
     "checked": "abstract",
     "checkedOn": "2026-12-24"
+  },
+  "fordham1915": {
+    "author": "C. G. Jung",
+    "title": "The Theory of Psychoanalysis",
+    "detail": "lectures given at Fordham University, September 1912; Nervous and Mental Disease Monograph Series 19, New York, 1915",
+    "year": 1915,
+    "url": "https://archive.org/details/theoryofpsychoan00jungiala",
+    "where": "Internet Archive",
+    "textUrl": "https://archive.org/stream/theoryofpsychoan00jungiala/theoryofpsychoan00jungiala_djvu.txt",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "types1923": {
+    "author": "C. G. Jung",
+    "title": "Psychological Types, or The Psychology of Individuation",
+    "detail": "trans. H. Godwin Baynes, London: Kegan Paul, 1923. The German original appeared in 1921",
+    "year": 1923,
+    "url": "https://archive.org/details/psychological_types",
+    "where": "Internet Archive",
+    "textUrl": "https://archive.org/stream/psychological_types/psychological_types_djvu.txt",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "freud1914": {
+    "author": "Sigmund Freud",
+    "title": "The History of the Psychoanalytic Movement",
+    "detail": "1914, trans. A. A. Brill, New York, 1917",
+    "year": 1914,
+    "url": "https://psychclassics.yorku.ca/Freud/History/",
+    "where": "Classics in the History of Psychology, York University",
+    "textUrl": "https://psychclassics.yorku.ca/Freud/History/",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "doran2017": {
+    "author": "Christine Doran",
+    "title": "Rage and Anxiety in the Split between Freud and Jung",
+    "detail": "Humanities (2017)",
+    "year": 2017,
+    "url": "https://consensus.app/papers/details/w:b55c2cda-2df2-4a3e-974c-255d69c5cc93/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "zervas2025": {
+    "author": "Diane Finiello Zervas",
+    "title": "From Munich to Aberdeen",
+    "detail": "book chapter, Routledge, 2025",
+    "year": 2025,
+    "url": "https://consensus.app/papers/details/w:4b12dc21-7ffc-47f8-bdbb-d92bddea432c/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "swanson1977": {
+    "author": "Don Richard Swanson",
+    "title": "A Critique of Psychic Energy as an Explanatory Concept",
+    "detail": "Journal of the American Psychoanalytic Association (1977)",
+    "year": 1977,
+    "url": "https://consensus.app/papers/details/w:d075b4f9-ed86-4be7-b32a-308fab4b6e4d/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "mccrae1989": {
+    "author": "Robert R. McCrae and Paul T. Costa",
+    "title": "Reinterpreting the Myers-Briggs Type Indicator From the Perspective of the Five-Factor Model of Personality",
+    "detail": "Journal of Personality (1989)",
+    "year": 1989,
+    "url": "https://consensus.app/papers/details/w:daccd38d-4535-43d0-9269-d2eee73dde1a/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "bess2002": {
+    "author": "Tammy L. Bess et al.",
+    "title": "Bimodal Score Distributions and the Myers-Briggs Type Indicator: Fact or Artifact?",
+    "detail": "Journal of Personality Assessment (2002)",
+    "year": 2002,
+    "url": "https://consensus.app/papers/details/w:555fc4d4-73fb-4ce1-b4a9-47bbb8971dea/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "emma2024": {
+    "author": "Emma Jung",
+    "title": "Dedicated to the Soul: The Writings and Drawings of Emma Jung",
+    "detail": "Princeton University Press, 2024",
+    "year": 2024,
+    "url": "https://consensus.app/papers/details/w:b98d3baf-da97-4104-ab64-7595de100f23/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "anthony2017a": {
+    "author": "Maggy Anthony",
+    "title": "The beginnings of the entourage",
+    "detail": "chapter in Salome’s Embrace: The Jungian Women, Routledge, 2017",
+    "year": 2017,
+    "url": "https://consensus.app/papers/details/w:38d87cc1-1b61-4113-9868-f67d04fdbfc0/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "anthony2017b": {
+    "author": "Maggy Anthony",
+    "title": "The fragrance",
+    "detail": "chapter in Salome’s Embrace: The Jungian Women, Routledge, 2017",
+    "year": 2017,
+    "url": "https://consensus.app/papers/details/w:bbafd7a6-b013-4c90-80be-0e161300b334/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "stephens2018": {
+    "author": "Stephani L. Stephens",
+    "title": "Toni Wolff: Her Collaboration with C. G. Jung",
+    "detail": "review of Nan Savage Healy’s 2017 biography, Jung Journal (2018)",
+    "year": 2018,
+    "url": "https://consensus.app/papers/details/w:753302e5-7700-46ed-981c-50e83e94b51e/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "adams2003": {
+    "author": "Tessa Adams",
+    "title": "Toni Wolff: a struggle for self-definition",
+    "detail": "book chapter, Routledge, 2003",
+    "year": 2003,
+    "url": "https://consensus.app/papers/details/w:139f6cb7-4245-44e3-84d7-735036d31011/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "roberts2020": {
+    "author": "Susan C. Roberts",
+    "title": "The Unquiet Ghosts of Jung’s Abandoned Women: What Do We Owe Helene, Sabina, and Toni?",
+    "detail": "Psychological Perspectives (2020)",
+    "year": 2020,
+    "url": "https://consensus.app/papers/details/w:764e6e55-8a8f-4864-822d-55d367eb8cee/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "ghill2025": {
+    "author": "Ginny Hill",
+    "title": "Community with the Dead: Jung’s Black Books Epiphany and the Role of Toni Wolff",
+    "detail": "Journal of Analytical Psychology (2025)",
+    "year": 2025,
+    "url": "https://consensus.app/papers/details/w:323bc186-9167-4cdd-a3d5-2ea9fdcb8099/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "lammers2012": {
+    "author": "Ann Conrad Lammers",
+    "title": "Professional relationships in dangerous times: C. G. Jung and the Society for Psychotherapy",
+    "detail": "Journal of Analytical Psychology (2012)",
+    "year": 2012,
+    "url": "https://consensus.app/papers/details/w:f192ab47-6da6-4c5b-a866-35ead08ec4f9/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "moriarty2021": {
+    "author": "John J. Moriarty et al.",
+    "title": "The Case of Dr. Carl Gustav Jung: Decoding Declassified Nazi War Crime Documents",
+    "detail": "Jung Journal (2021)",
+    "year": 2021,
+    "url": "https://consensus.app/papers/details/w:5b0e6851-432a-41e8-aab5-cc1ab9a95b8d/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "cocks1997": {
+    "author": "Geoffrey Cocks",
+    "title": "Psychotherapy in the Third Reich",
+    "detail": "Routledge, 1997",
+    "year": 1997,
+    "url": "https://consensus.app/papers/details/w:f7ec29d9-b128-4ff0-9097-a059c0932496/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "schoenl2016": {
+    "author": "William J. Schoenl et al.",
+    "title": "Jung’s views of Nazi Germany: the first year and Jung’s transition",
+    "detail": "Journal of Analytical Psychology (2016)",
+    "year": 2016,
+    "url": "https://consensus.app/papers/details/w:7a9bd954-0f95-49c5-8ba4-483f50b77379/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "schoenl2012": {
+    "author": "William J. Schoenl and Danielle Peck",
+    "title": "An Answer to the Question: Was Jung, for a Time, a “Nazi Sympathizer” or Not?",
+    "detail": "Jung Journal (2012)",
+    "year": 2012,
+    "url": "https://consensus.app/papers/details/w:c03a0123-224a-45c6-b83f-4f4b12d8be1f/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "schoenl2014": {
+    "author": "William J. Schoenl",
+    "title": "Jung’s evolving views of Nazi Germany: From 1936 to the end of World War II",
+    "detail": "Journal of Analytical Psychology (2014)",
+    "year": 2014,
+    "url": "https://consensus.app/papers/details/w:e33c9448-568e-479a-b6da-16b81f709e46/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "burston2025": {
+    "author": "Daniel Burston",
+    "title": "C.G. Jung, Antisemitism and the History of Psychoanalysis",
+    "detail": "book chapter, Routledge, 2025",
+    "year": 2025,
+    "url": "https://consensus.app/papers/details/w:ed123be9-46ae-47f0-a577-d7a25503c4b8/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "dalal1988": {
+    "author": "Farhad Dalal",
+    "title": "Jung: A Racist",
+    "detail": "British Journal of Psychotherapy (1988)",
+    "year": 1988,
+    "url": "https://consensus.app/papers/details/w:68146fe6-6143-4698-bb6e-6fb33ae65b1b/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "openletter2019": {
+    "author": "A group of Jungian analysts, clinicians and academics",
+    "title": "Open Letter on the question of Jung’s writings on and theories about ‘Africans’",
+    "detail": "British Journal of Psychotherapy (November 2018), reprinted in the Journal of Analytical Psychology (2019)",
+    "year": 2019,
+    "url": "https://consensus.app/papers/details/w:10e03701-56a1-40d4-b335-3123108507ae/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "samuels2019": {
+    "author": "Andrew Samuels",
+    "title": "Notes on the Open Letter on Jung and ‘Africans’",
+    "detail": "Psychoanalysis, Culture & Society (2019)",
+    "year": 2019,
+    "url": "https://consensus.app/papers/details/w:0d349c0a-3003-46c2-bbc4-b08bbc6c59c7/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "samuels2025": {
+    "author": "Andrew Samuels",
+    "title": "Jung and ‘Africans’",
+    "detail": "book chapter, Routledge, 2025",
+    "year": 2025,
+    "url": "https://consensus.app/papers/details/w:8cadf1f9-99c4-48ad-812d-888e563a3b22/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "sorge2024": {
+    "author": "Giovanni V. R. Sorge",
+    "title": "Between Stereotypes and Hermeneutic Quest: C. G. Jung’s Approach to “Primitive Psychology”",
+    "detail": "Journal of Jungian Scholarly Studies (2024)",
+    "year": 2024,
+    "url": "https://consensus.app/papers/details/w:d3badfcb-dee6-49a4-8f14-1b91a0b6d88a/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "mcniff2011": {
+    "author": "Shaun McNiff",
+    "title": "The Red Book [Liber Novus]",
+    "detail": "review in Art Therapy (2011)",
+    "year": 2011,
+    "url": "https://consensus.app/papers/details/w:69566f5e-802e-4e33-a0e2-ff9c8f5cce7a/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "shamdasani2010": {
+    "author": "Sonu Shamdasani and John Beebe",
+    "title": "Jung Becomes Jung: A Dialogue on Liber Novus (The Red Book)",
+    "detail": "Psychological Perspectives (2010)",
+    "year": 2010,
+    "url": "https://consensus.app/papers/details/w:a933f91d-e523-474c-a45e-0d4ffc707e49/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "owens2011": {
+    "author": "Lance S. Owens",
+    "title": "Jung and Aion: Time, Vision, and a Wayfaring Man",
+    "detail": "Psychological Perspectives (2011)",
+    "year": 2011,
+    "url": "https://consensus.app/papers/details/w:3f96e5a3-84cc-4c40-b26b-b7dd1360b652/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "saban2026": {
+    "author": "Mark Saban",
+    "title": "Analytical Psychology: Esoteric Doctrine or Exoteric Science?",
+    "detail": "Journal of Analytical Psychology (2026)",
+    "year": 2026,
+    "url": "https://consensus.app/papers/details/w:87f0d799-1ee1-40e7-b290-3a50fdac822e/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "odajnyk2010": {
+    "author": "V. Walter Odajnyk",
+    "title": "Reflections on “The Way of What Is to Come” of The Red Book",
+    "detail": "Psychological Perspectives (2010)",
+    "year": 2010,
+    "url": "https://consensus.app/papers/details/w:d0c6c38e-02a2-4dde-acf6-5fc737c495f3/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "incekara2024": {
+    "author": "Fatih Incekara and Jan Dirk Blom",
+    "title": "Carl Jung: a life on the edge of reality with hypnagogia, hyperphantasia, and hallucinations",
+    "detail": "Frontiers in Psychology (2024)",
+    "year": 2024,
+    "url": "https://consensus.app/papers/details/w:522c2023-80e0-431b-87b1-9066c424150d/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "ferrell2015": {
+    "author": "Donald R. Ferrell",
+    "title": "Creativity and Change in Psychoanalysis: Jungian Perspectives",
+    "detail": "The Psychoanalytic Quarterly (2015)",
+    "year": 2015,
+    "url": "https://consensus.app/papers/details/w:eefa7a42-55d9-4957-a928-b4e81c20bcc3/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "lhill2022": {
+    "author": "Lucinda Hill",
+    "title": "Jung’s approach to his confrontation with the unconscious",
+    "detail": "book chapter, Routledge, 2022",
+    "year": 2022,
+    "url": "https://consensus.app/papers/details/w:190363fe-398a-4ac4-81c4-81a3b6f49275/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "lopes2024": {
+    "author": "Fabiana Lopes da Silveira",
+    "title": "Senioris visio: C. G. Jung’s Refiguration of Philemon",
+    "detail": "International Journal of the Classical Tradition (2024)",
+    "year": 2024,
+    "url": "https://consensus.app/papers/details/w:5055d211-d79d-4900-843f-5797ca6d445c/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "loscalzo2025": {
+    "author": "Yura Loscalzo",
+    "title": "Active imagination: A thorough presentation of a method applicable across psychodynamic approaches",
+    "detail": "Culture & Psychology (2025)",
+    "year": 2025,
+    "url": "https://consensus.app/papers/details/w:e5aab1a9-8500-4328-aac5-c906262d7ef8/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "stein2026": {
+    "author": "Murray B. Stein",
+    "title": "Active Imagination as Agent of Transformation",
+    "detail": "book chapter, Routledge, 2026",
+    "year": 2026,
+    "url": "https://consensus.app/papers/details/w:cf2e428e-9a42-41d1-842c-22581515fd9d/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "roesler2018": {
+    "author": "Christian Roesler",
+    "title": "Research on the effectiveness of Jungian psychotherapy",
+    "detail": "book chapter, Routledge, 2018",
+    "year": 2018,
+    "url": "https://consensus.app/papers/details/w:1f06bc62-5afd-4fe0-8f4d-8aa2f697dbcd/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "roesler2012": {
+    "author": "Christian Roesler",
+    "title": "Are archetypes transmitted more by culture than biology? Questions arising from conceptualizations of the archetype",
+    "detail": "Journal of Analytical Psychology (2012)",
+    "year": 2012,
+    "url": "https://consensus.app/papers/details/w:ddf72d15-3035-47f4-af89-7f075727138e/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "roesler2019": {
+    "author": "Christian Roesler",
+    "title": "Theoretical foundations of analytical psychology: recent developments and controversies",
+    "detail": "Journal of Analytical Psychology (2019)",
+    "year": 2019,
+    "url": "https://consensus.app/papers/details/w:3386ba85-b6d1-4c45-9f41-6c40622a066e/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "boechat2017": {
+    "author": "Walter Boechat",
+    "title": "The structure of the book",
+    "detail": "book chapter, Routledge, 2017",
+    "year": 2017,
+    "url": "https://consensus.app/papers/details/w:8c6c19de-b09b-4aae-90c7-8504cd788410/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "boccassini2025": {
+    "author": "Daniela Boccassini",
+    "title": "Hidden Meaning amidst the Chaos of Life: Jung’s Encounters with Philemon, Anima, and Their Ancestry",
+    "detail": "International Journal of Jungian Studies (2025)",
+    "year": 2025,
+    "url": "https://consensus.app/papers/details/w:46276797-d3e7-4d7b-b1f3-03c74a5c4308/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "letters": {
+    "author": "C. G. Jung",
+    "title": "Letters to Sigmund Freud, 1906–1913",
+    "detail": "193 handwritten letters in German, held by ETH Zurich and digitised on e-manuscripta.ch",
+    "year": 1906,
+    "url": "https://www.cgjung-werke.org/jungmaterials",
+    "where": "through the Foundation of the Works of C.G. Jung, free",
+    "checked": "unopened",
+    "checkedOn": "2026-12-24"
+  },
+  "redbook2009": {
+    "author": "C. G. Jung",
+    "title": "The Red Book: Liber Novus",
+    "detail": "ed. Sonu Shamdasani, W. W. Norton, 2009",
+    "year": 2009,
+    "url": "https://loc.gov/loc/lcib/10078/redbook.html",
+    "where": "Library of Congress, on its 2010 exhibition",
+    "checked": "unopened",
+    "checkedOn": "2026-12-24"
   }
 }

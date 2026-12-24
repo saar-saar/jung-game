@@ -1,18 +1,24 @@
 import { describe, expect, it } from 'vitest';
 import { BODY, HEAD, LEGS } from '../src/art/people.ts';
 import { TILES } from '../src/art/tiles.ts';
-import { burgholzli } from '../src/world/burgholzli.ts';
+import { PLACES } from '../src/world/places.ts';
+import { marksBelow } from '../src/world/descent.ts';
 import { arrival, charAt, explore, isSolid, STEP } from '../src/world/world.ts';
 import { entries } from '../scripts/load-content.ts';
 
-const place = burgholzli;
-const start = { map: place.maps.find((m) => m.id === place.start.map)!, x: place.start.x, y: place.start.y };
-const reached = explore(place.maps, start);
+const maps = PLACES.flatMap((p) => p.maps);
+const begin = PLACES[0].start;
+const reached = explore(maps, { map: maps.find((m) => m.id === begin.map)!, x: begin.x, y: begin.y });
 const canStand = (map: string, x: number, y: number) => reached.has(`${map}:${x},${y}`);
 
 describe('maps', () => {
+  it('have names of their own across all places', () => expect(new Set(maps.map((m) => m.id)).size).toBe(maps.length));
+  it('can all be reached on foot from the first gate', () => {
+    const seen = new Set([...reached.values()].map((r) => r.spot.map.id));
+    expect([...seen].sort()).toEqual(maps.map((m) => m.id).sort());
+  });
   it('are rectangular and use only known characters', () => {
-    for (const m of place.maps) {
+    for (const m of maps) {
       for (const [y, row] of m.rows.entries()) {
         expect(row.length, `${m.id} row ${y}`).toBe(m.rows[0].length);
         for (const ch of row) expect(ch in TILES || ch in m.marks, `${m.id} row ${y}: "${ch}"`).toBe(true);
@@ -28,26 +34,26 @@ describe('maps', () => {
     for (const { spot } of reached.values()) expect(charAt(spot.map, spot.x, spot.y)).not.toBe(' ');
   });
   it('put you down on free ground after every door, and the door back leads to where you were', () => {
-    for (const m of place.maps) for (const mark of Object.values(m.marks)) {
+    for (const m of maps) for (const mark of Object.values(m.marks)) {
       if (mark.thing.kind !== 'door') continue;
-      const a = arrival(place.maps, mark.thing);
+      const a = arrival(maps, mark.thing);
       expect(isSolid(a.map, a.x, a.y)).toBe(false);
       expect(canStand(m.id, ...((): [number, number] => {
         const back = Object.values(a.map.marks).find((k) => k.thing.kind === 'door' && k.thing.map === m.id)!.thing;
-        const b = arrival(place.maps, back as never);
+        const b = arrival(maps, back as never);
         return [b.x, b.y];
       })())).toBe(true);
     }
   });
   it('let you face every object and person from a square you can stand on', () => {
-    for (const m of place.maps) for (const [y, row] of m.rows.entries()) for (const [x, ch] of [...row].entries()) {
+    for (const m of maps) for (const [y, row] of m.rows.entries()) for (const [x, ch] of [...row].entries()) {
       const thing = m.marks[ch]?.thing;
-      if (!thing || thing.kind === 'door') continue;
+      if (!thing || thing.kind === 'door') continue; // the way down has to be reachable too
       expect(Object.values(STEP).some(([dx, dy]) => canStand(m.id, x + dx, y + dy)), `${m.id}: "${ch}"`).toBe(true);
     }
   });
   it('contain every written entry exactly once', () => {
-    const placed = place.maps.flatMap((m) => Object.values(m.marks)).flatMap((k) => (k.thing.kind === 'entry' ? [k.thing.id] : []));
+    const placed = [...maps.flatMap((m) => Object.values(m.marks)), ...marksBelow].flatMap((k) => (k.thing.kind === 'entry' ? [k.thing.id] : []));
     expect(placed.sort()).toEqual(entries.map((e) => e.id).sort());
   });
 });

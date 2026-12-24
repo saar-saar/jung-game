@@ -8,8 +8,13 @@ export type Thing =
   | { kind: 'say'; lines: string[] }
   /** Fictional and unnamed. They may talk freely but make no factual claims (docs/SOURCING.md, rule 4). */
   | { kind: 'person'; name: string; look: Look; facing: Facing; lines: string[] }
-  /** Leads to the matching mark on another map; you arrive one step beyond it. */
-  | { kind: 'door'; map: string; mark: string; facing: Facing };
+  /** Leads to the matching mark on another map, in any place; you arrive one step beyond it. */
+  | { kind: 'door'; map: string; mark: string; facing: Facing }
+  /** Leads down into the side-view level (src/world/descent.ts). */
+  | { kind: 'descent' };
+/** Things you can stop and look at, as opposed to ways through. */
+export type Sight = Extract<Thing, { kind: 'entry' | 'say' | 'person' }>;
+export const isWay = (t: Thing | undefined) => t?.kind === 'door' || t?.kind === 'descent';
 
 export interface Mark { tile: string; thing: Thing }
 export interface WorldMap {
@@ -26,4 +31,6 @@ export interface Place {
   palette: Palette;
   maps: WorldMap[];
   start: { map: string; x: number; y: number; facing: Facing };
+  /** The square the title screen looks at when you were last outdoors here. */
+  front?: { map: string; at: [number, number] };
 }

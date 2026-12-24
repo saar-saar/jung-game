@@ -1,17 +1,20 @@
-import { gradeMark, MARK_SIZE } from '../art/marks.ts';
+import { gradeMark } from '../art/marks.ts';
 import { person, type Facing, type Look } from '../art/people.ts';
 import { TILES } from '../art/tiles.ts';
 import type { Grade } from '../content-types.ts';
-import type { Place, Thing, WorldMap } from '../world/types.ts';
+import { isWay, type Place, type Sight, type Thing, type WorldMap } from '../world/types.ts';
 import { arrival, isSolid, STEP, thingAt, tileAt } from '../world/world.ts';
+import { bobAt, drawTag } from './marks.ts';
 
 const T = 16;
 const STEP_MS = 190;
 const VISITOR: Look = { hair: 1, coat: 2, legs: 0 };
 
 interface Hooks {
-  onThing(thing: Thing): void;
-  onArrive(map: WorldMap): void;
+  onThing(thing: Sight): void;
+  onArrive(map: WorldMap, place: Place): void;
+  /** Stepped onto the way down. The screen is dark at that moment. */
+  onDescent(): void;
   /** The evidence mark to float over an entry, or null once it has been read. */
   markFor(entryId: string): Grade | null;
   reducedMotion: boolean;
@@ -27,7 +30,9 @@ export class TopDown {
   lookAt: [number, number] | null = null;
   /** Room kept free above the map, in world pixels, so the buttons never cover it. */
   headroom = 0;
-  private readonly place: Place;
+  place: Place;
+  private readonly maps: WorldMap[];
+  private readonly places: readonly Place[];
   private readonly hooks: Hooks;
   private progress = 1;
   private foot: 1 | 2 = 1;
@@ -39,19 +44,30 @@ export class TopDown {
   private readonly sprites = new Map<string, HTMLCanvasElement>();
   private readonly turned = new Map<Thing, Facing>();
 
-  constructor(place: Place, hooks: Hooks, at?: { map: string; x: number; y: number; facing: Facing }) {
-    this.place = place;
+  constructor(places: readonly Place[], hooks: Hooks, at?: { map: string; x: number; y: number; facing: Facing }) {
+    this.places = places;
+    this.maps = places.flatMap((p) => p.maps);
     this.hooks = hooks;
-    const from = at ?? place.start;
-    const map = place.maps.find((m) => m.id === from.map);
+    const map = this.maps.find((m) => m.id === at?.map);
     // A saved position may be stale after the map has been edited.
-    const ok = map && !isSolid(map, from.x, from.y);
-    const s = ok ? from : place.start;
-    this.map = place.maps.find((m) => m.id === s.map)!;
+    const s = at && map && !isSolid(map, at.x, at.y) ? at : places[0].start;
+    this.map = this.maps.find((m) => m.id === s.map)!;
+    this.place = this.placeOf(this.map);
     this.x = s.x;
     this.y = s.y;
     this.facing = s.facing;
   }
+
+  private placeOf(map: WorldMap) { return this.places.find((p) => p.maps.includes(map))!; }
+
+  /** Comes out one step beyond a mark. */
+  arrive(door: { map: string; mark: string; facing: Facing }) {
+    const a = arrival(this.maps, { kind: 'door', ...door });
+    Object.assign(this, { map: a.map, x: a.x, y: a.y, facing: a.facing, place: this.placeOf(a.map) });
+    this.hooks.onArrive(this.map, this.place);
+  }
+  /** Starts dark and fades in, for coming back up. */
+  wake() { this.fade = 1; }
 
   get busy() { return this.progress < 1 || this.pending !== null || this.fade > 0; }
 
@@ -67,14 +83,8 @@ export class TopDown {
       this.progress = Math.min(1, this.progress + dt / STEP_MS);
       if (this.progress < 1) return;
       const thing = thingAt(this.map, this.x, this.y);
-      if (thing?.kind === 'door') {
-        this.pending = () => {
-          const a = arrival(this.place.maps, thing);
-          Object.assign(this, { map: a.map, x: a.x, y: a.y, facing: a.facing });
-          this.hooks.onArrive(a.map);
-        };
-        return;
-      }
+      if (thing?.kind === 'door') { this.pending = () => this.arrive(thing); return; }
+      if (thing?.kind === 'descent') { this.pending = () => this.hooks.onDescent(); return; }
     }
     if (!held) return;
     this.facing = held;
@@ -87,10 +97,10 @@ export class TopDown {
   }
 
   /** What the player is facing, if it is something to look at. */
-  ahead(): Thing | undefined {
+  ahead(): Sight | undefined {
     const [dx, dy] = STEP[this.facing];
     const thing = thingAt(this.map, this.x + dx, this.y + dy);
-    return thing?.kind === 'door' ? undefined : thing;
+    return isWay(thing) ? undefined : (thing as Sight | undefined);
   }
 
   act() {
@@ -101,7 +111,8 @@ export class TopDown {
     this.hooks.onThing(thing);
   }
 
-  private sprite(key: string, make: () => { toCanvas(p: Place['palette']): HTMLCanvasElement }) {
+  private sprite(name: string, make: () => { toCanvas(p: Place['palette']): HTMLCanvasElement }) {
+    const key = `${this.place.id}/${name}`;
     let c = this.sprites.get(key);
     if (!c) this.sprites.set(key, (c = make().toCanvas(this.place.palette)));
     return c;
@@ -139,14 +150,7 @@ export class TopDown {
     const frame = this.progress < 1 && this.progress > 0.2 && this.progress < 0.8 ? this.foot : 0;
     ctx.drawImage(this.person('visitor', VISITOR, this.facing, frame), Math.round(px - cx), Math.round(py - cy) - 3);
     for (const [img, x, y] of floats) {
-      const bob = this.hooks.reducedMotion ? 0 : Math.round(Math.sin(this.clock / 420 + x));
-      const fx = x * T - cx + (T - MARK_SIZE) / 2 - 0.5;
-      const fy = Math.max(3, y * T - cy - MARK_SIZE - 2 + bob);
-      ctx.fillStyle = this.place.palette[0];
-      ctx.fillRect(Math.round(fx) - 3, fy - 3, MARK_SIZE + 6, MARK_SIZE + 6);
-      ctx.fillStyle = this.place.palette[3];
-      ctx.fillRect(Math.round(fx) - 2, fy - 2, MARK_SIZE + 4, MARK_SIZE + 4);
-      ctx.drawImage(img, Math.round(fx), fy);
+      drawTag(ctx, img, x * T - cx + T / 2, y * T - cy, bobAt(this.clock, x, this.hooks.reducedMotion), this.place.palette[0], this.place.palette[3]);
     }
     if (this.fade > 0) {
       ctx.globalAlpha = this.fade;

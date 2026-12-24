@@ -6,6 +6,7 @@ export const burgholzli: Place = {
   name: 'Burghölzli, Zurich',
   palette: ['#17302b', '#4a7061', '#9dba93', '#e2ecc9'],
   start: { map: 'grounds', x: 14, y: 14, facing: 'up' },
+  front: { map: 'grounds', at: [14, 1.5] },
   maps: [
     {
       id: 'grounds',
@@ -62,8 +63,8 @@ export const burgholzli: Place = {
           },
         },
         z: {
-          tile: 'G',
-          thing: { kind: 'say', lines: ['The gate to the shore path is locked.', 'Küsnacht and Bollingen lie further along the lake. They haven’t been built yet.'] },
+          tile: 'I',
+          thing: { kind: 'door', map: 'shore', mark: 'z', facing: 'down' },
         },
       },
     },

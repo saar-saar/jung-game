@@ -13,14 +13,14 @@
 5. ● Each source records how it was read:
    - `passages`: the cited passages were read in the source itself. This does not mean the whole book was read.
    - `abstract`: only the abstract or summary was read. ● It may be paraphrased, never quoted, and only for what the abstract itself says.
-   - `unopened`: may not be cited.
+   - `unopened`: may not be cited. It may be listed under further reading, where the game says that it was not opened.
 6. ● Quotations are 40 words at most and written in “curly” quotation marks, which are used for nothing else. `npm run check:quotes` compares them with the source.
 7. *Memories, Dreams, Reflections* never counts as independent confirmation of something Jung said elsewhere. Aniela Jaffé compiled and edited it.
 8. Wikipedia is a signpost to sources, never a source.
 
 ## Copyright
 
-Jung died in 1961. Swiss protection runs for 70 years after the author's death, so through 31 December 2031. Project Gutenberg's "public domain" label covers the United States only. So: paraphrase by default, quote briefly and only what the text discusses, link to the rest. The word test uses 24 of Jung's 100 words, not the full list. No images from the *Red Book* and no imitation of its plates.
+Jung died in 1961. Swiss protection runs for 70 years after the author's death, so through 31 December 2031. Project Gutenberg's "public domain" label covers the United States only. So: paraphrase by default, quote briefly and only what the text discusses, link to the rest. The word test uses 24 of Jung's 100 words, not the full list. No images from the *Red Book* and no imitation of its plates. The figures in the descent are ones Jung described; how they look is our own invention, and the game says so.
 
 The Foundation of the Works of C.G. Jung states that it holds all copyright in his works. The literary agency Paul & Peter Fritz AG in Zurich handles requests.
 

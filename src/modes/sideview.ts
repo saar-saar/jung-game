@@ -1,0 +1,178 @@
+import { figure, placeOf, scene, visitor, type Pose } from '../art/below.ts';
+import { EGA, EGA_SHADES } from '../art/ega.ts';
+import { gradeMark } from '../art/marks.ts';
+import type { Pixels } from '../art/pixels.ts';
+import type { Grade } from '../content-types.ts';
+import { cellAt, descent, layerAt, markAt, marksBelow, type Layer } from '../world/descent.ts';
+import type { Sight, Thing } from '../world/types.ts';
+import { BODY_H, bodyAt, CELL, cellOf, centre, holds, step, type Body, type Held } from './body.ts';
+import { bobAt, drawTag } from './marks.ts';
+
+const STEP_S = 1 / 120;
+const REACH = 22;
+
+interface Hooks {
+  onThing(thing: Sight): void;
+  onLayer(layer: Layer): void;
+  /** Walked or climbed out. The screen is dark at that moment. */
+  onOut(door: Extract<Thing, { kind: 'door' }>): void;
+  markFor(entryId: string): Grade | null;
+  reducedMotion: boolean;
+}
+
+/** Below the boathouse: seen from the side, with jumping and climbing. Everything that moves is worked out in body.ts. */
+export class SideView {
+  body: Body = bodyAt(descent.start.x, descent.start.y, true);
+  low = false;
+  headroom = 0;
+  private readonly hooks: Hooks;
+  private layer: Layer = descent.layers[0];
+  private fade = 1;
+  private leaving: Extract<Thing, { kind: 'door' }> | null = null;
+  private clock = 0;
+  private spare = 0;
+  private walked = 0;
+  private view = { x: 0, y: 0, set: false };
+  private readonly pictures = new Map<string, HTMLCanvasElement>();
+
+  constructor(hooks: Hooks) { this.hooks = hooks; }
+
+  /** Goes in at the top of the ladder, or at a square remembered from last time if it can still be stood on. */
+  enter(at?: { x: number; y: number }) {
+    const known = at && cellAt(at.x, at.y) === 'air' && holds(cellAt, at.x, at.y + 1) && markAt(at.x, at.y)?.thing.kind !== 'door';
+    this.body = known ? bodyAt(at.x, at.y) : bodyAt(descent.start.x, descent.start.y, true);
+    this.fade = 1;
+    this.leaving = null;
+    this.view.set = false;
+    this.layer = layerAt(cellOf(this.body)[1]);
+    this.hooks.onLayer(this.layer);
+  }
+  /** Fades out and leaves by a given way. */
+  leave(door: Extract<Thing, { kind: 'door' }>) { this.leaving ??= door; }
+
+  /** Shows the scene at once, for the title screen. */
+  show() { this.fade = 0; }
+
+  get busy() { return this.leaving !== null || this.fade > 0.5; }
+
+  update(dt: number, held: Held) {
+    this.clock += dt;
+    if (this.leaving) {
+      this.fade = Math.min(1, this.fade + dt / 260);
+      if (this.fade === 1) this.hooks.onOut(this.leaving);
+      return;
+    }
+    this.fade = Math.max(0, this.fade - dt / 260);
+    const before = this.body.x + this.body.y;
+    for (this.spare += dt / 1000; this.spare >= STEP_S; this.spare -= STEP_S) step(this.body, held, cellAt, STEP_S);
+    this.walked += Math.abs(this.body.x + this.body.y - before);
+    const [x, y] = cellOf(this.body);
+    const here = markAt(x, y)?.thing;
+    if (here?.kind === 'door') this.leave(here);
+    const layer = layerAt(y);
+    if (layer !== this.layer && this.body.ground) { this.layer = layer; this.hooks.onLayer(layer); }
+  }
+
+  /** The nearest thing within arm's reach. */
+  ahead(): Sight | undefined {
+    if (this.body.climbing) return;
+    const [bx, by] = centre(this.body);
+    let best: Sight | undefined;
+    let least = REACH;
+    for (const m of marksBelow) {
+      if (m.thing.kind === 'door') continue;
+      const [dx, dy] = [Math.abs(m.x * CELL + CELL / 2 - bx), Math.abs(m.y * CELL + CELL / 2 - by)];
+      if (dy < 18 && dx < least) { least = dx; best = m.thing; }
+    }
+    return best;
+  }
+  act() {
+    const thing = this.busy ? undefined : this.ahead();
+    if (thing) this.hooks.onThing(thing);
+  }
+
+  private picture(name: string, make: () => Pixels, palette: readonly string[] = EGA) {
+    let c = this.pictures.get(name);
+    if (!c) this.pictures.set(name, (c = make().toCanvas(palette)));
+    return c;
+  }
+  private pose(): Pose {
+    const b = this.body;
+    if (b.climbing) return Math.floor(this.walked / 10) % 2 ? 'climbA' : 'climbB';
+    if (!b.ground) return 'jump';
+    return Math.abs(b.vx) < 12 ? 'stand' : (['strideA', 'stand', 'strideB', 'stand'] as const)[Math.floor(this.walked / 9) % 4];
+  }
+
+  draw(ctx: CanvasRenderingContext2D, w: number, h: number) {
+    const level = this.picture('scene', scene);
+    const [bx, by] = centre(this.body);
+    // Centred when the window is larger than the level, otherwise following the player.
+    const aim = (p: number, view: number, size: number, room = 0) => (size + room <= view ? (size - room - view) / 2 : Math.max(-room, Math.min(size - view, p - view / 2)));
+    const to = { x: aim(bx, w, level.width), y: aim(by, h, level.height, this.headroom) };
+    const ease = this.view.set && !this.hooks.reducedMotion ? 0.16 : 1;
+    this.view = { x: this.view.x + (to.x - this.view.x) * ease, y: this.view.y + (to.y - this.view.y) * ease, set: true };
+    const [cx, cy] = [Math.round(this.view.x), Math.round(this.view.y)];
+    this.low = by - cy > h * 0.55;
+
+    ctx.fillStyle = EGA[0];
+    ctx.fillRect(0, 0, w, h);
+    ctx.drawImage(level, -cx, -cy);
+    if (!this.hooks.reducedMotion) this.twinkle(ctx, cx, cy, w, h);
+
+    const paint = (m: (typeof marksBelow)[number]) => {
+      if (!m.figure) return;
+      const name = m.figure;
+      const img = this.picture(name, () => figure(name));
+      const [x, y] = placeOf({ w: img.width, h: img.height }, m.x, m.y, m.aside);
+      ctx.drawImage(img, x - cx, y - cy);
+    };
+    marksBelow.forEach(paint);
+
+    const pose = this.pose();
+    const img = this.picture(`visitor/${pose}`, () => visitor(pose));
+    const [px, py] = [Math.round(this.body.x) - 3 - cx, Math.round(this.body.y) - (24 - BODY_H) - cy];
+    ctx.save();
+    if (this.body.facing < 0 && !this.body.climbing) { ctx.translate(px * 2 + 16, 0); ctx.scale(-1, 1); }
+    ctx.drawImage(img, px, py);
+    ctx.restore();
+
+    const near = this.ahead();
+    for (const m of marksBelow) {
+      if (m.thing.kind === 'door') continue;
+      const grade = m.thing.kind === 'entry' ? this.hooks.markFor(m.thing.id) : null;
+      const tall = m.figure && !m.aside ? this.picture(m.figure, () => figure(m.figure!)).height : 26;
+      const [x, y] = [m.x * CELL + CELL / 2 - cx, (m.y + 1) * CELL - tall - cy];
+      if (grade) drawTag(ctx, this.picture(`mark/${grade}`, () => gradeMark(grade), EGA_SHADES), x, y - 2, bobAt(this.clock, m.x, this.hooks.reducedMotion), EGA[0], EGA[15]);
+      if (m.thing === near) { // an arrow where you can stop and look
+        const ay = Math.round(y) - (grade ? 22 : 6);
+        ctx.fillStyle = EGA[0]; ctx.fillRect(x - 5, ay - 1, 11, 4); ctx.fillRect(x - 3, ay + 3, 7, 2); ctx.fillRect(x - 1, ay + 5, 3, 2);
+        ctx.fillStyle = EGA[14]; ctx.fillRect(x - 4, ay, 9, 2); ctx.fillRect(x - 2, ay + 2, 5, 2); ctx.fillRect(x, ay + 4, 1, 2);
+      }
+    }
+    if (this.fade > 0) {
+      ctx.globalAlpha = this.fade;
+      ctx.fillStyle = EGA[0];
+      ctx.fillRect(0, 0, w, h);
+      ctx.globalAlpha = 1;
+    }
+  }
+
+  /** Moving light on the pool, and a few stars that come and go. */
+  private twinkle(ctx: CanvasRenderingContext2D, cx: number, cy: number, w: number, h: number) {
+    const from = descent.layers[2].from + 3;
+    for (let i = 0; i < 26; i++) {
+      if (Math.sin(this.clock / 900 + i * 2.1) < 0.72) continue;
+      const [x, y] = [((i * 197) % 600) + 20 - cx, from * CELL + ((i * 83) % 150) - cy];
+      if (x < 0 || y < 0 || x > w || y > h) continue;
+      if (cellAt(Math.floor((x + cx) / CELL), Math.floor((y + cy) / CELL)) !== 'air') continue;
+      ctx.fillStyle = EGA[i % 3 ? 11 : 15];
+      ctx.fillRect(x, y, 1, 1);
+    }
+    descent.rows.forEach((r, y) => [...r].forEach((ch, x) => {
+      if (ch !== 'w') return;
+      ctx.fillStyle = EGA[11];
+      ctx.fillRect(x * CELL + ((this.clock / 90 + x * 5) % 12) - cx, y * CELL + 7 - cy, 4, 1);
+      ctx.fillRect(x * CELL + ((this.clock / 140 + x * 7) % 11) - cx, y * CELL + 11 - cy, 3, 1);
+    }));
+  }
+}
