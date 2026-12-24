@@ -33,7 +33,7 @@ Drie dingen vallen op als je het boek naast andere bronnen legt:
 - **Uria de generaal.** Jung noemt hem Davids generaal. In de Bijbel is hij een van Davids helden (1 Kronieken 11:41); het leger staat onder Joab (2 Samuel 8:16).
 - **De twee psychiaters.** In de droom begrijpen twee psychiaters niets van de vader, en een van hen lacht (p. 258). Over zijn jeugd vertelt Jung dat zijn vader zich niet kon verweren tegen het materialisme van de psychiaters (p. 117). Jung legt dat verband hier niet, dus op de pagina staan die twee dingen naast elkaar, zonder conclusie.
 
-## Tien pagina’s
+## Elf pagina’s
 
 MDR is *Memories, Dreams, Reflections*, met de bladzijden van de uitgave uit 2019.
 
@@ -45,18 +45,26 @@ MDR is *Memories, Dreams, Reflections*, met de bladzijden van de uitgave uit 201
 | 4 | Een zaal die hij gezien had. Rond of vierkant? | Vastgelegd | Havell, *A Handbook to Agra and the Taj*, over de Dîwan-i-Khâs; Raffaelli 2009, pp. 50–53; MDR pp. 259–260; Sengupta 2025 (reis naar India, 1937–38) | tekst; tekst; tekst; samenvatting |
 | 5 | Een millimeter | Jungs verhaal | MDR p. 259 | tekst |
 | 6 | Kussen 1: Jungs uitleg. Hij had moeten buigen, en hij wilde geen stomme vis zijn | Jungs idee | MDR p. 260; voor hoe het verder ging: Tanaka 2008, pp. 243–244 | tekst |
-| 7 | Kussen 2: voor een gelovige moslim is weigeren onbegrijpelijk; de vader heeft zijn geloof misschien terug | Omstreden | Burniston 2024, pp. 2–3 | tekst |
+| 7 | Kussen 2: voor een gelovige moslim is weigeren onbegrijpelijk; de vader heeft zijn geloof misschien terug | Omstreden | Burniston 2024, pp. 2–3; zijn artikel uit 2026, in de samenvatting van Nouriani 2026: de vader heeft niet gefaald, de droom herstelt hem in ere | tekst; samenvatting |
 | 8 | Kussen 3: deed hij maar alsof, of kón hij niet anders? | Omstreden | Tanaka 2008, p. 244 (geen vrijheid, maar onvermogen); Giegerich 2020; Burniston 2026; gesprek met Bernard Sartorius, 2021 | tekst; samenvatting; samenvatting; tekst |
 | 9 | Kussen 4: *Answer to Job*. Geen eeuwige waarheid, zegt hij, maar de stem van één mens | Jungs idee | MDR pp. 256–257; Miranda 2019, p. 114; Burniston 2024, p. 4; gesprek met Paul Bishop, 2022 | tekst |
 | 10 | Uria | Jungs verhaal | MDR pp. 259–260; 2 Samuel 8:16 en 11 en 1 Kronieken 11:41 (King James) | tekst |
+| 11 | De vergeten vis: Mozes en Khidr. En hoeveel had Jung eigenlijk met de islam? | Omstreden | Koran, soera 18:60–65 (Rodwell, Gutenberg 2800); Jung 1912, Engelse vertaling uit 1916, pp. 216–219; Raffaelli 2009, pp. 50–54; Nouriani 2026, pp. 211–217 (over het stuk van Herrmann alleen zijn samenvatting) | tekst |
 
 Pagina 4 krijgt er een alinea bij over een moskee in Caïro. Barbara Hannah, die Jung goed kende, schrijft dat hij in 1933 vertelde hoe diep die in 1926 indruk op hem had gemaakt: een zuiver vierkant met zuilengangen en water in het midden. Volgens Raffaelli staat die indruk niet in de memoires (p. 53). Hij denkt aan de moskee van Ibn Toeloen, want die noemt Jung in *Psychology and Alchemy* (pp. 54 en 61). Dat is een redelijk vermoeden, geen vaststaand feit. Hannahs boek kennen we alleen via hem.
+
+**Pagina 11** staat er omdat het spel tot nu toe niets over de islam zegt, terwijl deze droom zich afspeelt in de zaal van een islamitische vorst. Op een trede van de smalle trap ligt een vis die iemand vergeten is.
+
+- **Het verhaal.** Mozes en zijn knecht vergeten hun vis bij het punt waar twee zeeën samenkomen, en hij glipt het water in. Juist daar moeten ze zijn. Ze keren om en vinden iemand die meer weet dan Mozes. De Koran noemt zijn naam niet; de uitleggers noemen hem Khidr.
+- **Jung schreef er vroeg over.** In 1912 haalt hij deze verzen in hun geheel aan. Khidr is niet alleen een heilige, schrijft hij, maar krijgt bij soefi’s zelfs goddelijke betekenis (p. 216). Nouriani noemt dat boek niet, alleen de alchemie en *Concerning Rebirth*, een stuk uit 1939. Raffaelli denkt dat Jung de band tussen Khidr en de soefi’s niet zag (p. 63). In 1912 zag hij die wel.
+- **De onenigheid.** Volgens Nouriani blijft de islam bij Jung grotendeels een leegte, en brachten zijn reizen hem nooit diep in de islamitische wereld. Tunesië en Egypte noemt hij niet. Herrmann vindt in hetzelfde nummer juist een grote, onderschatte invloed, met de droom van 1920 in Tunis als begin.
+- **Wat we niet beweren.** Dat deze vis iets met de Bijbel in vissenhuid te maken heeft. Op pp. 256–263 van de memoires legt Jung dat verband niet. Khidr zelf tekenen we niet.
 
 Vier kussens, omdat Akbars raadgevers op de galerij zaten. Bij Havell op de vier hoeken, in de droom langs de muur.
 
 ## Wat we niet weten
 
-**Wanneer hij dit droomde.** Het boek noemt geen jaar. Wel een volgorde: hij had de zaal in India gezien (1937–38), en *Answer to Job* moest nog komen (voorjaar 1951, Miranda p. 114). Daar passen Burniston (1948), Tanaka (eind jaren veertig of begin jaren vijftig) en Olson (vóór juli 1945) alle drie in. Sartorius’ jaartal, 1920 in Tunis, valt af. Misschien haalt hij twee dromen door elkaar: in zijn laatste nacht in Tunesië droomde Jung van een Arabische stad met een vierkante burcht in het midden, “een volmaakte mandala” (Raffaelli p. 51, uit de memoires). Dat is ons vermoeden; het komt niet op een pagina. Zijn uitleg leunt voor een deel daarop, dus die nemen we alleen over waar ze er los van staat.
+**Wanneer hij dit droomde.** Het boek noemt geen jaar. Wel een volgorde: hij had de zaal in India gezien (1937–38), en *Answer to Job* moest nog komen (voorjaar 1951, Miranda p. 114). Daar passen Burniston (1948), Tanaka (eind jaren veertig of begin jaren vijftig) en Olson (vóór juli 1945) alle drie in. Sartorius’ jaartal, 1920 in Tunis, valt af. Waarschijnlijk haalt hij twee dromen door elkaar. Herrmann dateert een andere droom, over een Arabische prins, wél in 1920 in Tunis (Nouriani 2026). In zijn laatste nacht in Tunesië droomde Jung van een Arabische stad met een vierkante burcht in het midden, “een volmaakte mandala” (Raffaelli p. 51, uit de memoires). Dat is ons vermoeden; het komt niet op een pagina. Zijn uitleg leunt voor een deel daarop, dus die nemen we alleen over waar ze er los van staat.
 
 Dit wordt een regel “What we don’t know” op pagina 5, bijvoorbeeld: *in which year he dreamt it. The memoir gives none, and those who have written about it give three different answers.*
 
@@ -69,27 +77,29 @@ Dit wordt een regel “What we don’t know” op pagina 5, bijvoorbeeld: *in wh
 
 ## De bronnen nu
 
-Zes van de tien pagina’s steunen nu op het boek zelf. Pagina 7 is de enige die nog aan één essay hangt, Burniston 2024 op Qeios, een site waar vakgenoten pas na publicatie reageren. Dat is te verdedigen: het is de mening van één schrijver, en zo staat het er ook. De droom blijft iets wat alleen Jung ons kan vertellen, in een boek dat Aniela Jaffé samenstelde. Daarom staat bij alles wat in de droom gebeurt “Jungs verhaal”.
+Zes van de elf pagina’s steunen op het boek zelf. Pagina 7 is de enige die aan één schrijver hangt: Burniston, in 2024 op Qeios, een site waar vakgenoten pas na publicatie reageren, en in 2026 in *Psychological Perspectives*. Dat zijn twee teksten, maar geen twee getuigen. Het is te verdedigen, want het is de mening van één schrijver, en zo staat het er ook. De droom blijft iets wat alleen Jung ons kan vertellen, in een boek dat Aniela Jaffé samenstelde. Daarom staat bij alles wat in de droom gebeurt “Jungs verhaal”.
 
 Dit kan nog beter, maar is niet nodig om te bouwen:
 
 1. *Jung’s Life and Work: Interviews for Memories, Dreams, Reflections with Aniela Jaffé*, Princeton, december 2025. Vertelt hij deze droom daar ook, met welke woorden, en noemt hij een datum?
 2. Giegerich 2020, “Jung’s Millimeter”, hoofdstuk in *“Dreaming the Myth Onwards”* (Routledge), pp. 3–46. De samenvatting van de uitgever is gelezen: de millimeter is een compromis, en Jung wilde het met zijn eigen ervaring af kunnen, zonder iets daarbuiten.
-3. Burniston 2026, *Between the Ablution and the Sacrifice*, Psychological Perspectives 69, pp. 322–334.
+3. Burniston 2026, *Between the Ablution and the Sacrifice*, Psychological Perspectives 69, pp. 322–334. Van dit artikel kennen we de samenvatting van de uitgever en die van Nouriani.
 4. Olson 2020, *Images of the Dead in Grief Dreams*, pp. 44–51: waarom zij de droom eerder dateert.
 5. MDR p. 120, over de eerste dromen na de dood van de vader, voor pagina 3.
 
-Vrij te lezen, maar de sites weigeren programma’s: Nouriani 2026 (www.tandfonline.com), York en Salura 2026 (link.springer.com), Gaillard 2002 (shs.cairn.info).
+Vrij te lezen, maar de sites weigeren programma’s: York en Salura 2026 (link.springer.com), Gaillard 2002 (shs.cairn.info).
 
 Het onderwerp van het proefschrift van de vader verschilt: de Arabische versie van het Hooglied (MDR p. 115), of de Karaïeten (Burniston, p. 3). Het kan allebei waar zijn. De catalogus van Göttingen zou het zeggen; die is nog niet geraadpleegd.
 
 Raffaelli 2009 is op 24 december 2026 helemaal gelezen: *Jung, mandala e arquitetura islâmica*, Psicologia USP 20(1), pp. 47–66, https://doi.org/10.1590/S0103-65642009000100004, in het Portugees. Over het gebouw steunt hij op handboeken over architectuur. Over de droom zelf zegt hij weinig: de vader, de buiging en Uria noemt hij niet. Foutloos is hij ook niet: hij laat *Mysterium Coniunctionis* postuum verschijnen, in 1968 (p. 63, noot 52), maar het kwam uit in 1955–56 (Main 2020). Jaartallen nemen we dus niet alleen van hem over.
 
+Nouriani 2026 is dezelfde dag helemaal gelezen: *Perspective: Where Two Seas Meet—Jung and the World of Islam*, Psychological Perspectives 69(2), pp. 211–217, https://doi.org/10.1080/00332925.2026.2676539. Het is de inleiding van een themanummer: een eigen betoog van een paar alinea’s, zonder voetnoten bij de reizen, en daarna samenvattingen van de andere stukken. Voor die stukken geldt het dus als samenvatting en niet als het stuk zelf.
+
 De transcripten staan op cross.center, in het archief van *Psychology & The Cross*.
 
 ## Indeling
 
-Gespeeld met de echte natuurkunde van het spel: alles is vanaf het begin bereikbaar, nergens zit je vast, en er zijn twee uitgangen (`=` is een trede van de trap, `y` het deurtje, `x` het bed).
+Gespeeld met de echte natuurkunde van het spel: alles is vanaf het begin bereikbaar, nergens zit je vast, en er zijn twee uitgangen (`=` is een trede van de trap, `y` het deurtje, `x` het bed, `e` de vergeten vis).
 
 ```
 ########################################
@@ -125,7 +135,7 @@ Gespeeld met de echte natuurkunde van het spel: alles is vanaf het begin bereikb
 ############                 H##########
 ############                 H##########
 ############          --------##########
-############                  ##########
+############       e          ##########
 ############    ------        ##########
 ############                  ##########
 ############          -----   ##########
