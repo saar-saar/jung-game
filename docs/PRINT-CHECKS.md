@@ -52,7 +52,7 @@ Of the 65 entries, three rest on abstracts alone: Emma Jung’s desk, in Bolling
 |---|---|---|
 | Diaconis and Mosteller 1989 | The same thing twice | The four causes in their own words, and what exactly they say about synchronicity |
 | Sherry 2010 | The line on Bollingen | As above |
-| IAAP, the page on Jung (free) | His birth and death, Kesswil, his parents, Paris, North America | Read in full, but it has no date and no author. A signed source would be better, for example the Historical Dictionary of Switzerland. His day of birth, the year he married and the journeys to New Mexico and India are missing because we have no source for them. |
+| IAAP, the page on Jung (free) | His birth and death, Kesswil, his parents, Paris, North America | Read in full, but it has no date and no author. A signed source would be better. The year he married and the journeys to New Mexico and India are missing because we have no source for them. So is his day of birth: we have it only in the title of an obituary (K. W. Bash, *Deutsche Medizinische Wochenschrift* 86, 1961, pp. 1525–1526: 26 July 1875). Two places to look, both free, but closed to programs, so open them yourself: the article on Jung in the Historical Dictionary of Switzerland (hls-dhs-dss.ch), and the obituary in the *British Medical Journal*, June 1961, pp. 1766–1767 (PubMed Central, PMC1954356). |
 
 ### The dreamt house
 
