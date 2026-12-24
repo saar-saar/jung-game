@@ -3,16 +3,18 @@ import { EGA_SHADES } from './art/ega.ts';
 import type { Palette } from './art/pixels.ts';
 import { entries } from './content.ts';
 import { Input } from './engine/input.ts';
-import { load, store } from './engine/save.ts';
+import { empty, load, store } from './engine/save.ts';
 import { cellOf } from './modes/body.ts';
 import { SideView } from './modes/sideview.ts';
 import { TopDown } from './modes/topdown.ts';
 import { openAbout } from './ui/about.ts';
 import { openWordTest } from './ui/association.ts';
 import { sheetOpen } from './ui/dom.ts';
+import { freshView, openMap, type MapView } from './ui/map.ts';
 import { openNotebook } from './ui/notebook.ts';
 import { openEntry } from './ui/reader.ts';
 import { PLACES } from './world/places.ts';
+import { BELOW, keyFor, WHERE } from './world/rooms.ts';
 import type { Sight } from './world/types.ts';
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -20,21 +22,22 @@ const canvas = $<HTMLCanvasElement>('view');
 const ctx = canvas.getContext('2d')!;
 const save = load();
 const read = new Set(save.read);
+const met = new Set(save.met);
 const touch = matchMedia('(pointer: coarse)').matches;
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-/** The name saved positions use for the descent, which is not a map of the waking world. */
-const BELOW = 'below';
 const HATCH = { map: 'boathouse', mark: '0', facing: 'down' } as const;
 
 let walking = false;
 let under = false;
-let talk: { lines: string[]; next: number } | null = null;
+let talk: { key: string; lines: string[]; next: number } | null = null;
+let mapView = freshView();
 let shades: Palette;
 let helpUntil = 0;
 
 const free = () => walking && !talk && !sheetOpen();
 const persist = () => {
   save.read = [...read];
+  save.met = [...met];
   const [x, y] = cellOf(below.body);
   save.at = under ? { map: BELOW, x, y, facing: 'down' } : { map: world.map.id, x: world.x, y: world.y, facing: world.facing };
   store(save);
@@ -61,7 +64,7 @@ const below = new SideView({
   markFor,
   reducedMotion,
 });
-const input = new Input({ listening: () => walking && !sheetOpen(), jumps: () => under && !talk, act, notebook, wake });
+const input = new Input({ listening: () => walking && !sheetOpen(), jumps: () => under && !talk, act, notebook, map: () => showMap(freshView(mapView.order)), wake });
 input.bindTouch($('cross'), $('act'), $('jump'));
 
 function setUnder(on: boolean) {
@@ -72,6 +75,7 @@ function setUnder(on: boolean) {
 }
 function goBelow(at?: { x: number; y: number }) {
   setUnder(true);
+  save.down = true;
   paint(EGA_SHADES);
   below.enter(at);
   helpUntil = performance.now() + 12_000;
@@ -91,7 +95,7 @@ function look(thing: Sight) {
   input.clear();
   if (thing.kind === 'entry') return openById(thing.id);
   $('talk-name').textContent = thing.kind === 'person' ? thing.name : '';
-  talk = { lines: thing.lines, next: 0 };
+  talk = { key: keyFor(thing), lines: thing.lines, next: 0 };
   $('talk').classList.toggle('above', (under ? below : world).low);
   $('talk').hidden = false;
   say();
@@ -104,16 +108,31 @@ function say() {
   if (!talk) return;
   if (talk.next === talk.lines.length) { endTalk(); return back(); }
   $('talk-line').textContent = talk.lines[talk.next++];
+  if (talk.next === talk.lines.length) { met.add(talk.key); persist(); }
   $('talk-next').textContent = talk.next === talk.lines.length ? 'Walk on' : 'Next';
 }
-function openById(id: string) {
+/** "terms" are the words that led here from the map, and "done" is what closing the page brings back. */
+function openById(id: string, terms: string[] = [], done = back) {
   const entry = entries.get(id)!;
+  read.delete(id); // so that the latest comes last
   read.add(id);
   persist();
   openEntry(entry, shades, {
     write: () => { note(`${entry.title}\n${entry.question}\n`); notebook(); },
     test: () => openWordTest((text) => { note(`${text}\n`); notebook(); }, back),
-  }, back);
+  }, done, terms);
+}
+function showMap(view: MapView) {
+  mapView = view;
+  const [x, y] = cellOf(below.body);
+  const known = {
+    read: [...read], met: [...met],
+    // Saves from before the map kept no note of having been below, but having read something there proves it.
+    down: save.down || [...read].some((id) => WHERE.get(id)?.area.id === BELOW),
+    here: under ? { map: BELOW, x, y } : { map: world.map.id, x: world.x, y: world.y },
+  };
+  // A page opened from the map leads back to it, unless something else has opened in the meantime.
+  openMap(view, known, shades, touch, (id, terms) => openById(id, terms, () => (sheetOpen() ? back() : showMap(view))), back);
 }
 function note(text: string) {
   save.notebook = `${save.notebook.trimEnd()}${save.notebook.trim() ? '\n\n' : ''}${text}`;
@@ -143,9 +162,11 @@ function prompt(now: number) {
 
 $('talk-next').addEventListener('click', act);
 $('wake').addEventListener('click', wake);
+$('open-map').addEventListener('click', () => showMap(freshView(mapView.order)));
 $('open-notebook').addEventListener('click', notebook);
 $('open-about').addEventListener('click', () => openAbout(shades, () => {
-  store({ read: [], notebook: '' });
+  removeEventListener('pagehide', persist); // or leaving the page would put everything back
+  store(empty());
   location.reload();
 }, back));
 if (save.at) $('start').textContent = 'Keep walking';

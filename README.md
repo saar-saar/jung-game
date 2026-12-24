@@ -18,7 +18,7 @@ npm run dev
 
 `npm run build` writes a single file, `dist/index.html`. It opens straight from disk and makes no network calls.
 
-Walk with the arrow keys or WASD, look with Space or Enter, open the notebook with N. In the descent, Space jumps, Enter looks and Escape wakes you up. On a phone there is a cross with buttons beside it.
+Walk with the arrow keys or WASD, look with Space or Enter, open the map with M and the notebook with N. The map shows every room with numbered spots, filled in once you’ve read them, and searches everything you’ve read. In the descent, Space jumps, Enter looks and Escape wakes you up. On a phone there is a cross with buttons beside it.
 
 ## Check it
 
@@ -32,7 +32,8 @@ Walk with the arrow keys or WASD, look with Space or Enter, open the notebook wi
 
 - `content/`: all writing and the source list. Edit here to change what the game says.
 - `src/world/`: the maps, drawn in text characters. `places.ts` lists the places, `descent.ts` is the level below.
-- `src/art/`: tiles, characters, the four evidence marks, and in `below.ts` everything drawn in the descent.
+- `src/art/`: tiles, characters, the four evidence marks, in `below.ts` everything drawn in the descent, and in `plans.ts` the small drawings on the map.
+- `src/world/rooms.ts` and `src/search.ts`: what the map lists, and how it finds things back. Both follow from the maps and the content, so new entries appear by themselves. A new place also needs a spot on the lake (`ON_LAKE` in `plans.ts`).
 - `src/modes/`: walking (`topdown.ts`), and running, jumping and climbing (`sideview.ts`, with the physics in `body.ts`).
 - `docs/SOURCING.md`: the rules for what may go in.
 - `docs/PRINT-CHECKS.md`: what still has to be checked by hand, and what was left out because of it.

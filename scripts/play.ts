@@ -1,6 +1,7 @@
 /**
  * Plays the built game in a real browser: walks with key presses, opens every entry, talks to everyone, takes the word
- * test, goes down into the descent and comes out both ways, and repeats the essentials on a phone.
+ * test, goes down into the descent and comes out both ways, finds things back on the map, and repeats the essentials on
+ * a phone.
  * Screenshots go to shots/.
  */
 import { createRequire } from 'node:module';
@@ -42,7 +43,11 @@ const things = maps.flatMap((m) => Object.entries(m.marks).filter(([, k]) => !is
 const browser = await chromium.launch();
 async function open(options: object, save?: object) {
   const context = await browser.newContext(options);
-  if (save) await context.addInitScript((s: string) => localStorage.setItem('seeweg/1', s), JSON.stringify(save));
+  if (save) await context.addInitScript((s: string) => {
+    if (sessionStorage.getItem('seeded')) return; // only the first time, so that reloads keep what the game saved
+    sessionStorage.setItem('seeded', 'yes');
+    localStorage.setItem('seeweg/1', s);
+  }, JSON.stringify(save));
   const page = await context.newPage();
   page.on('pageerror', (e: Error) => problems.push(`script error: ${e.message}`));
   page.on('console', (m: { type(): string; text(): string }) => { if (m.type() === 'error') problems.push(`console: ${m.text()}`); });
@@ -205,6 +210,63 @@ async function visitBelow() {
   }
 }
 
+/** What you've read can be found back: by searching, by place and by time. */
+async function findBack() {
+  const gone = async (page: any, what: string) => page.waitForSelector('dialog', { state: 'detached', timeout: 2000 }).catch(() => problems.push(`${what}: should close`));
+  const gardener = things.find((t) => t.thing.kind === 'person' && t.thing.name === 'Gardener')!;
+  const { path: _, ...spot } = besides(gardener.map, gardener.ch);
+  // A save from before the map existed: no list of people met, nothing about having been below.
+  const page = await open(wide, { read: ['hero', 'spielrein', 'sun'], notebook: 'mine', at: spot });
+  await page.click('#start');
+  await page.waitForTimeout(80);
+  await page.keyboard.press('Space');
+  await page.keyboard.press('Escape');
+  await page.keyboard.press('m');
+  check((await page.locator('.room .title').count()) === 3, 'map: lists the three pages read');
+  check((await page.locator('.plan .nr').count()) === entries.length, 'map: every page has its number on a plan');
+  check((await page.locator('.plan .nr.read').count()) === 3, 'map: three numbers are filled in');
+  check((await page.locator('#area-below').count()) === 1, 'map: shows the descent to someone who has read something there');
+  check((await page.locator('.you').count()) === 1, 'map: shows where you are');
+  check((await page.locator('details').count()) === 0, 'map: keeps no conversation that was not finished');
+  await page.screenshot({ path: shot('map') });
+  await page.keyboard.type('the man who saw a tail on the sun');
+  check((await page.locator('.lines .title').first().textContent())!.startsWith('The sun has a tail'), 'search: finds a half-remembered sentence');
+  await page.screenshot({ path: shot('map-search') });
+  await page.locator('.lines .title').first().click();
+  check((await page.locator('.entry h2').textContent()) === 'The sun has a tail', 'search: opens the page');
+  check((await page.locator('.entry mark').count()) > 0, 'search: marks the words on the page');
+  await page.screenshot({ path: shot('entry-found') });
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('.map');
+  check((await page.locator('#find').inputValue()) === 'the man who saw a tail on the sun', 'search: is still there after closing the page');
+  await page.fill('#find', 'gardener');
+  check((await page.locator('.lines li').count()) === 0, 'search: does not find an unfinished conversation');
+  await page.fill('#find', 'Bleuler Kraepelin');
+  check(/haven’t read yet/.test((await page.locator('.map [role=status]').textContent())!), 'search: says when it is in something unread');
+  await page.click('[data-order=latest]');
+  check((await page.locator('.lines .title').first().textContent())!.startsWith('The sun has a tail'), 'latest first: starts with what was opened last');
+  await page.locator('.lines .title').nth(1).click();
+  await page.getByRole('button', { name: 'Write about this' }).click();
+  await page.waitForTimeout(100);
+  check(await page.locator('#notes').isVisible(), 'map: writing about a page opens the notebook');
+  await page.keyboard.press('Escape');
+  await gone(page, 'notebook');
+  await seeThrough(page, { ...gardener.thing, lines: (gardener.thing as { lines: string[] }).lines.slice(0) } as Sight, 'the gardener, again', 'Space');
+  await page.click('#open-map');
+  await page.fill('#find', 'beans');
+  check((await page.locator('.lines b').allTextContents()).includes('Gardener'), 'search: finds what someone said');
+  await page.fill('#find', '');
+  await page.keyboard.press('Escape');
+  await gone(page, 'map');
+  await page.click('#open-about');
+  await page.getByRole('button', { name: 'Start over' }).click();
+  await page.getByRole('button', { name: 'Erase my notebook and start over' }).click();
+  await page.waitForFunction(() => document.getElementById('start')!.textContent === 'Start walking', null, { timeout: 3000 }).catch(() => problems.push('start over: forgets the position'));
+  const left = await page.evaluate(() => localStorage.getItem('seeweg/1') ?? '');
+  check(!left.includes('hero') && !left.includes('mine'), `start over: erases everything, but this is left: ${left}`);
+  await page.context().close();
+}
+
 async function phone() {
   const spot = besides(mapById('downstairs'), '1');
   const page = await open(devices['iPhone 13'], { read: [], notebook: '', at: { map: spot.map, x: spot.x, y: spot.y, facing: spot.facing } });
@@ -217,6 +279,15 @@ async function phone() {
   await page.screenshot({ path: shot('phone-entry') });
   check(await page.evaluate(() => { const d = document.querySelector('dialog')!; return d.scrollWidth <= d.clientWidth; }), 'phone: entry fits');
   await page.getByRole('button', { name: 'Close' }).tap();
+  await page.locator('#open-map').tap();
+  check(await page.evaluate(() => { const d = document.querySelector('dialog')!; return d.scrollWidth <= d.clientWidth; }), 'phone: map fits');
+  await page.screenshot({ path: shot('phone-map') });
+  await page.locator('#find').tap();
+  await page.keyboard.type('sewing');
+  await page.screenshot({ path: shot('phone-search') });
+  check((await page.locator('.lines .title').first().boundingBox())!.y < 330, 'phone: results show above the keyboard');
+  await page.getByRole('button', { name: 'Close' }).tap();
+  await page.waitForSelector('dialog', { state: 'detached' });
   const before = await at(page);
   const box = (await page.locator('#cross').boundingBox())!;
   await page.mouse.move(box.x + 72, box.y + 120);
@@ -245,8 +316,8 @@ async function phone() {
 }
 
 const part = Math.ceil(things.length / 4);
-const results = await Promise.allSettled([walkThrough(), goDown(), visitBelow(), phone(), ...[0, 1, 2, 3].map((i) => visitEverything(things.slice(i * part, (i + 1) * part)))]);
+const results = await Promise.allSettled([walkThrough(), goDown(), visitBelow(), findBack(), phone(), ...[0, 1, 2, 3].map((i) => visitEverything(things.slice(i * part, (i + 1) * part)))]);
 for (const r of results) if (r.status === 'rejected') problems.push(String(r.reason));
 await browser.close();
 if (problems.length) { console.error(`Playthrough found problems:\n${problems.map((p) => `  - ${p}`).join('\n')}`); process.exit(1); }
-console.log(`Playthrough passed: ${things.length + marksBelow.filter((m) => m.thing.kind !== 'door').length} things visited, word test completed, descent entered and left both ways, phone checked.`);
+console.log(`Playthrough passed: ${things.length + marksBelow.filter((m) => m.thing.kind !== 'door').length} things visited, word test completed, descent entered and left both ways, pages found back on the map, phone checked.`);

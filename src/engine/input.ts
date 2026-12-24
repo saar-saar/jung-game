@@ -13,6 +13,7 @@ interface Hooks {
   jumps(): boolean;
   act(): void;
   notebook(): void;
+  map(): void;
   /** Escape, outside any panel. */
   wake(): void;
 }
@@ -34,6 +35,7 @@ export class Input {
       else if (SPACE.includes(e.code) && hooks.jumps()) { this.jump = true; e.preventDefault(); }
       else if ((e.code === 'Enter' || SPACE.includes(e.code)) && !onButton) { e.preventDefault(); if (!e.repeat) hooks.act(); }
       else if (e.code === 'KeyN') { e.preventDefault(); hooks.notebook(); }
+      else if (e.code === 'KeyM') { e.preventDefault(); hooks.map(); }
       else if (e.code === 'Escape' && !e.repeat) hooks.wake();
     });
     addEventListener('keyup', (e) => {

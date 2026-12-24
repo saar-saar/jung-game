@@ -2,12 +2,18 @@
 import type { Facing } from '../art/people.ts';
 
 export interface Save {
+  /** Entries read, by id, the latest last. */
   read: string[];
+  /** People and remarks met, by map and mark. */
+  met: string[];
+  /** Been in the descent. */
+  down: boolean;
   notebook: string;
   at?: { map: string; x: number; y: number; facing: Facing };
 }
 const KEY = 'seeweg/1';
-const empty = (): Save => ({ read: [], notebook: '' });
+export const empty = (): Save => ({ read: [], met: [], down: false, notebook: '' });
+const strings = (v: unknown): string[] => (Array.isArray(v) ? v.filter((s) => typeof s === 'string') : []);
 /** False when the browser refuses storage, for example in private windows. The game then runs without saving. */
 export let canSave = true;
 
@@ -18,7 +24,9 @@ export function load(): Save {
     const facing = ['up', 'down', 'left', 'right'].includes(raw.at?.facing);
     const at = facing && typeof raw.at.map === 'string' && Number.isInteger(raw.at.x) && Number.isInteger(raw.at.y) ? raw.at : undefined;
     return {
-      read: Array.isArray(raw.read) ? raw.read.filter((r: unknown) => typeof r === 'string') : [],
+      read: strings(raw.read),
+      met: strings(raw.met),
+      down: raw.down === true,
       notebook: typeof raw.notebook === 'string' ? raw.notebook : '',
       at,
     };

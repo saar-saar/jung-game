@@ -14,11 +14,11 @@ export function openAbout(palette: Palette, startOver: () => void, onClose: () =
   openSheet('About and sources', 'about', () => [
     h('h2', null, 'About and sources'),
     h('p', null, 'You are a visitor. There is nothing to win, no order to follow, and no harm in missing things.'),
-    h('p', null, 'Walk with the arrow keys or WASD. Space or Enter looks at whatever you’re facing. N opens your notebook.'),
+    h('p', null, 'Walk with the arrow keys or WASD. Space or Enter looks at whatever you’re facing. M opens the map, where you can find anything you’ve read again. N opens your notebook.'),
     h('p', null, 'Below ground, up and down climb the ladders, Space jumps (hold it to jump higher) and Enter looks. You can’t get hurt there. Escape, or the Wake up button, takes you back at any moment.'),
     h('h3', null, 'What the marks mean'),
     h('ul', { class: 'legend' }, (Object.keys(GRADES) as Grade[]).map((g) => h('li', null, markImage(g, palette), h('span', null, h('b', null, `${GRADES[g].name}. `), GRADES[g].meaning)))),
-    h('p', null, 'A mark floats over anything you haven’t read yet.'),
+    h('p', null, 'A mark floats over anything you haven’t read yet. On the map, the numbers you’ve read are filled in and the rest are hollow.'),
     h('h3', null, 'What is made up'),
     h('p', null, 'The buildings are not floor plans of the real Burghölzli or of the house in Küsnacht, and what stands on the desks was put there by us. The porter, the nurse, the gardener and everyone else you can talk to are invented, and they never tell you facts. Real people don’t speak in this game. You read what they wrote, or what others wrote about them.'),
     h('p', null, 'The boathouse and the descent under it are our invention: a set to walk through, not a map of anyone’s mind. Jung described the figures you meet there. How they look is our own drawing, and no picture is copied from the Red Book.'),
