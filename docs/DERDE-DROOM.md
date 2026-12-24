@@ -22,10 +22,10 @@ De twee droomwerelden die er zijn, gaan naar beneden en worden donkerder. Deze g
 | 2 | De vader: dominee, kenner van het Arabisch, zijn geloof kwijt | Vastgelegd | Burniston 2024, p. 3; Saban 2019, pp. 24 en 93 | tekst |
 | 3 | Hij komt terug: eerdere dromen over de vader, vanaf 1896 | Jungs verhaal | Shamdasani 2015, p. 3; Olson 2020 | tekst; samenvatting |
 | 4 | Een zaal die hij gezien had | Vastgelegd | Havell, *A Handbook to Agra and the Taj*, over de Dîwan-i-Khâs; Clarke 1994 (reis naar India, 1938) | tekst; samenvatting |
-| 5 | Een millimeter | Jungs verhaal | Burniston 2024, p. 2 | tekst |
-| 6 | Kussen 1: Jungs uitleg. Een vrij mens houdt iets achter | Jungs idee | Burniston 2024, p. 2 (citeert de memoires) | tekst |
+| 5 | Een millimeter | Jungs verhaal | Burniston 2024, p. 2; Tanaka 2008, pp. 243–244 | tekst |
+| 6 | Kussen 1: Jungs uitleg. Een vrij mens houdt iets achter | Jungs idee | Burniston 2024, p. 2 (citeert de memoires); Tanaka 2008, p. 243 | tekst |
 | 7 | Kussen 2: voor een gelovige moslim is weigeren onbegrijpelijk; de vader heeft zijn geloof misschien terug | Omstreden | Burniston 2024, pp. 2–3 | tekst |
-| 8 | Kussen 3: deed hij maar alsof? | Omstreden | Burniston 2026 (over Wolfgang Giegerich); gesprek met Bernard Sartorius, 2021 | samenvatting; tekst |
+| 8 | Kussen 3: deed hij maar alsof, of kón hij niet anders? | Omstreden | Tanaka 2008, p. 244 (geen vrijheid, maar onvermogen); Burniston 2026 (over Wolfgang Giegerich); gesprek met Bernard Sartorius, 2021 | tekst; samenvatting; tekst |
 | 9 | Kussen 4: *Answer to Job*, een gesprek met God op papier | Jungs idee | Burniston 2024, p. 4; Welland 1997; gesprek met Paul Bishop, 2022 | tekst; samenvatting; tekst |
 | 10 | Uria | Jungs verhaal | gesprek met Sartorius, 2021; 2 Samuel 11 (King James) | tekst |
 
@@ -33,7 +33,7 @@ Vier kussens, omdat Akbars ministers volgens Havell op de vier hoeken van de gal
 
 ## Wat we niet weten
 
-**Wanneer hij dit droomde.** Burniston schrijft 1948. Olson plaatst de droom toen Jung in de zestig was, dus vóór juli 1945. Sartorius noemt 1920, in Tunis. Dat laatste klopt niet met Burniston, volgens wie Jung de zaal eerst in India had gezien. Dit wordt een regel “What we don’t know” op pagina 5. Sartorius’ uitleg leunt voor een deel op dat vroege jaartal, dus die nemen we alleen over waar ze er los van staat.
+**Wanneer hij dit droomde.** Burniston schrijft 1948. Tanaka houdt het op eind jaren veertig of begin jaren vijftig. Olson plaatst de droom toen Jung in de zestig was, dus vóór juli 1945. Sartorius noemt 1920, in Tunis. Dat laatste klopt niet met Burniston, volgens wie Jung de zaal eerst in India had gezien. Dit wordt een regel “What we don’t know” op pagina 5. Sartorius’ uitleg leunt voor een deel op dat vroege jaartal, dus die nemen we alleen over waar ze er los van staat.
 
 ## Grenzen
 
@@ -42,15 +42,19 @@ Vier kussens, omdat Akbars ministers volgens Havell op de vier hoeken van de gal
 - **Geen beeld van God,** en geen grap over het buigen. Voor het online gaat, zou iemand die zelf zo bidt ernaar moeten kijken.
 - *Ten visits* in Bollingen gaat al over White en *Answer to Job*. Pagina 9 herhaalt dat niet.
 
-## Eerst nog lezen
+## Wat de bronnen beter zou maken
 
-Drie vrij toegankelijke artikelen waarin een zoekopdracht op deze droom iets vindt. De sites staan nog niet open.
+Vier pagina’s (1, 5, 6 en 7) hingen eerst aan één essay, Burniston 2024 op Qeios. Dat is een site waar vakgenoten pas na publicatie reageren. Met Tanaka erbij zijn het er nog twee (1 en 7). Alles komt uiteindelijk uit één boek: Jungs memoires. Niet bouwen voor nummer 1 of 2 hieronder is gelezen.
 
-- Tanaka 2008, *On Dissociation as a Psychological Phenomenon* (www.jstage.jst.go.jp)
-- York en Salura 2026, *The Aesthetic Value of Dreams* (link.springer.com)
-- Gaillard 2002, over de dromen in Jungs memoires, in het Frans (shs.cairn.info)
+1. *Jung’s Life and Work: Interviews for Memories, Dreams, Reflections with Aniela Jaffé*, Princeton, december 2025. De volledige gesprekken achter de memoires. Vraag: vertelt hij deze droom daar ook, met welke woorden, en noemt hij een datum?
+2. *Memories, Dreams, Reflections*, pp. 245–247 in de Fontana-uitgave: de droom en Jungs uitleg.
+3. Giegerich 2020, *“Dreaming the Myth Onwards”* (Routledge): zijn kritiek uit de eerste hand. Nu kennen we die alleen via anderen.
+4. Burniston 2026, *Between the Ablution and the Sacrifice*, Psychological Perspectives 69, pp. 322–334.
+5. Olson 2020, *Images of the Dead in Grief Dreams*, pp. 44–51: waarom zij de droom eerder dateert.
 
-Nouriani 2026 (www.tandfonline.com) is ook vrij, maar die site weigert programma’s. De transcripten staan op cross.center, in het archief van *Psychology & The Cross*.
+Vrij te lezen, maar de sites weigeren programma’s: Nouriani 2026 (www.tandfonline.com), York en Salura 2026 (link.springer.com), Gaillard 2002 (shs.cairn.info).
+
+De transcripten staan op cross.center, in het archief van *Psychology & The Cross*.
 
 ## Indeling
 
