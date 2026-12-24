@@ -25,7 +25,7 @@ De twee droomwerelden die er zijn, gaan naar beneden en worden donkerder. Deze g
 | 5 | Een millimeter | Jungs verhaal | Burniston 2024, p. 2; Tanaka 2008, pp. 243–244 | tekst |
 | 6 | Kussen 1: Jungs uitleg. Een vrij mens houdt iets achter | Jungs idee | Burniston 2024, p. 2 (citeert de memoires); Tanaka 2008, p. 243 | tekst |
 | 7 | Kussen 2: voor een gelovige moslim is weigeren onbegrijpelijk; de vader heeft zijn geloof misschien terug | Omstreden | Burniston 2024, pp. 2–3 | tekst |
-| 8 | Kussen 3: deed hij maar alsof, of kón hij niet anders? | Omstreden | Tanaka 2008, p. 244 (geen vrijheid, maar onvermogen); Burniston 2026 (over Wolfgang Giegerich); gesprek met Bernard Sartorius, 2021 | tekst; samenvatting; tekst |
+| 8 | Kussen 3: deed hij maar alsof, of kón hij niet anders? | Omstreden | Tanaka 2008, p. 244 (geen vrijheid, maar onvermogen); Giegerich 2020; Burniston 2026; gesprek met Bernard Sartorius, 2021 | tekst; samenvatting; samenvatting; tekst |
 | 9 | Kussen 4: *Answer to Job*, een gesprek met God op papier | Jungs idee | Burniston 2024, p. 4; Welland 1997; gesprek met Paul Bishop, 2022 | tekst; samenvatting; tekst |
 | 10 | Uria | Jungs verhaal | gesprek met Sartorius, 2021; 2 Samuel 11 (King James) | tekst |
 
@@ -46,13 +46,13 @@ Vier kussens, omdat Akbars ministers volgens Havell op de vier hoeken van de gal
 
 Vier pagina’s (1, 5, 6 en 7) hingen eerst aan één essay, Burniston 2024 op Qeios. Dat is een site waar vakgenoten pas na publicatie reageren. Met Tanaka erbij zijn het er nog twee (1 en 7). Alles komt uiteindelijk uit één boek: Jungs memoires. Niet bouwen voor nummer 1 of 2 hieronder is gelezen.
 
-1. *Jung’s Life and Work: Interviews for Memories, Dreams, Reflections with Aniela Jaffé*, Princeton, december 2025. De volledige gesprekken achter de memoires. Vraag: vertelt hij deze droom daar ook, met welke woorden, en noemt hij een datum?
-2. *Memories, Dreams, Reflections*, pp. 245–247 in de Fontana-uitgave: de droom en Jungs uitleg.
-3. Giegerich 2020, *“Dreaming the Myth Onwards”* (Routledge): zijn kritiek uit de eerste hand. Nu kennen we die alleen via anderen.
+1. *Memories, Dreams, Reflections*: de droom en Jungs uitleg, pp. 245–247 in de Fontana-uitgave. In het Nederlands: *Herinneringen dromen gedachten*, Lemniscaat, ISBN 9789060698068.
+2. *Jung’s Life and Work: Interviews for Memories, Dreams, Reflections with Aniela Jaffé*, Princeton, december 2025. De volledige gesprekken achter de memoires. Vraag: vertelt hij deze droom daar ook, met welke woorden, en noemt hij een datum?
+3. Giegerich 2020, “Jung’s Millimeter”, hoofdstuk in *“Dreaming the Myth Onwards”* (Routledge), pp. 3–46. De samenvatting van de uitgever is gelezen: de millimeter is een compromis, en Jung wilde het met zijn eigen ervaring af kunnen, zonder iets daarbuiten.
 4. Burniston 2026, *Between the Ablution and the Sacrifice*, Psychological Perspectives 69, pp. 322–334.
 5. Olson 2020, *Images of the Dead in Grief Dreams*, pp. 44–51: waarom zij de droom eerder dateert.
 
-Vrij te lezen, maar de sites weigeren programma’s: Nouriani 2026 (www.tandfonline.com), York en Salura 2026 (link.springer.com), Gaillard 2002 (shs.cairn.info).
+Vrij te lezen, maar de sites weigeren programma’s: Raffaelli 2009, *Jung, mandala e arquitetura Islâmica*, Psicologia USP 20 (www.scielo.br), Nouriani 2026 (www.tandfonline.com), York en Salura 2026 (link.springer.com), Gaillard 2002 (shs.cairn.info).
 
 De transcripten staan op cross.center, in het archief van *Psychology & The Cross*.
 
