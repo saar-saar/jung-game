@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { BODY, HEAD, LEGS } from '../src/art/people.ts';
 import { TILES } from '../src/art/tiles.ts';
 import { PLACES } from '../src/world/places.ts';
-import { marksBelow } from '../src/world/descent.ts';
+import { LEVELS } from '../src/world/levels.ts';
 import { arrival, charAt, explore, isSolid, STEP } from '../src/world/world.ts';
 import { entries } from '../scripts/load-content.ts';
 
@@ -53,7 +53,7 @@ describe('maps', () => {
     }
   });
   it('contain every written entry exactly once', () => {
-    const placed = [...maps.flatMap((m) => Object.values(m.marks)), ...marksBelow].flatMap((k) => (k.thing.kind === 'entry' ? [k.thing.id] : []));
+    const placed = [...maps.flatMap((m) => Object.values(m.marks)), ...LEVELS.flatMap((l) => l.placed)].flatMap((k) => (k.thing.kind === 'entry' ? [k.thing.id] : []));
     expect(placed.sort()).toEqual(entries.map((e) => e.id).sort());
   });
 });

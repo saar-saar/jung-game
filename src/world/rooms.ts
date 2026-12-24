@@ -1,17 +1,14 @@
 /** The world as the map panel shows it: place by place, room by room, with everything that can be looked at. */
 import { EGA_SHADES } from '../art/ega.ts';
 import type { Palette } from '../art/pixels.ts';
-import { descent, layerAt, marksBelow } from './descent.ts';
+import { LEVELS } from './levels.ts';
 import { PLACES } from './places.ts';
 import { isWay, type Sight } from './types.ts';
-
-/** The name saves and the map use for the descent, which is not a map of the waking world. */
-export const BELOW = 'below';
 
 /** Something to look at. Entries go by their id, people and remarks by map and mark. */
 export interface Spot { key: string; x: number; y: number; thing: Sight }
 export interface Room {
-  /** The map it is, or the descent. The descent is one map in three rooms. */
+  /** The map it is, or the level. A level is one map in several rooms. */
   map: string;
   name: string;
   /** First row of the map that belongs to this room. */
@@ -46,17 +43,17 @@ export const AREAS: Area[] = PLACES.map((place) => ({
     }))),
   })),
 }));
-AREAS.push({
-  id: BELOW,
-  name: 'Under the boathouse',
+for (const level of LEVELS) AREAS.push({
+  id: level.id,
+  name: level.plan.name,
   palette: EGA_SHADES,
-  rooms: descent.layers.map((layer, i) => ({
-    map: BELOW,
+  rooms: level.layers.map((layer, i) => ({
+    map: level.id,
     name: layer.name,
     from: layer.from,
-    rows: descent.rows.slice(layer.from, descent.layers[i + 1]?.from),
-    ...split(marksBelow.filter((m) => m.thing.kind !== 'door' && layerAt(m.y) === layer)
-      .map((m) => ({ key: keyOf(BELOW, m.ch, m.thing as Sight), x: m.x, y: m.y - layer.from, thing: m.thing as Sight }))),
+    rows: level.rows.slice(layer.from, level.layers[i + 1]?.from),
+    ...split(level.placed.filter((m) => m.thing.kind !== 'door' && level.layerAt(m.y) === layer)
+      .map((m) => ({ key: keyOf(level.id, m.ch, m.thing as Sight), x: m.x, y: m.y - layer.from, thing: m.thing as Sight }))),
   })),
 });
 

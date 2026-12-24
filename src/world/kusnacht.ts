@@ -157,7 +157,7 @@ export const kusnacht: Place = {
       marks: {
         x: { tile: 'O', thing: { kind: 'door', map: 'garden', mark: 'x', facing: 'down' } },
         1: { tile: '$', thing: { kind: 'entry', id: 'drop' } },
-        0: { tile: '@', thing: { kind: 'descent' } },
+        0: { tile: '@', thing: { kind: 'descent', to: 'below' } },
       },
     },
   ],

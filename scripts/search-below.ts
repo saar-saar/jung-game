@@ -3,19 +3,20 @@
  * squares can be stood on and from which of them the way out can still be reached.
  */
 import { bodyAt, cellOf, step, type Body, type Held } from '../src/modes/body.ts';
-import { cellAt, descent, markAt } from '../src/world/descent.ts';
+import type { Level } from '../src/world/level.ts';
 
 const NONE: Held = { left: false, right: false, up: false, down: false, jump: false };
 const MOVES: Partial<Held>[] = [
   {}, { left: true }, { right: true }, { up: true }, { down: true }, { jump: true }, { left: true, jump: true }, { right: true, jump: true },
 ];
 const FRAME = 1 / 120;
-const wayOut = (b: Body) => markAt(...cellOf(b))?.thing.kind === 'door';
-/** Rounded, so that nearly equal moments count as one. */
-const key = (b: Body) => [Math.round(b.x / 5), Math.round(b.y / 5), Math.round(b.vy / 80), Math.sign(Math.round(b.vx / 50)), +b.ground, +b.climbing, +b.jumpWasHeld, +wayOut(b)].join();
-const nearLadder = (b: Body) => { const [x, y] = cellOf(b); return cellAt(x, y) === 'ladder' || cellAt(x, y + 1) === 'ladder'; };
-
-export function search(from: Body = bodyAt(descent.start.x, descent.start.y, true)) {
+export function search(level: Level) {
+  const { cellAt, plan: { start } } = level;
+  const from = bodyAt(start.x, start.y, start.climbing);
+  const wayOut = (b: Body) => level.markAt(...cellOf(b))?.thing.kind === 'door';
+  /** Rounded, so that nearly equal moments count as one. */
+  const key = (b: Body) => [Math.round(b.x / 5), Math.round(b.y / 5), Math.round(b.vy / 80), Math.sign(Math.round(b.vx / 50)), +b.ground, +b.climbing, +b.jumpWasHeld, +wayOut(b)].join();
+  const nearLadder = (b: Body) => { const [x, y] = cellOf(b); return cellAt(x, y) === 'ladder' || cellAt(x, y + 1) === 'ladder'; };
   const states = new Map<string, { body: Body; before: string[] }>([[key(from), { body: from, before: [] }]]);
   const queue = [key(from)];
   const stood = new Set<string>();
@@ -45,6 +46,6 @@ export function search(from: Body = bodyAt(descent.start.x, descent.start.y, tru
     stood,
     ways: new Set(exits.map((k) => cellOf(states.get(k)!.body).join())),
     trapped: [...states.keys()].filter((k) => !free.has(k)).map((k) => cellOf(states.get(k)!.body).join()),
-    outOfBounds: [...states.values()].filter(({ body }) => body.y > descent.rows.length * 16 || body.x < 0).length,
+    outOfBounds: [...states.values()].filter(({ body }) => body.y > level.rows.length * 16 || body.x < 0).length,
   };
 }

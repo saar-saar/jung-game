@@ -12,8 +12,8 @@ export type Thing =
   | { kind: 'person'; name: string; look: Look; facing: Facing; lines: string[] }
   /** Leads to the matching mark on another map, in any place; you arrive one step beyond it. */
   | { kind: 'door'; map: string; mark: string; facing: Facing }
-  /** Leads down into the side-view level (src/world/descent.ts). */
-  | { kind: 'descent' };
+  /** Leads into a level seen from the side (src/world/levels.ts). */
+  | { kind: 'descent'; to: string };
 /** Things you can stop and look at, as opposed to ways through. */
 export type Sight = Extract<Thing, { kind: 'entry' | 'say' | 'person' }>;
 export const isWay = (t: Thing | undefined) => t?.kind === 'door' || t?.kind === 'descent';

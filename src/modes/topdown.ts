@@ -17,7 +17,7 @@ interface Hooks {
   onStep(tile: string): void;
   onWay(tile: string): void;
   /** Stepped onto the way down. The screen is dark at that moment. */
-  onDescent(): void;
+  onDescent(to: string): void;
   /** The evidence mark to float over an entry, or null once it has been read. */
   markFor(entryId: string): Grade | null;
   readonly reducedMotion: boolean;
@@ -87,7 +87,7 @@ export class TopDown {
       if (this.progress < 1) return;
       const thing = thingAt(this.map, this.x, this.y);
       if (thing?.kind === 'door') { this.hooks.onWay(tileAt(this.map, this.x, this.y)); this.pending = () => this.arrive(thing); return; }
-      if (thing?.kind === 'descent') { this.pending = () => this.hooks.onDescent(); return; }
+      if (thing?.kind === 'descent') { this.pending = () => this.hooks.onDescent(thing.to); return; }
     }
     if (!held) return;
     this.facing = held;

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { FIGURE_NAMES, figure, SCENERY_CHARS, VISITOR_PARTS, visitor } from '../src/art/below.ts';
 import { BODY_H, bodyAt, CELL, cellOf, holds, step, type Cells, type Held } from '../src/modes/body.ts';
-import { cellAt, descent, marksBelow } from '../src/world/descent.ts';
+import { LEVELS } from '../src/world/levels.ts';
 import { PLACES } from '../src/world/places.ts';
 import { arrival, isSolid } from '../src/world/world.ts';
 import { search } from '../scripts/search-below.ts';
@@ -61,27 +61,28 @@ describe('moving in the descent', () => {
   });
 });
 
-describe('the descent', () => {
+describe.each(LEVELS.map((l) => [l.plan.name, l] as const))('%s', (_, level) => {
+  const { rows, placed, plan: { marks } } = level;
   it('has rows of equal length and only known characters', () => {
-    for (const [y, row] of descent.rows.entries()) {
-      expect(row.length, `row ${y}`).toBe(descent.rows[0].length);
-      for (const ch of row) expect(' #-H%'.includes(ch) || SCENERY_CHARS.includes(ch) || ch in descent.marks, `row ${y}: "${ch}"`).toBe(true);
+    for (const [y, row] of rows.entries()) {
+      expect(row.length, `row ${y}`).toBe(rows[0].length);
+      for (const ch of row) expect(' #-H%'.includes(ch) || SCENERY_CHARS.includes(ch) || ch in marks, `row ${y}: "${ch}"`).toBe(true);
     }
-    for (const ch of Object.keys(descent.marks)) expect(marksBelow.filter((m) => m.ch === ch).length, `mark "${ch}"`).toBe(1);
+    for (const ch of Object.keys(marks)) expect(placed.filter((m) => m.ch === ch).length, `mark "${ch}"`).toBe(1);
   });
   it('stands every figure on something', () => {
-    for (const m of marksBelow) if (!m.ladder) expect(holds(cellAt, m.x, m.y + 1), `"${m.ch}"`).toBe(true);
+    for (const m of placed) if (!m.ladder) expect(holds(level.cellAt, m.x, m.y + 1), `"${m.ch}"`).toBe(true);
   });
   it('lets you reach everything, never traps you, and has two ways out', () => {
-    const found = search();
-    for (const m of marksBelow) if (m.thing.kind !== 'door') expect(found.stood.has(`${m.x},${m.y}`), `"${m.ch}"`).toBe(true);
+    const found = search(level);
+    for (const m of placed) if (m.thing.kind !== 'door') expect(found.stood.has(`${m.x},${m.y}`), `"${m.ch}"`).toBe(true);
     expect(found.trapped).toEqual([]);
     expect(found.outOfBounds).toBe(0);
     expect(found.ways.size).toBe(2);
   }, 40_000);
   it('comes out on free ground', () => {
     const maps = PLACES.flatMap((p) => p.maps);
-    for (const m of marksBelow) {
+    for (const m of placed) {
       if (m.thing.kind !== 'door') continue;
       const a = arrival(maps, m.thing);
       expect(isSolid(a.map, a.x, a.y), m.thing.map).toBe(false);

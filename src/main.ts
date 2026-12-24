@@ -18,9 +18,10 @@ import { freshView, openMap, type MapView } from './ui/map.ts';
 import { openNotebook } from './ui/notebook.ts';
 import { openEntry } from './ui/reader.ts';
 import { openSettings } from './ui/settings.ts';
-import { descent, type Layer } from './world/descent.ts';
+import type { Layer, Level } from './world/level.ts';
+import { LEVELS, levelById } from './world/levels.ts';
 import { PLACES } from './world/places.ts';
-import { BELOW, keyFor, WHERE } from './world/rooms.ts';
+import { keyFor, WHERE } from './world/rooms.ts';
 import type { Sight } from './world/types.ts';
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -33,9 +34,6 @@ const touch = matchMedia('(pointer: coarse)').matches;
 const wantsCalm = matchMedia('(prefers-reduced-motion: reduce)');
 const settings = loadSettings();
 const sound = new Sound(settings);
-/** How many half steps the music sinks with each layer of the descent. */
-const SINK = [0, 3, 7];
-const HATCH = { map: 'boathouse', mark: '0', facing: 'down' } as const;
 
 let walking = false;
 let under = false;
@@ -52,7 +50,7 @@ const persist = () => {
   save.read = [...read];
   save.met = [...met];
   const [x, y] = cellOf(below.body);
-  save.at = under ? { map: BELOW, x, y, facing: 'down' } : { map: world.map.id, x: world.x, y: world.y, facing: world.facing };
+  save.at = under ? { map: below.level.id, x, y, facing: 'down' } : { map: world.map.id, x: world.x, y: world.y, facing: world.facing };
   store(save);
 };
 /** Called whenever a panel closes: put the player back in control. */
@@ -68,11 +66,11 @@ const world = new TopDown(PLACES, {
   onArrive: (map, place) => { paint(place.palette); announce(map.name); hear(); persist(); },
   onStep: (tile) => sound.step(groundOf(tile)),
   onWay: (tile) => sound.effect(wayOf(tile)),
-  onDescent: () => goBelow(),
+  onDescent: (to) => goBelow(levelById(to)!),
   markFor,
   get reducedMotion() { return calm(); },
 }, save.at);
-const below = new SideView({
+const below = new SideView(LEVELS[0], {
   onThing: look,
   onLayer: (layer) => { if (walking) announce(layer.name); hear(layer); },
   onStep: (ground) => sound.step(ground),
@@ -86,26 +84,28 @@ input.bindTouch($('cross'), $('act'), $('jump'));
 
 /** Music and surroundings for wherever you are now. */
 function hear(layer?: Layer) {
-  sound.enter(under ? { tune: 'below', air: ['cave'], lower: SINK[descent.layers.indexOf(layer ?? descent.layers[0])] } : { tune: world.place.tune, air: world.map.air ?? [] });
+  const { air, sink } = layer ?? below.level.layers[0];
+  sound.enter(under ? { tune: below.level.plan.tune, air, lower: sink } : { tune: world.place.tune, air: world.map.air ?? [] });
 }
 function setUnder(on: boolean) {
   under = on;
   document.body.classList.toggle('under', on);
-  canvas.setAttribute('aria-label', on ? 'The descent, seen from the side' : 'The game world, seen from above');
+  canvas.setAttribute('aria-label', on ? below.level.plan.about : 'The game world, seen from above');
   input.clear();
 }
-function goBelow(at?: { x: number; y: number }) {
+function goBelow(level: Level, at?: { x: number; y: number }) {
+  below.level = level;
   setUnder(true);
-  save.down = true;
+  if (!save.down.includes(level.id)) save.down.push(level.id);
   paint(EGA_SHADES);
-  below.enter(at);
+  below.enter(level, at);
   helpUntil = performance.now() + 12_000;
   if (!at) { sound.effect('down'); persist(); }
 }
 function wake() {
   if (!under || !walking) return;
   endTalk();
-  below.leave({ kind: 'door', ...HATCH });
+  below.leave(below.level.plan.wake);
 }
 
 function act() {
@@ -153,8 +153,8 @@ function showMap(view: MapView) {
   const known = {
     read: [...read], met: [...met],
     // Saves from before the map kept no note of having been below, but having read something there proves it.
-    down: save.down || [...read].some((id) => WHERE.get(id)?.area.id === BELOW),
-    here: under ? { map: BELOW, x, y } : { map: world.map.id, x: world.x, y: world.y },
+    down: LEVELS.map((l) => l.id).filter((id) => save.down.includes(id) || [...read].some((r) => WHERE.get(r)?.area.id === id)),
+    here: under ? { map: below.level.id, x, y } : { map: world.map.id, x: world.x, y: world.y },
   };
   // A page opened from the map leads back to it, unless something else has opened in the meantime.
   openMap(view, known, shades, touch, (id, terms) => openById(id, terms, () => (sheetOpen() ? back() : showMap(view))), back);
@@ -234,10 +234,11 @@ $('start').addEventListener('click', () => {
   helpUntil = performance.now() + 12_000;
   sound.begin();
   canvas.focus();
-  announce(under ? 'The descent' : world.map.name);
+  announce(under ? below.level.plan.name : world.map.name);
 });
 
-if (save.at?.map === BELOW) { goBelow(save.at); below.show(); }
+const asleep = levelById(save.at?.map);
+if (asleep) { goBelow(asleep, save.at); below.show(); }
 else {
   paint(world.place.palette);
   // Outdoors, the title shows the front of the place you last walked in.
@@ -282,7 +283,7 @@ function tick(now: number) {
     below.draw(ctx, canvas.width, canvas.height);
     const { body } = below;
     const still = !below.busy && Math.abs(body.vx) < 1 && (body.ground || body.climbing);
-    at.at = `${BELOW}:${cellOf(body).join()}:${body.facing > 0 ? 'right' : 'left'}:${still ? 'still' : 'moving'}`;
+    at.at = `${below.level.id}:${cellOf(body).join()}:${body.facing > 0 ? 'right' : 'left'}:${still ? 'still' : 'moving'}`;
   } else {
     world.update(dt, free() ? input.direction : null);
     world.draw(ctx, canvas.width, canvas.height);

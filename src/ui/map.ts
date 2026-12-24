@@ -3,7 +3,8 @@ import { LAKE, lakeMap, ON_LAKE, PLAN, roomPlan, zoomOf } from '../art/plans.ts'
 import type { Palette } from '../art/pixels.ts';
 import { entries, source } from '../content.ts';
 import { excerpt, search, type Doc } from '../search.ts';
-import { AREAS, BELOW, WHERE, type Area, type Room, type Where } from '../world/rooms.ts';
+import { levelById } from '../world/levels.ts';
+import { AREAS, WHERE, type Area, type Room, type Where } from '../world/rooms.ts';
 import { h, openSheet } from './dom.ts';
 import { marked } from './marked.ts';
 import { markImage } from './reader.ts';
@@ -18,7 +19,7 @@ export interface Known {
   /** People and remarks met. */
   met: string[];
   /** Whether the visitor has been below. Until then the map says nothing about it. */
-  down: boolean;
+  down: string[];
   here: { map: string; x: number; y: number };
 }
 
@@ -45,7 +46,7 @@ const andList = (n: number[]) => (n.length < 2 ? n.join('') : `${n.slice(0, -1).
 
 export function openMap(view: MapView, known: Known, palette: Palette, touch: boolean, open: (id: string, terms: string[]) => void, onClose: () => void) {
   const has = new Set([...known.read, ...known.met]);
-  const areas = AREAS.filter((a) => a.id !== BELOW || known.down);
+  const areas = AREAS.filter((a) => !levelById(a.id) || known.down.includes(a.id));
   const at = (room: Room) => room.map === known.here.map && known.here.y >= room.from && known.here.y < room.from + room.rows.length;
   const hereArea = areas.find((a) => a.rooms.some(at));
   const docs = [...known.read].reverse().filter(isEntry).map(entryDoc).concat(known.met.filter((k) => WHERE.has(k)).map(asideDoc));

@@ -1,5 +1,5 @@
-/** Everything drawn in the descent. Our own drawings: nothing here copies or imitates the plates of the Red Book. */
-import { cellAt, descent, layerAt, type Layer } from '../world/descent.ts';
+/** Everything drawn in the levels seen from the side. Our own drawings: nothing here copies or imitates the plates of the Red Book. */
+import type { Level, Look } from '../world/level.ts';
 import { HEX } from './ega.ts';
 import { Pixels } from './pixels.ts';
 
@@ -134,8 +134,6 @@ export const figure = (name: FigureName): Pixels => FIGURES[name]();
 export const FIGURE_NAMES = Object.keys(FIGURES) as FigureName[];
 
 /* ---------- walls, floors and what is behind them ---------- */
-type Look = Layer['look'];
-
 function backdrop(look: Look, x: number, y: number): Pixels {
   const p = new Pixels(T, T, look === 'stage' ? 1 : 0);
   if (look === 'stage') {
@@ -153,7 +151,7 @@ function backdrop(look: Look, x: number, y: number): Pixels {
   return p;
 }
 
-function ground(look: Look, x: number, y: number): Pixels {
+function ground(look: Look, x: number, y: number, { cellAt }: Level): Pixels {
   const open = (dx: number, dy: number) => { const c = cellAt(x + dx, y + dy); return c !== 'solid' && c !== 'ladder'; };
   const p = new Pixels(T, T, look === 'stage' ? 6 : look === 'cellar' ? 8 : 1);
   if (look === 'stage') {
@@ -173,7 +171,7 @@ function ground(look: Look, x: number, y: number): Pixels {
   return p;
 }
 
-function ledge(look: Look, x: number, y: number): Pixels {
+function ledge(look: Look, x: number, y: number, { cellAt }: Level): Pixels {
   const p = P(T, T);
   const end = (dx: number) => cellAt(x + dx, y) !== 'ledge';
   if (look === 'stage') {
@@ -207,11 +205,11 @@ const SCENERY: Record<string, (x: number, y: number) => Pixels> = {
 };
 export const SCENERY_CHARS = Object.keys(SCENERY);
 
-/** The whole level without its figures, as one picture. */
-export function scene(): Pixels {
-  const { rows } = descent;
+/** A whole level without its figures, as one picture. */
+export function scene(level: Level): Pixels {
+  const { rows } = level;
   const out = new Pixels(rows[0].length * T, rows.length * T, 0);
-  const each = (f: (ch: string, x: number, y: number, look: Look) => void) => rows.forEach((r, y) => [...r].forEach((ch, x) => f(ch, x, y, layerAt(y).look)));
+  const each = (f: (ch: string, x: number, y: number, look: Look) => void) => rows.forEach((r, y) => [...r].forEach((ch, x) => f(ch, x, y, level.layerAt(y).look)));
   each((_, x, y, look) => paste(out, backdrop(look, x, y), x * T, y * T));
   const curtain = (x: number, y: number) => rows[y]?.[x] === 'c';
   each((ch, x, y) => {
@@ -219,9 +217,9 @@ export function scene(): Pixels {
     else if (ch === '-' && (curtain(x, y - 1) || curtain(x, y + 1))) paste(out, SCENERY.c(x, y), x * T, y * T);
   });
   each((ch, x, y, look) => {
-    const cell = cellAt(x, y);
-    if (ch === '#') paste(out, ground(look, x, y), x * T, y * T);
-    else if (cell === 'ledge') paste(out, ledge(look, x, y), x * T, y * T);
+    const cell = level.cellAt(x, y);
+    if (ch === '#') paste(out, ground(look, x, y, level), x * T, y * T);
+    else if (cell === 'ledge') paste(out, ledge(look, x, y, level), x * T, y * T);
     else if (cell === 'ladder') paste(out, ladder(look), x * T, y * T);
     else if (ch === 'w') paste(out, SCENERY.w(x, y), x * T, y * T);
   });

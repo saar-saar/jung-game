@@ -1,6 +1,6 @@
 /** Small drawings for the map panel: every room at a quarter of its size, and the lake with the places along it. */
-import { cellAt } from '../world/descent.ts';
-import { BELOW, type Room } from '../world/rooms.ts';
+import { levelById } from '../world/levels.ts';
+import type { Room } from '../world/rooms.ts';
 import { TILES } from './tiles.ts';
 import { Pixels } from './pixels.ts';
 import { PLACES } from '../world/places.ts';
@@ -33,11 +33,12 @@ export const drawYou = (p: Pixels, x: number, y: number) => p.stamp(YOU, { o: 0,
 
 export function roomPlan(room: Room, you?: { x: number; y: number }): Pixels {
   const p = new Pixels(room.rows[0].length * PLAN, room.rows.length * PLAN, 3);
+  const level = levelById(room.map);
   const map = PLACES.flatMap((pl) => pl.maps).find((m) => m.id === room.map);
   room.rows.forEach((row, y) => [...row].forEach((ch, x) => {
     const [px, py] = [x * PLAN, y * PLAN];
-    if (room.map === BELOW) {
-      const cell = cellAt(x, y + room.from);
+    if (level) {
+      const cell = level.cellAt(x, y + room.from);
       if (cell === 'solid') p.rect(px, py, PLAN, PLAN, 0);
       if (cell === 'ledge') p.rect(px, py, PLAN, 2, 1);
       if (cell === 'ladder') p.rect(px, py, 1, PLAN, 1).rect(px + 3, py, 1, PLAN, 1).rect(px, py + 1, PLAN, 1, 1);

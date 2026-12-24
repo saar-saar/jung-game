@@ -6,13 +6,13 @@ export interface Save {
   read: string[];
   /** People and remarks met, by map and mark. */
   met: string[];
-  /** Been in the descent. */
-  down: boolean;
+  /** The levels seen from the side where you have been, by id. */
+  down: string[];
   notebook: string;
   at?: { map: string; x: number; y: number; facing: Facing };
 }
 const KEY = 'seeweg/1';
-export const empty = (): Save => ({ read: [], met: [], down: false, notebook: '' });
+export const empty = (): Save => ({ read: [], met: [], down: [], notebook: '' });
 const strings = (v: unknown): string[] => (Array.isArray(v) ? v.filter((s) => typeof s === 'string') : []);
 /** False when the browser refuses storage, for example in private windows. The game then runs without saving. */
 export let canSave = true;
@@ -26,7 +26,7 @@ export function load(): Save {
     return {
       read: strings(raw.read),
       met: strings(raw.met),
-      down: raw.down === true,
+      down: raw.down === true ? ['below'] : strings(raw.down), // there used to be only one
       notebook: typeof raw.notebook === 'string' ? raw.notebook : '',
       at,
     };

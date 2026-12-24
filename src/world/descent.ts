@@ -1,24 +1,20 @@
-import type { Cell } from '../modes/body.ts';
-import type { FigureName } from '../art/below.ts';
-import type { Thing } from './types.ts';
-
-export type BelowThing = Extract<Thing, { kind: 'entry' | 'say' | 'door' }>;
-export interface BelowMark { thing: BelowThing; figure?: FigureName; /** Squares between the mark and its figure. */ aside?: number; ladder?: boolean }
-export interface Layer { name: string; from: number; look: 'stage' | 'cellar' | 'deep' }
+import { Level } from './level.ts';
 
 /**
- * The side-view level: three layers under the boathouse. "#" is solid, "-" a ledge you can jump up through, "H" a ladder,
- * "%" solid but covered by a figure.
- * Small letters listed in src/art/below.ts are scenery. Anything under "marks" can be looked at or walked into.
- * There is nothing to lose here, and Escape or the Wake up button leaves from anywhere.
+ * Three layers under the boathouse. There is nothing to lose here, and Escape or the Wake up button leaves from anywhere.
  */
-export const descent = {
-  start: { x: 6, y: 2 },
+export const descent = new Level({
+  id: 'below',
+  name: 'Under the boathouse',
+  about: 'The descent, seen from the side',
+  tune: 'below',
+  start: { x: 6, y: 2, climbing: true },
+  wake: { kind: 'door', map: 'boathouse', mark: '0', facing: 'down' },
   layers: [
-    { name: 'The stage', from: 0, look: 'stage' },
-    { name: 'What you put away', from: 12, look: 'cellar' },
-    { name: 'What nobody put there', from: 27, look: 'deep' },
-  ] as Layer[],
+    { name: 'The stage', from: 0, look: 'stage', air: ['cave'], sink: 0 },
+    { name: 'What you put away', from: 12, look: 'cellar', air: ['cave'], sink: 3 },
+    { name: 'What nobody put there', from: 27, look: 'deep', air: ['cave'], sink: 7 },
+  ],
   rows: [
     '######x#################################',
     '#     H  m    m     m      m       cc  #',
@@ -79,18 +75,5 @@ export const descent = {
     d: { figure: 'drawer', thing: { kind: 'say', lines: ['A drawer that won’t quite shut. There’s something behind it.', 'What did you put away as a child and never look for again?'] } },
     e: { figure: 'horse', thing: { kind: 'say', lines: ['A wooden horse with one ear gone.', 'What could you still draw from memory, although it was thrown out years ago?'] } },
     g: { figure: 'ripple', thing: { kind: 'say', lines: ['The water gives back someone about your height, a little later than you move.', 'You can wait for it to catch up. Or you can go first.'] } },
-  } as Record<string, BelowMark>,
-};
-export type Descent = typeof descent;
-
-const charAt = (x: number, y: number) => descent.rows[y]?.[x] ?? '#';
-export const markAt = (x: number, y: number): BelowMark | undefined => descent.marks[charAt(x, y)];
-export function cellAt(x: number, y: number): Cell {
-  const ch = charAt(x, y);
-  if (ch === '#' || ch === '%') return 'solid';
-  if (ch === '-') return 'ledge';
-  return ch === 'H' || descent.marks[ch]?.ladder ? 'ladder' : 'air';
-}
-/** Where each mark stands, in squares. */
-export const marksBelow = descent.rows.flatMap((r, y) => [...r].flatMap((ch, x) => (ch in descent.marks ? [{ ch, x, y, ...descent.marks[ch] }] : [])));
-export const layerAt = (y: number) => descent.layers.filter((l) => y >= l.from).at(-1)!;
+  },
+});

@@ -48,7 +48,7 @@ export function explore(maps: WorldMap[], start: Spot): Map<string, { spot: Spot
       const [nx, ny] = [s.x + STEP[f][0], s.y + STEP[f][1]];
       if (isSolid(s.map, nx, ny)) continue;
       const thing = thingAt(s.map, nx, ny);
-      if (isWay(thing) && thing?.kind !== 'door') continue; // the descent has its own search
+      if (isWay(thing) && thing?.kind !== 'door') continue; // levels seen from the side have their own search
       const next: Spot = thing?.kind === 'door' ? arrival(maps, thing) : { map: s.map, x: nx, y: ny };
       if (seen.has(key(next))) continue;
       seen.set(key(next), { spot: next, path: [...path, f] });

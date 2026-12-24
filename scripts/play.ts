@@ -8,7 +8,7 @@ import { createRequire } from 'node:module';
 import { mkdirSync } from 'node:fs';
 import { WORDS } from '../src/association.ts';
 import type { Facing } from '../src/art/people.ts';
-import { marksBelow } from '../src/world/descent.ts';
+import { LEVELS } from '../src/world/levels.ts';
 import { PLACES } from '../src/world/places.ts';
 import { isWay, type Sight, type WorldMap } from '../src/world/types.ts';
 import { explore, STEP } from '../src/world/world.ts';
@@ -242,7 +242,7 @@ async function visitBelow() {
     await page.screenshot({ path: shot(name) });
     await page.context().close();
   }
-  for (const m of marksBelow) {
+  for (const m of LEVELS[0].placed) {
     if (m.thing.kind === 'door') continue;
     const page = await open(wide, { read: [], notebook: '', at: { map: 'below', x: m.x, y: m.y, facing: 'down' } });
     await page.click('#start');
@@ -504,4 +504,4 @@ const results = await Promise.allSettled([walkThrough(), boatAndPackets(), goDow
 for (const r of results) if (r.status === 'rejected') problems.push(String(r.reason));
 await browser.close();
 if (problems.length) { console.error(`Playthrough found problems:\n${problems.map((p) => `  - ${p}`).join('\n')}`); process.exit(1); }
-console.log(`Playthrough passed: ${things.length + marksBelow.filter((m) => m.thing.kind !== 'door').length} things visited, word test and packets completed, the boat taken both ways, descent entered and left both ways, pages found back on the map, phone and largest text checked, sound heard and silenced, keys changed.`);
+console.log(`Playthrough passed: ${things.length + LEVELS.flatMap((l) => l.placed).filter((m) => m.thing.kind !== 'door').length} things visited, word test and packets completed, the boat taken both ways, descent entered and left both ways, pages found back on the map, phone and largest text checked, sound heard and silenced, keys changed.`);
