@@ -1,6 +1,6 @@
 # Ontwerp: de derde droomwereld
 
-In het spel heet hij **A stair too many**. Gebouwd op 24 december 2026, op de werktak. Hij staat nog niet online: eerst moet iemand die zelf zo bidt ernaar kijken. De plaat hieronder komt uit het spel zelf.
+In het spel heet hij **A stair too many**. Gebouwd en online gezet op 24 december 2026. Een reactie van iemand die zelf zo bidt is nog welkom: over de geknielde vader, en over de pagina’s 7 en 11. De plaat hieronder komt uit het spel zelf.
 
 Het level staat in `src/world/hall.ts`, de pagina’s in `content/entries/hall.json`. Intern heet het level `above`, want `hall` was de naam van de gang in Küsnacht al.
 
@@ -83,7 +83,7 @@ Op pagina 5 staan de drie antwoorden naast elkaar, en eronder de regel “What w
 
   Het blijft een inschatting en geen juridisch advies.
 - **Niemand krijgt verzonnen tekst.** De vader zegt niets. Uria zien we niet, alleen de brief die hij zelf moest wegbrengen (2 Samuel 11:14–15). Die brief zit niet in de droom, en dat staat erbij.
-- **Geen beeld van God,** en geen grap over het buigen. Voor het online gaat, zou iemand die zelf zo bidt ernaar moeten kijken.
+- **Geen beeld van God,** en geen grap over het buigen. Een reactie van iemand die zelf zo bidt hebben we nog niet.
 - *Ten visits* in Bollingen gaat al over White en *Answer to Job*. Pagina 9 herhaalt dat niet.
 
 ## De bronnen nu
