@@ -12,6 +12,9 @@ export const tileAt = (m: WorldMap, x: number, y: number) => {
   return m.marks[ch]?.tile ?? ch;
 };
 export const thingAt = (m: WorldMap, x: number, y: number): Thing | undefined => m.marks[charAt(m, x, y)]?.thing;
+/** The same, but anywhere on a thing that covers several squares. */
+export const partAt = (m: WorldMap, x: number, y: number): Thing | undefined =>
+  thingAt(m, x, y) ?? Object.values(m.marks).find((k) => k.over?.includes(charAt(m, x, y)))?.thing;
 
 export function isSolid(m: WorldMap, x: number, y: number): boolean {
   return thingAt(m, x, y)?.kind === 'person' || TILES[tileAt(m, x, y)].solid;

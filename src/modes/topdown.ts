@@ -5,7 +5,7 @@ import { FLAMES, hearth, TILES } from '../art/tiles.ts';
 import type { Grade } from '../content-types.ts';
 import { toss } from '../strays.ts';
 import { type Ahead, intoLevel, isWay, type Place, type Thing, type WorldMap } from '../world/types.ts';
-import { around, arrival, isSolid, STEP, thingAt, tileAt } from '../world/world.ts';
+import { around, arrival, isSolid, partAt, STEP, thingAt, tileAt } from '../world/world.ts';
 import { bobAt, drawTag } from './marks.ts';
 
 const T = 16;
@@ -153,12 +153,12 @@ export class TopDown {
 
   private strayAt(x: number, y: number) { return this.stray?.x === x && this.stray.y === y; }
 
-  /** What the player is facing, if it is something to look at. */
+  /** What the player is facing, if it is something to look at, or else what they stand on. */
   ahead(): Ahead | undefined {
     const [dx, dy] = STEP[this.facing];
     if (this.strayAt(this.x + dx, this.y + dy)) return { kind: 'stray', id: this.stray!.id };
-    const thing = thingAt(this.map, this.x + dx, this.y + dy);
-    return isWay(thing) ? undefined : (thing as Ahead | undefined);
+    const front = partAt(this.map, this.x + dx, this.y + dy);
+    return front && !isWay(front) ? (front as Ahead) : (partAt(this.map, this.x, this.y) as Ahead | undefined);
   }
 
   act() {

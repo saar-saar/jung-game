@@ -26,7 +26,7 @@ export const isWay = (t: Thing | undefined) => t?.kind === 'door' || t?.kind ===
 /** The level this leads into, if it leads into one at all. */
 export const intoLevel = (t: Thing | undefined) => (t?.kind === 'descent' ? t.to : t?.kind === 'say' ? t.doze : undefined);
 
-export interface Mark { tile: string; thing: Thing }
+export interface Mark { tile: string; thing: Thing; /** The tiles around it that are part of the same thing, if it's bigger than one square. */ over?: string }
 export interface WorldMap {
   id: string;
   /** Shown briefly on arrival. */

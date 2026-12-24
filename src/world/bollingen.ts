@@ -101,7 +101,7 @@ export const bollingen: Place = {
         d: { tile: 'O', thing: { kind: 'door', map: 'tower', mark: 'd', facing: 'down' } },
         u: { tile: 'U', thing: { kind: 'door', map: 'loft', mark: 'x', facing: 'down' } },
         k: { tile: '◐', thing: { kind: 'say', lines: ['The fire is warm. There’s nothing here you have to do.'], doze: 'above' } },
-        1: { tile: '⑤', thing: { kind: 'entry', id: 'circle' } },
+        1: { tile: '⑤', over: '①②③④⑥⑦⑧⑨', thing: { kind: 'entry', id: 'circle' } },
         2: { tile: '⚏', thing: { kind: 'entry', id: 'job' } },
         3: { tile: '✿', thing: { kind: 'entry', id: 'goldenflower' } },
         4: { tile: '◫', thing: { kind: 'entry', id: 'beetle' } },
