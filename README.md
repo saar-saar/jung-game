@@ -4,8 +4,8 @@ A walkable world about the life and above all the work of C. G. Jung, from labor
 
 "Seeweg" (lake path) is a working title.
 
-**Playable now:** the Burghölzli in Zurich, with a word-association test you can take yourself; the shore path; and Küsnacht, with a descent under the boathouse. The waking world is seen from above in four Game Boy shades, the descent from the side in the sixteen colours of an EGA screen.
-**Planned:** Bollingen, a boat, sound.
+**Playable now:** the Burghölzli in Zurich, with a word-association test you can take yourself; Küsnacht, with a descent under the boathouse; and Bollingen, with three packets of marriages drawn by lot, to set beside Jung’s astrological experiment. A path along the lake joins them, and a boat. The waking world is seen from above in four Game Boy shades, the descent from the side in the sixteen colours of an EGA screen.
+**Planned:** sound, larger text, keys of your own choice.
 
 ## Run it
 
@@ -31,6 +31,7 @@ Walk with the arrow keys or WASD, look with Space or Enter, open the map with M 
 ## Where things are
 
 - `content/`: all writing and the source list. Edit here to change what the game says.
+- `src/chance.ts` and `src/association.ts`: the arithmetic behind the two things you can try yourself. Their screens are in `src/ui/`.
 - `src/world/`: the maps, drawn in text characters. `places.ts` lists the places, `descent.ts` is the level below.
 - `src/art/`: tiles, characters, the four evidence marks, in `below.ts` everything drawn in the descent, and in `plans.ts` the small drawings on the map.
 - `src/world/rooms.ts` and `src/search.ts`: what the map lists, and how it finds things back. Both follow from the maps and the content, so new entries appear by themselves. A new place also needs a spot on the lake (`ON_LAKE` in `plans.ts`).

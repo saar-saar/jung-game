@@ -37,7 +37,7 @@ export const kusnacht: Place = {
       ],
       marks: {
         k: { tile: 'I', thing: { kind: 'door', map: 'shore', mark: 'k', facing: 'left' } },
-        q: { tile: 'G', thing: { kind: 'say', lines: ['The path goes on to Bollingen, at the far end of the lake.', 'It hasn’t been built yet.'] } },
+        q: { tile: 'I', thing: { kind: 'door', map: 'upper', mark: 'k', facing: 'right' } },
         d: { tile: 'D', thing: { kind: 'door', map: 'hall', mark: 'd', facing: 'up' } },
         x: { tile: 'D', thing: { kind: 'door', map: 'boathouse', mark: 'x', facing: 'up' } },
         1: { tile: 'Y', thing: { kind: 'entry', id: 'march1917' } },

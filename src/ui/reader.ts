@@ -1,7 +1,7 @@
 import { GRADES, gradeMark } from '../art/marks.ts';
 import type { Palette } from '../art/pixels.ts';
 import { source } from '../content.ts';
-import type { Entry, Grade, Paragraph, Source } from '../content-types.ts';
+import type { Action, Entry, Grade, Paragraph, Source } from '../content-types.ts';
 import { h, openSheet } from './dom.ts';
 import { marked } from './marked.ts';
 
@@ -26,7 +26,9 @@ export function sourceLine(s: Source) {
 }
 export const checkedLine = (s: Source) => h('span', { class: 'checked' }, CHECKED[s.checked]);
 
-export function openEntry(entry: Entry, palette: Palette, actions: { write(): void; test(): void }, onClose: () => void, terms: string[] = []) {
+const TRY: Record<Action, string> = { test: 'Sit down and try it', chance: 'Open the packets' };
+
+export function openEntry(entry: Entry, palette: Palette, actions: Record<Action | 'write', () => void>, onClose: () => void, terms: string[] = []) {
   // Number sources in the order they are first used.
   const order = [...new Set([...entry.body, ...(entry.since ? [entry.since] : [])].flatMap((p) => p.cites.map((c) => c.s)))];
   const paragraph = (p: Paragraph) =>
@@ -52,7 +54,7 @@ export function openEntry(entry: Entry, palette: Palette, actions: { write(): vo
         entry.since && [h('h3', null, 'How it has fared'), paragraph(entry.since)],
         h('p', { class: 'question' }, entry.question),
         h('div', { class: 'actions' },
-          entry.action === 'test' && h('button', { type: 'button', class: 'main', onclick: () => { close(); actions.test(); } }, 'Sit down and try it'),
+          entry.action && h('button', { type: 'button', class: 'main', onclick: () => { close(); actions[entry.action!](); } }, TRY[entry.action]),
           h('button', { type: 'button', onclick: () => { close(); actions.write(); } }, 'Write about this'))),
       h('aside', null,
         h('h3', null, 'Read further'),

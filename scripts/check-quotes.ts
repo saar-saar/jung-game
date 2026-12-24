@@ -17,6 +17,13 @@ const cache = new URL('../node_modules/.cache/sources/', import.meta.url);
 mkdirSync(cache, { recursive: true });
 const WEEK = 7 * 24 * 3600e3;
 
+/** All the text we need of a source. A scanned book has an address for each page; those are fetched one after the other. */
+async function readAll(id: string, urls: string | string[]) {
+  let text = '';
+  for (const url of [urls].flat()) text += `${await read(id, url)}\n`;
+  return text;
+}
+
 /** The text of a page or PDF. */
 async function read(id: string, url: string) {
   const file = new URL(`${id}-${createHash('sha1').update(url).digest('hex').slice(0, 8)}.txt`, cache);
@@ -25,7 +32,8 @@ async function read(id: string, url: string) {
     if (!res.ok) throw new Error(`${id}: HTTP ${res.status}`);
     return { bytes: Buffer.from(await res.arrayBuffer()), type: res.headers.get('content-type') ?? '' };
   });
-  const text = asText(await get().catch(get));
+  const pause = (s: number) => new Promise((go) => { setTimeout(go, s * 1000); });
+  const text = asText(await get().catch(() => pause(3).then(get)).catch(() => pause(10).then(get)));
   writeFileSync(file, text);
   return text;
 }
@@ -54,7 +62,14 @@ for (const e of entries) {
 }
 const texts = new Map(
   await Promise.all(
-    [...wanted.keys()].map(async (id): Promise<[string, string]> => [id, flat(await read(id, sources[id].textUrl!))]),
+    [...wanted.keys()].map(async (id): Promise<[string, string]> => {
+      try {
+        return [id, flat(await readAll(id, sources[id].textUrl!))];
+      } catch (e) {
+        console.log(`Could not download ${id}: ${(e as Error).message}. Quotations from it fail below.`);
+        return [id, ''];
+      }
+    }),
   ),
 );
 let bad = 0;

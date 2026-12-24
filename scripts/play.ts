@@ -43,12 +43,13 @@ const things = maps.flatMap((m) => Object.entries(m.marks).filter(([, k]) => !is
 const browser = await chromium.launch();
 async function open(options: object, save?: object) {
   const context = await browser.newContext(options);
-  if (save) await context.addInitScript((s: string) => {
-    if (sessionStorage.getItem('seeded')) return; // only the first time, so that reloads keep what the game saved
-    sessionStorage.setItem('seeded', 'yes');
-    localStorage.setItem('seeweg/1', s);
-  }, JSON.stringify(save));
   const page = await context.newPage();
+  if (save) {
+    // Put the save in place from another file on the same disk, before the game opens. A script that runs at every load
+    // is no use here: right after a reload it may find storage empty, and write over what the game saved.
+    await page.goto(new URL('../package.json', import.meta.url).href);
+    await page.evaluate((s: string) => localStorage.setItem('seeweg/1', s), JSON.stringify(save));
+  }
   page.on('pageerror', (e: Error) => problems.push(`script error: ${e.message}`));
   page.on('console', (m: { type(): string; text(): string }) => { if (m.type() === 'error') problems.push(`console: ${m.text()}`); });
   page.on('request', (r: { url(): string }) => { if (/^https?:/.test(r.url())) problems.push(`calls the network: ${r.url()}`); });
@@ -109,13 +110,58 @@ async function walkThrough() {
   await page.context().close();
 }
 
+/** From the lower lake to Bollingen by boat, and Jung's three packets filled by lot. */
+async function boatAndPackets() {
+  const page = await open(wide, { read: [], notebook: '', at: { map: 'shore', x: 37, y: 10, facing: 'down' } });
+  await page.click('#start');
+  await page.keyboard.down('ArrowLeft');
+  await isAt(page, '^tower:18,20:', 'the boat goes to Bollingen');
+  await page.keyboard.up('ArrowLeft');
+  await isAt(page, 'still$', 'gets out');
+  await page.waitForTimeout(400);
+  await page.screenshot({ path: shot('jetty') });
+  await page.keyboard.down('ArrowLeft');
+  await isAt(page, '^shore:37,10:', 'the boat goes back');
+  await page.keyboard.up('ArrowLeft');
+  await page.context().close();
+
+  const desk = things.find((t) => t.thing.kind === 'entry' && t.thing.id === 'marriages')!;
+  const { path: _, ...spot } = besides(desk.map, desk.ch);
+  for (const [name, options] of [['packets', wide], ['phone-packets', devices['iPhone 13']]] as const) {
+    const p = await open(options, { read: [], notebook: '', at: spot });
+    const click = (label: string) => p.getByRole('button', { name: label }).click();
+    await p.click('#start');
+    await p.waitForTimeout(80);
+    await p.keyboard.press('Space');
+    await click('Open the packets');
+    for (const [i, nr] of ['first', 'second', 'third'].entries()) {
+      await click(`Open the ${nr} packet`);
+      check((await p.locator('.bars span').count()) === 50, `${name}: fifty columns in the ${nr} packet`);
+      check((await p.locator('.bars .best').count()) >= 1, `${name}: something stands out in the ${nr} packet`);
+      if (i === 0) await p.screenshot({ path: shot(name) });
+    }
+    if (name === 'packets') {
+      const box = (await p.locator('.bars').boundingBox())!;
+      await p.mouse.move(box.x + box.width * 0.99, box.y + 20);
+      check((await p.locator('.readout').textContent())!.startsWith('Number 50:'), 'packets: pointing at a column names it');
+    }
+    await click('Lay them side by side');
+    check((await p.locator('.times tbody tr').count()) === 3, `${name}: three packets side by side`);
+    check(await p.evaluate(() => { const d = document.querySelector('dialog')!; return d.scrollWidth <= d.clientWidth; }), `${name}: fits its width`);
+    await p.screenshot({ path: shot(`${name}-result`) });
+    await click('Copy into my notebook');
+    check((await p.locator('#notes').inputValue()).includes('220 couples: number'), `${name}: the notebook holds the result`);
+    await p.context().close();
+  }
+}
+
 async function visitEverything(list: typeof things) {
   for (const { map, ch, thing } of list) {
     const { path: _, ...spot } = besides(map, ch);
     const page = await open(wide, { read: [], notebook: '', at: spot });
     await page.click('#start');
     await page.waitForTimeout(80);
-    if (['1', '6', 'q', 'a', 'i', 'x', '9'].includes(ch)) await page.screenshot({ path: shot(`world-${map.id}-${ch}`) });
+    if (['1', '3', '6', 'q', 'a', 'i', 'x', '9'].includes(ch)) await page.screenshot({ path: shot(`world-${map.id}-${ch}`) });
     await page.keyboard.press('Space');
     await seeThrough(page, thing, `${map.id} "${ch}"`, 'Space');
     await page.context().close();
@@ -128,7 +174,7 @@ async function seeThrough(page: any, thing: Sight, where: string, next: string) 
     check((await page.locator('.entry h2').textContent({ timeout: 3000 })) === entry.title, `${thing.id}: opens`);
     check((await page.locator('.entry .sources li').count()) > 0, `${thing.id}: lists sources`);
     check(await page.evaluate(() => { const d = document.querySelector('dialog')!; return d.scrollWidth <= d.clientWidth; }), `${thing.id}: fits its width`);
-    if (['complex', 'shoemaker', 'africa', 'page9', 'presidency', 'october1913', 'spielrein', 'sun', 'verdicts', 'toni', 'hero', 'philemon', 'types', 'redbook'].includes(thing.id)) await page.screenshot({ path: shot(`entry-${thing.id}`) });
+    if (['complex', 'shoemaker', 'africa', 'page9', 'presidency', 'october1913', 'spielrein', 'sun', 'verdicts', 'toni', 'hero', 'philemon', 'types', 'redbook', 'marriages', 'beetle', 'goldenflower', 'lullaby', 'job'].includes(thing.id)) await page.screenshot({ path: shot(`entry-${thing.id}`) });
     await page.keyboard.press('Escape');
     await page.waitForSelector('dialog', { state: 'detached', timeout: 2000 }).catch(() => problems.push(`${thing.id}: Escape should close it`));
     return;
@@ -316,8 +362,8 @@ async function phone() {
 }
 
 const part = Math.ceil(things.length / 4);
-const results = await Promise.allSettled([walkThrough(), goDown(), visitBelow(), findBack(), phone(), ...[0, 1, 2, 3].map((i) => visitEverything(things.slice(i * part, (i + 1) * part)))]);
+const results = await Promise.allSettled([walkThrough(), boatAndPackets(), goDown(), visitBelow(), findBack(), phone(), ...[0, 1, 2, 3].map((i) => visitEverything(things.slice(i * part, (i + 1) * part)))]);
 for (const r of results) if (r.status === 'rejected') problems.push(String(r.reason));
 await browser.close();
 if (problems.length) { console.error(`Playthrough found problems:\n${problems.map((p) => `  - ${p}`).join('\n')}`); process.exit(1); }
-console.log(`Playthrough passed: ${things.length + marksBelow.filter((m) => m.thing.kind !== 'door').length} things visited, word test completed, descent entered and left both ways, pages found back on the map, phone checked.`);
+console.log(`Playthrough passed: ${things.length + marksBelow.filter((m) => m.thing.kind !== 'door').length} things visited, word test and packets completed, the boat taken both ways, descent entered and left both ways, pages found back on the map, phone checked.`);

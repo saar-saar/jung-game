@@ -9,6 +9,7 @@ import { SideView } from './modes/sideview.ts';
 import { TopDown } from './modes/topdown.ts';
 import { openAbout } from './ui/about.ts';
 import { openWordTest } from './ui/association.ts';
+import { openPackets } from './ui/chance.ts';
 import { sheetOpen } from './ui/dom.ts';
 import { freshView, openMap, type MapView } from './ui/map.ts';
 import { openNotebook } from './ui/notebook.ts';
@@ -117,9 +118,11 @@ function openById(id: string, terms: string[] = [], done = back) {
   read.delete(id); // so that the latest comes last
   read.add(id);
   persist();
+  const keep = (text: string) => { note(`${text}\n`); notebook(); };
   openEntry(entry, shades, {
-    write: () => { note(`${entry.title}\n${entry.question}\n`); notebook(); },
-    test: () => openWordTest((text) => { note(`${text}\n`); notebook(); }, back),
+    write: () => keep(`${entry.title}\n${entry.question}`),
+    test: () => openWordTest(keep, back),
+    chance: () => openPackets(keep, back),
   }, done, terms);
 }
 function showMap(view: MapView) {

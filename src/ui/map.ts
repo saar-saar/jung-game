@@ -57,7 +57,7 @@ export function openMap(view: MapView, known: Known, palette: Palette, touch: bo
   const go = (id: string, terms: string[] = []) => { view.top = sheet.scrollTop; view.from = id; open(id, terms); };
 
   /* ---- the lake ---- */
-  const picture = lakeMap(hereArea?.id).toCanvas(palette);
+  const picture = lakeMap(known.here.map in ON_LAKE ? known.here.map : hereArea?.id).toCanvas(palette);
   picture.setAttribute('aria-hidden', 'true');
   const signs = new Map(areas.map((a) => [a.id, h('button', { type: 'button', style: signAt(a.id), onclick: () => {
     view.query = field.value = '';
@@ -66,7 +66,7 @@ export function openMap(view: MapView, known: Known, palette: Palette, touch: bo
     document.getElementById(`area-${a.id}`)!.scrollIntoView({ block: 'start' });
   } }, short(a))]));
   const lake = h('div', { class: 'lake' }, picture,
-    h('div', { class: 'signs' }, [...signs.values()], h('span', { style: signAt('bollingen') }, 'Bollingen isn’t built yet')));
+    h('div', { class: 'signs' }, [...signs.values()]));
 
   /* ---- place by place ---- */
   const roomBlock = (area: Area, room: Room) => {
@@ -145,4 +145,7 @@ export function openMap(view: MapView, known: Known, palette: Palette, touch: bo
   else if (!touch) field.focus({ preventScroll: true });
   sheet.scrollTop = view.top;
 }
-const signAt = (id: string) => `left:${(ON_LAKE[id].label[0] / LAKE.w) * 100}%;top:${(ON_LAKE[id].label[1] / LAKE.h) * 100}%`;
+const signAt = (id: string) => {
+  const [x, y] = ON_LAKE[id].label!;
+  return `left:${(x / LAKE.w) * 100}%;top:${(y / LAKE.h) * 100}%`;
+};

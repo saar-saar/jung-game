@@ -50,13 +50,14 @@ export function roomPlan(room: Room, you?: { x: number; y: number }): Pixels {
 }
 
 export const LAKE = { w: 268, h: 66 };
-/** Where each place stands on the drawing of the lake, and where its name goes. */
-export const ON_LAKE: Record<string, { x: number; y: number; label: [number, number] }> = {
+/** Where each place stands on the drawing of the lake, and where its name goes. A map without a name of its own only shows you standing there. */
+export const ON_LAKE: Record<string, { x: number; y: number; label?: [number, number] }> = {
   burgholzli: { x: 32, y: 24, label: [17, 2] },
   shore: { x: 82, y: 24, label: [68, 9] },
   kusnacht: { x: 130, y: 21, label: [114, 2] },
   below: { x: 143, y: 33, label: [124, 37] },
-  bollingen: { x: 236, y: 30, label: [170, 5] },
+  upper: { x: 184, y: 25 },
+  bollingen: { x: 219, y: 27, label: [199, 5] },
 };
 
 /** The lake from the south-west, with Zurich on the left. A sketch: the order along the shore is right, distances are not. */
@@ -86,11 +87,11 @@ export function lakeMap(at?: string): Pixels {
     const s = shore(x), e = shore(x + 5);
     if (s && e && y > s[0] + 2 && y < s[1] - 1 && y > e[0] + 2 && y < e[1] - 1) p.rect(x, y, 5, 1, 2);
   }
-  // the path along the shore, dotted where it isn't open yet
-  for (let x = 32; x < 238; x++) {
+  // the path along the shore
+  for (let x = 32; x < 226; x++) {
     const s = shore(x) ?? shore(200)!;
     const y = Math.min(s[0] - 4, x > 190 && x < 212 ? 31 : 99);
-    if (x < 134) p.rect(x, y - 1, 1, 2, 3); else if (x % 6 < 3) p.set(x, y, 3);
+    p.rect(x, y - 1, 1, 2, 3);
   }
   const tree = (x: number, y: number) => p.oval(x, y, 3, 3, 0).oval(x, y, 2, 2, 1).rect(x - 1, y + 3, 1, 2, 0);
   for (const [x, y] of [[8, 16], [58, 14], [112, 15], [153, 14], [161, 17], [250, 17], [259, 23], [12, 56], [31, 59], [206, 50], [214, 54], [250, 55]]) tree(x, y);
@@ -101,8 +102,12 @@ export function lakeMap(at?: string): Pixels {
   p.rect(122, 11, 16, 3, 0).rect(122, 14, 16, 5, 3).box(122, 13, 16, 7, 0).rect(124, 16, 1, 2, 0).rect(135, 16, 1, 2, 0)
     .stamp(['...o...', '..ooo..', '.ooooo.', 'ooooooo', '.o333o.', '.o3o3o.', '.o333o.', '.o3o3o.', '.o333o.', '.oo0oo.'], { o: 0, 3: 3, 0: 0 }, 127, 10);
   p.rect(139, 20, 9, 2, 0).rect(140, 21, 7, 6, 3).box(140, 21, 7, 6, 0).rect(142, 23, 3, 4, 0);
-  // Bollingen: only an outline until it is built
-  for (const [x, y, len, up] of [[232, 15, 9, 0], [232, 23, 9, 0], [232, 15, 9, 1], [240, 15, 9, 1]]) for (let i = 0; i < len; i += 2) p.set(x + (up ? 0 : i), y + (up ? i : 0), 0);
+  // Bollingen: a wide round tower, a slender one, and a low roof between them
+  p.stamp([
+    '.....o...............', '....ooo..........o...', '...ooooo........ooo..', '..ooooooo......ooooo.', '.ooooooooo....ooooooo', 'ooooooooooo....o3o3o.', '.o3333333ooooooo333o.', '.o33o3o33ooooooo3o3o.', '.o33333333333333333o.', '.o33o3o33o33o33o3o3o.', '.o33333333333333333o.', '.ooooooooooooooooooo.',
+  ], { o: 0, 3: 3 }, 226, 13);
+  // the boat, on its way up
+  p.stamp(['..o..', '..xo.', '.oooo', 'xxxxx', '.ooo.'], { o: 0, x: 3 }, 214, 34).rect(206, 37, 6, 1, 3).rect(208, 39, 4, 1, 3);
   const here = at && ON_LAKE[at];
   if (here) drawYou(p, here.x, here.y + 6);
   return p;

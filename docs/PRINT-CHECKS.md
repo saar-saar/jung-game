@@ -1,7 +1,7 @@
 # Still to check
 
 ## Read only as an abstract
-Of the 36 entries, one now rests on abstracts alone: Emma Jung’s desk. The others below use an abstract for part of what they say, and only for what it says itself. That is not always safe. Launer’s abstract finds “little evidence” for a long affair between Jung and Spielrein; the article behind it describes an affair of five months and its aftermath.
+Of the 56 entries, two rest on abstracts alone: Emma Jung’s desk and, in Bollingen, A house without a telephone. The others below use an abstract for part of what they say, and only for what it says itself. That is not always safe. Launer’s abstract finds “little evidence” for a long affair between Jung and Spielrein; the article behind it describes an affair of five months and its aftermath.
 
 ### Burghölzli
 
@@ -29,10 +29,33 @@ Of the 36 entries, one now rests on abstracts alone: Emma Jung’s desk. The oth
 | Swanson 1977, McCrae and Costa 1989, Bess 2002 | Nothing but energy, Psychological Types | |
 | Roesler 2012, 2018, 2019 (the last one free); Loscalzo 2025; Stein 2026 | The ideas in the descent | Whether a controlled trial has appeared since 2018 |
 
+### Bollingen
+
+| Source | Used in | What to look for |
+|---|---|---|
+| Gledhill 2024 (free, but the site asks for a check that you are human), Gledhill 2025 | A house without a telephone, Latin and Greek, Whose book is this? | The most useful gap to close. The order in which the parts were built, with years; what exactly the memoir gets wrong; which stone he calls the Philemon Stone. |
+| Sherry 2010 | A house without a telephone, Latin and Greek | The inscriptions |
+| Turner and Yang 2021 | A stone in Chinese | Where the stone stands or stood, how the characters read |
+| Zhu 2009, Lopes da Silveira 2025 | The book that stopped a book, Fifteen years, and not a word | |
+| Călian 2010 (free, PhilPapers) | Fifteen years, and not a word | The passages on Newman and Principe |
+| Lindorff 1995, Zabriskie 1995 | The physicist’s dreams | How Pauli himself looked back on it |
+| de Moura 2014 | A beetle at the window | The date of the hour with the beetle |
+| Reefschläger 2024 | Connected, but not by a cause | |
+| Bluhm 2006, McDonnell 2024 | Spirit against spirit | The letters of 1926. How the second letter from Wilson was dated. |
+| Fike 2022 (free, asks for a check that you are human), Geppert 2012 | Things seen in the sky | Fike believes that a cover-up went on. We use him only for the dates of the letter and the visit. |
+| Knox 2026 | What he saw in 1944 | |
+| Elms 1994 | Whose book is this? | The study itself. We know its findings through Saban. |
+
+## Our own arithmetic
+The sums in “Three packets” are not from a source. Each of fifty combinations has a chance of 16 in 360, which gives Müller’s 4.4 per cent, and they are treated as independent of each other. Real horoscopes are not: Venus is never far from the sun, and an ascendant always has its descendant opposite. The chances for the highest of fifty (6, 0.3 and 80 in 100) are therefore approximate. Someone who knows statistics should look at the page, `src/chance.ts` and the text in `src/ui/chance.ts`.
+
 ## Left out because it could not be confirmed
 - **Bleuler and eugenics.** Swissinfo describes him as a supporter of the eugenics movement and of sterilisation. The entry on Bleuler is one-sided until this is sourced and added.
 - **The dates of Jung's post at the Burghölzli.** Commonly given as 1900 to 1909. Needs a citable source, for example the Historical Dictionary of Switzerland.
 - **The house in Küsnacht.** Sources differ on 1908 or 1909, and its own museum's site could not be opened. So the game gives no year, does not quote the inscription over the door and does not say that you can visit it. The rooms, the garden and the boathouse are ours.
+- **When which part of the tower was built.** Only the beginning, 1923, is sourced. Commonly given are 1927, 1931, 1935 and 1955, but those years come from the memoir, in the chapter that Gledhill calls inaccurate.
+- **The year of the stone with the inscriptions,** commonly 1950, and what is carved on it.
+- **Where Toni Wolff’s stone stands.** In the game it’s in the garden at Bollingen. The abstract doesn’t say, and the page doesn’t either.
 - **The content of the Siegfried dream.** That he told it in 1925 is sourced. What happens in it is not, so the game doesn't say.
 
 ## Quoted at second hand
@@ -47,8 +70,16 @@ We did not open the book itself, only the article that quotes it. The game names
 | Jung to Spielrein, 1 December 1908 | Launer 2015 |
 | Jung to Curtius, 6 May 1933 | Sorge 2016, p. 74 |
 | Freud, Jones and Hull on Jung’s state of mind | Incekara and Blom 2024 |
+| *Synchronicity*, § 982 (the beetle); the Tavistock Lectures, § 402 (Pauli); the interview of 1952 | Saban 2019, pp. 208–209 and 216 |
+| Jung to White, 1949, and on the writing of *Answer to Job*; White’s review of 1955 | Miranda 2019, pp. 112, 114 and 121 |
+| Jung to a correspondent and to Kristine Mann, on 1944; the memoir on the doctor | Martinovic 2018, p. 92 |
+| The *Red Book*, epilogue of 1959; Jung on Wilhelm | Zhou 2025, p. 2 |
+| The *Daily Mail* interview of 1955 | Myers 2017, p. 108 |
+| Toni Wolff, as told by E. A. Bennet | Huggins 2020, p. 80 |
+| *A Modern Myth* (the saucers) | Schellinger and others 2021, pp. 13–14 |
+| The letter to Bill Wilson | Unterrainer 2025 |
 
-The German translations are ours. Have someone who reads German well go over the entries on 1933 and 1934. On page 9 the scan is hard to read in places; the sentence about the higher potential was checked against Sorge’s transcription.
+The German translations are ours. Have someone who reads German well go over the entries on 1933 and 1934, and 483 marriages. On page 9 the scan is hard to read in places; the sentence about the higher potential was checked against Sorge’s transcription.
 
 ## Links
 Every DOI was looked up in the DOI register. Two sources have none and still link to a Consensus record: Walker 2005 and L. Hill 2022. The Seven Sermons link to a copy at the Internet Archive; its label “public domain” is not something to rely on.

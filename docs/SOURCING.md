@@ -16,7 +16,7 @@
    - `unopened`: may not be cited. It may be listed under further reading, where the game says that it was not opened.
 
    `access` says whether a reader can open the source for free. It comes from OpenAlex, or from the page itself.
-6. ● Quotations are 40 words at most and written in “curly” quotation marks, which are used for nothing else. `npm run check:quotes` compares them with the source. A text we could only read in German is quoted in German, with our own English beside it, outside the quotation marks.
+6. ● Quotations are 40 words at most and written in “curly” quotation marks, which are used for nothing else. `npm run check:quotes` compares them with the source. For a scanned book, `textUrl` lists the addresses of the pages quoted. A text we could only read in German is quoted in German, with our own English beside it, outside the quotation marks.
 7. *Memories, Dreams, Reflections* never counts as independent confirmation of something Jung said elsewhere. Aniela Jaffé compiled and edited it.
 8. A quotation taken from an article that quotes it is cited to that article. `docs/PRINT-CHECKS.md` lists them.
 9. Wikipedia is a signpost to sources, never a source.

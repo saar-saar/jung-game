@@ -112,7 +112,6 @@ textarea { margin-top: 16px; resize: vertical; display: block; }
 .lake { position: relative; margin: 0 calc(-1 * var(--side)); border-bottom: 4px solid var(--ink); }
 .lake canvas, .plan canvas { display: block; width: 100%; image-rendering: pixelated; }
 .signs > * { position: absolute; font: 18px/1.2 'Pixelify', sans-serif; padding: 6px 10px; min-height: 0; border: 2px solid var(--ink); background: var(--paper); white-space: nowrap; }
-.signs > span { border-style: dashed; color: var(--mid); }
 .searching .signs > :not(.hit) { background: var(--soft); }
 .searching .signs > .hit { background: var(--ink); color: var(--paper); }
 .find { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 20px 0 6px; }
@@ -151,7 +150,6 @@ textarea { margin-top: 16px; resize: vertical; display: block; }
   .room { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .signs { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px var(--side); border-top: 4px solid var(--ink); }
   .signs > * { position: static; min-height: 44px; padding: 6px 8px; font-size: 17px; }
-  .signs > span { display: none; }
 }
 
 .test .word { font: 400 clamp(46px, 11vw, 84px)/1.05 'Pixelify', sans-serif; margin: .1em 0 .45em; max-width: none; }
@@ -171,6 +169,16 @@ textarea { margin-top: 16px; resize: vertical; display: block; }
 .times td.wide::after { content: ''; position: absolute; left: var(--middle); top: 0; bottom: 0; width: 2px; background: var(--ink); }
 .bar { margin-top: 5px; height: 12px; background: var(--mid); }
 .slow .bar { background: var(--ink); }
+.times th.num, .times td.num { text-align: right; }
+.times tr > :last-child { padding-right: 0; }
+.chance figure { margin: 1.4em 0; }
+.bars { position: relative; display: flex; align-items: flex-end; gap: 2px; height: clamp(180px, 34vh, 260px); border-bottom: 2px solid var(--ink); touch-action: pan-y; }
+.bars span { flex: 1 1 0; height: var(--h); background: var(--mid); }
+.bars .best { background: var(--ink); }
+.bars .on { outline: 2px solid var(--ink); outline-offset: 1px; }
+.bars i { position: absolute; left: 0; right: 0; border-top: 2px dotted var(--ink); pointer-events: none; }
+.chance figcaption { margin-bottom: 10px; color: var(--mid); font-size: 18px; line-height: 1.3; }
+.readout { margin: .5em 0 0; font-variant-numeric: lining-nums tabular-nums; }
 
 @media (max-width: 620px) { body.under #open-about span { display: none; } #where { top: calc(max(10px, env(safe-area-inset-top)) + 54px); } .times .wide { width: 28%; } }
 @media (prefers-reduced-motion: reduce) { #where.shown { animation-timing-function: step-end; } }
