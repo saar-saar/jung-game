@@ -1,7 +1,7 @@
 import { findProblems } from '../src/content-rules.ts';
-import { entries, sources } from './load-content.ts';
+import { entries, life, sources } from './load-content.ts';
 
-const problems = findProblems(entries, sources);
+const problems = findProblems(entries, sources, life);
 if (problems.length) {
   console.error(`Content check failed:\n${problems.map((p) => `  - ${p}`).join('\n')}`);
   process.exit(1);

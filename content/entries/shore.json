@@ -1,0 +1,29 @@
+[
+  {
+    "id": "twice",
+    "title": "The same thing twice",
+    "grade": "disputed",
+    "when": [1949],
+    "action": "finds",
+    "body": [
+      {
+        "text": "In 1949 Jung was writing a book in which the fish is a symbol, and kept coming across fish. He counted that among the things that belong together without one having caused the other.",
+        "cites": [{ "s": "zeng2024", "at": "p. 184" }]
+      },
+      {
+        "text": "Persi Diaconis and Frederick Mosteller, both statisticians, see it differently. Leave out every coincidence with an ordinary cause, and four things explain most of the rest: a cause nobody noticed, the way we look and remember, near misses that we count as hits, and sheer numbers. With enough people and enough days, almost anything will happen some time. A good deal of the force of synchronicity comes from there, they think.",
+        "cites": [{ "s": "diaconis1989", "at": "abstract" }]
+      },
+      {
+        "text": "Some people come across such things more often than others. Christian Rominger and two colleagues in Graz looked for what goes with it, in three studies. People who notice many of them also do and make more in daily life: they write something, or make up a rhyme. On a test of creative talent they scored no better. Why the two go together the researchers don’t know.",
+        "cites": [{ "s": "rominger2024", "at": "abstract; study 1, discussion" }]
+      }
+    ],
+    "question": "What did you walk past today that would have meant something yesterday?",
+    "further": [
+      { "s": "diaconis1989", "note": "We have only read the summary. It ends with a sentence about synchronicity." },
+      { "s": "rominger2024", "note": "Three studies, the second with a diary that people kept online." },
+      { "s": "zeng2024", "note": "Pages 182 to 184, on what else Jung counted as synchronicity over the years." }
+    ]
+  }
+]

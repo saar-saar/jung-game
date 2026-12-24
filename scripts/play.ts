@@ -11,9 +11,10 @@ import type { Facing } from '../src/art/people.ts';
 import type { Level, Placed } from '../src/world/level.ts';
 import { LEVELS } from '../src/world/levels.ts';
 import { PLACES } from '../src/world/places.ts';
-import { isWay, type Sight, type WorldMap } from '../src/world/types.ts';
-import { explore, STEP } from '../src/world/world.ts';
-import { entries } from './load-content.ts';
+import { STRAYS } from '../src/strays.ts';
+import { isSight, type Sight, type WorldMap } from '../src/world/types.ts';
+import { around, explore, STEP } from '../src/world/world.ts';
+import { entries, life } from './load-content.ts';
 
 const { chromium, devices } = createRequire(import.meta.url)('playwright');
 const url = new URL('../dist/index.html', import.meta.url).href;
@@ -39,11 +40,13 @@ function besides(map: WorldMap, ch: string) {
   }
   throw new Error(`cannot stand beside "${ch}"`);
 }
-const things = maps.flatMap((m) => Object.entries(m.marks).filter(([, k]) => !isWay(k.thing)).map(([ch, k]) => ({ map: m, ch, thing: k.thing as Sight })));
+const things = maps.flatMap((m) => Object.entries(m.marks).flatMap(([ch, { thing }]) => (isSight(thing) ? [{ map: m, ch, thing }] : [])));
 
 const browser = await chromium.launch();
-async function open(options: object, save?: object, settings?: object, before?: () => void) {
+/** Chance puts nothing on the path, unless "dice" says otherwise: numbers from 0 up to 1, used in turn. */
+async function open(options: object, save?: object, settings?: object, before?: () => void, dice = [0.99]) {
   const context = await browser.newContext(options);
+  await context.addInitScript((throws: number[]) => { let i = 0; crypto.getRandomValues = ((a: Uint32Array) => { a[0] = throws[i++ % throws.length] * 2 ** 32; return a; }) as typeof crypto.getRandomValues; }, dice);
   if (before) await context.addInitScript(before);
   const page = await context.newPage();
   if (save || settings) {
@@ -179,6 +182,7 @@ async function seeThrough(page: any, thing: Sight, where: string, next: string) 
     const entry = entries.find((e) => e.id === thing.id)!;
     check((await page.locator('.entry h2').textContent({ timeout: 3000 })) === entry.title, `${thing.id}: opens`);
     check((await page.locator('.entry .sources li').count()) > 0, `${thing.id}: lists sources`);
+    check((await page.locator('.entry .when p b').textContent())!.startsWith(String(entry.when[0])), `${thing.id}: says when`);
     check(await page.evaluate(() => { const d = document.querySelector('dialog')!; return d.scrollWidth <= d.clientWidth; }), `${thing.id}: fits its width`);
     if (['complex', 'shoemaker', 'africa', 'page9', 'presidency', 'october1913', 'spielrein', 'sun', 'verdicts', 'toni', 'hero', 'philemon', 'types', 'redbook', 'marriages', 'beetle', 'goldenflower', 'lullaby', 'job'].includes(thing.id)) await page.screenshot({ path: shot(`entry-${thing.id}`) });
     await page.keyboard.press('Escape');
@@ -334,8 +338,8 @@ async function findBack() {
   await page.keyboard.press('m');
   check((await page.locator('.room .title').count()) === 3, 'map: lists the three pages read');
   const dreamt = LEVELS.find((l) => l.id === 'dream')!.placed.filter((m) => m.thing.kind === 'entry').length;
-  check((await page.locator('.plan .nr').count()) === entries.length - dreamt, 'map: every page has its number on a plan, except in the dream not yet dreamt');
-  check((await page.locator('.plan .nr.read').count()) === 3, 'map: three numbers are filled in');
+  check((await page.locator('.plan .nr:not(.ask)').count()) === entries.length - dreamt, 'map: every page has its number on a plan, except in the dream not yet dreamt');
+  check((await page.locator('.plan .nr.read:not(.ask)').count()) === 3, 'map: three numbers are filled in');
   check((await page.locator('#area-below').count()) === 1, 'map: shows the descent to someone who has read something there');
   check((await page.locator('.you').count()) === 1, 'map: shows where you are');
   check((await page.locator('details').count()) === 0, 'map: keeps no conversation that was not finished');
@@ -424,6 +428,112 @@ async function phone() {
   await down.tap('#wake');
   await isAt(down, '^boathouse:', 'phone: the button wakes you');
   await down.context().close();
+}
+
+/** Something lies on the path. You can't pass it without looking, it asks what you make of it, and the map keeps count. */
+async function onThePath() {
+  const garden = mapById('garden');
+  const door = { x: garden.rows.findIndex((r) => r.includes('d')), at: 0 };
+  door.at = garden.rows[door.x].indexOf('d');
+  const [ox, oy] = [door.at, door.x + 1];
+  const squares = around(garden, ox, oy, 3, 8);
+  const ahead = squares.findIndex(([x, y]) => x === ox && y === oy + 4);
+  const nth = (i: number, of: number) => (i + 0.5) / of;
+  const key = nth(STRAYS.findIndex((s) => s.id === 'key'), STRAYS.length);
+  const dice = [0.1, key, nth(ahead, squares.length), 0.7];
+  for (const [name, options] of [['path', wide], ['phone-path', devices['iPhone 13']]] as const) {
+    const page = await open(options, { read: ['theft'], notebook: '', at: { map: 'hall', x: 15, y: 11, facing: 'down' } }, undefined, undefined, dice);
+    await page.click('#start');
+    await page.keyboard.down('ArrowDown');
+    await page.waitForSelector('#talk-choice', { timeout: 8000 });
+    await page.keyboard.up('ArrowDown');
+    check((await at(page)).startsWith(`garden:${ox},${oy + 3}:`), `${name}: stops in front of it, not at ${await at(page)}`);
+    check((await page.locator('#talk-line').textContent())!.startsWith(STRAYS.find((s) => s.id === 'key')!.line), `${name}: says what it is`);
+    await page.waitForTimeout(150);
+    await page.screenshot({ path: shot(name) });
+    if (name === 'path') {
+      await page.keyboard.press('Enter');
+      check(await page.locator('#talk-choice').isVisible(), 'path: pressing on doesn’t choose for you');
+      await page.keyboard.press('ArrowRight');
+      await page.keyboard.press('ArrowLeft');
+      await page.keyboard.press('Enter');
+    } else await page.tap('#talk-yes');
+    check((await page.locator('#talk-line').textContent())!.includes('The map will remember'), `${name}: explains itself the first time`);
+    await page.locator('#talk-next').click();
+    check(await page.locator('#talk').isHidden(), `${name}: lets you go`);
+    await page.locator('#open-map').click();
+    await page.getByRole('button', { name: 'one thing' }).click();
+    check((await page.locator('.found li').count()) === 1 && (await page.locator('.found').textContent())!.includes('Seventy francs'), `${name}: keeps it, with the page it fitted`);
+    check((await page.locator('.twelve .fits').count()) === 1, `${name}: shows which of the twelve would fit`);
+    check(await fits(page), `${name}: the panel fits`);
+    await page.screenshot({ path: shot(`${name}-count`) });
+    await page.getByRole('button', { name: 'Seventy francs' }).click();
+    check((await page.locator('.entry h2').textContent()) === 'Seventy francs', `${name}: opens that page`);
+    await page.keyboard.press('Escape');
+    await page.waitForSelector('.finds');
+    await page.keyboard.press('Escape');
+    await page.waitForSelector('.map');
+    await page.keyboard.press('Escape');
+    await page.waitForSelector('dialog', { state: 'detached' });
+    await page.context().close();
+  }
+}
+
+/** The map on every shape of screen, his life year by year, and how it says where a dream begins. */
+async function lakeAndLife() {
+  const shapes = { desktop: wide, 'iphone-13': devices['iPhone 13'], 'iphone-se': devices['iPhone SE'], sideways: devices['iPhone 13 landscape'], tablet: devices['iPad Mini'] };
+  await Promise.all(Object.entries(shapes).flatMap(([name, options]) => [[], LEVELS.map((l) => l.id)].map(async (down) => {
+    const page = await open(options, { read: [], notebook: '', down, at: { map: 'garden', x: 16, y: 13, facing: 'down' } });
+    await page.click('#start');
+    if (name === 'sideways') {
+      check(await page.evaluate(() => document.getElementById('stage')!.clientHeight >= innerHeight - 1), 'sideways: the world fills the screen');
+      const box = (await page.locator('#cross').boundingBox())!;
+      await page.mouse.move(box.x + 72, box.y + 24);
+      await page.mouse.down();
+      await isAt(page, '^garden:16,1[012]:', 'sideways: the cross walks');
+      await page.mouse.up();
+      await page.screenshot({ path: shot('phone-sideways') });
+    }
+    await page.click('#open-map');
+    const clash: string[] = await page.evaluate(() => {
+      const box = (e: Element) => ({ name: e.textContent!, r: e.getBoundingClientRect() });
+      const picture = document.querySelector('.picture')!.getBoundingClientRect();
+      const signs = [...document.querySelectorAll('.signs > *')].map(box);
+      const all = [...signs, box(document.querySelector('.map .close')!)];
+      return [
+        ...signs.filter(({ r }) => r.left < picture.left - 1 || r.right > picture.right + 1 || r.top < picture.top - 1 || r.bottom > picture.bottom + 1).map((s) => `${s.name} sticks out`),
+        ...all.flatMap((a, i) => all.slice(i + 1).filter((b) => a.r.left < b.r.right && b.r.left < a.r.right && a.r.top < b.r.bottom && b.r.top < a.r.bottom).map((b) => `${a.name} over ${b.name}`)),
+      ];
+    });
+    check(!clash.length, `map, ${name}${down.length ? '' : ', nothing dreamt'}: ${clash.join('; ')}`);
+    check(await fits(page), `map, ${name}: fits its width`);
+    await page.screenshot({ path: shot(`lake-${name}${down.length ? '' : '-new'}`) });
+    if (!down.length) {
+      await page.locator('.unknown').first().click();
+      const seen = await page.evaluate(() => { const b = document.querySelector('.ask')!.getBoundingClientRect(); return b.width > 0 && document.querySelectorAll('.ask').length === 2; });
+      check(seen, `map, ${name}: a question mark on the plan shows where a dream begins`);
+    }
+    await page.context().close();
+  })));
+
+  const board = besides(mapById('garden'), 'l');
+  const page = await open(wide, { read: ['hero', 'knife', 'breuer'], notebook: '', at: { map: board.map, x: board.x, y: board.y, facing: board.facing } });
+  await page.click('#start');
+  await page.waitForTimeout(80);
+  await page.keyboard.press('Space');
+  await page.waitForSelector('.chapter');
+  check((await page.locator('.chapter').count()) === life.chapters.length, 'life: every chapter is there');
+  check((await page.locator('.chapter .title').count()) === 3, 'life: shows the pages you’ve read');
+  const top = await page.evaluate(() => document.getElementById('life-freud')!.getBoundingClientRect().top);
+  check(top > 0 && top < 60, `life: the board in Küsnacht opens at the years he came there, not ${top}`);
+  await page.screenshot({ path: shot('life') });
+  await page.locator('.chapter .title').first().click();
+  check((await page.locator('.entry h2').textContent()) === 'The house was already there', 'life: starts with the earliest page');
+  await page.getByRole('button', { name: 'His life, year by year' }).click();
+  await page.waitForSelector('.chapter');
+  check((await page.locator('[data-order=life]').getAttribute('aria-pressed')) === 'true', 'life: the page leads back to its years');
+  await page.keyboard.press('Escape');
+  await page.context().close();
 }
 
 /** Sound that is really there, and that keeps quiet when it should. */
@@ -560,9 +670,9 @@ async function largest() {
 
 const part = Math.ceil(things.length / 4);
 const figures = LEVELS.flatMap((level) => level.placed.filter((m) => m.thing.kind !== 'door').map((mark) => ({ level, mark })));
-const results = await Promise.allSettled([walkThrough(), boatAndPackets(), goDown(), lieDown(), titles(), findBack(), phone(), listenIn(), otherwise(), largest(), ...[0, 1, 2, 3].map((i) => visitEverything(things.slice(i * part, (i + 1) * part))),
+const results = await Promise.allSettled([walkThrough(), boatAndPackets(), goDown(), lieDown(), titles(), findBack(), phone(), onThePath(), lakeAndLife(), listenIn(), otherwise(), largest(), ...[0, 1, 2, 3].map((i) => visitEverything(things.slice(i * part, (i + 1) * part))),
   ...[0, 1, 2].map((i) => visitFigures(figures.filter((_, n) => n % 3 === i)))]);
 for (const r of results) if (r.status === 'rejected') problems.push(String(r.reason));
 await browser.close();
 if (problems.length) { console.error(`Playthrough found problems:\n${problems.map((p) => `  - ${p}`).join('\n')}`); process.exit(1); }
-console.log(`Playthrough passed: ${things.length + figures.length} things visited, word test and packets completed, the boat taken both ways, both dreams entered and left both ways, pages found back on the map, phone and largest text checked, sound heard and silenced, keys changed.`);
+console.log(`Playthrough passed: ${things.length + figures.length} things visited, word test and packets completed, the boat taken both ways, both dreams entered and left both ways, pages found back on the map and in his life, something found on the path, five shapes of screen, phone and largest text checked, sound heard and silenced, keys changed.`);

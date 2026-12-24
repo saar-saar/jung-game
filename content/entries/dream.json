@@ -3,6 +3,7 @@
     "id": "attic",
     "title": "Upside down",
     "grade": "documented",
+    "when": [1934],
     "body": [
       {
         "text": "In 1934 Jung used a house again, this time to show what a complex does to someone. It turns on two rooms, the cellar and the attic.",
@@ -24,6 +25,7 @@
     "id": "housedream",
     "title": "“Not bad”",
     "grade": "account",
+    "when": [1909],
     "body": [
       {
         "text": "Jung dreamt that he was in a house he didn’t know, and that it was his. Upstairs was a salon with rococo furniture and old paintings on the walls. “Not bad”, he thought. Then it struck him that he had no idea what it looked like downstairs.",
@@ -49,6 +51,7 @@
     "id": "authority",
     "title": "Two deckchairs",
     "grade": "account",
+    "when": [1909],
     "body": [
       {
         "text": "In the autumn of 1909 Clark University in America had existed for twenty years. Freud and Jung were both invited to the celebration and lectured there in German.",
@@ -73,6 +76,7 @@
     "id": "dreams",
     "title": "What are dreams for?",
     "grade": "idea",
+    "when": [1934],
     "body": [
       {
         "text": "For Freud a dream hid something. For Jung it put something right: whatever you leave out by day turns up at night. He called that compensation. In 1934 he still wrote that it was “a basic law of psychic behavior”, and that with every dream you should ask which conscious attitude it makes up for.",
@@ -98,6 +102,7 @@
     "id": "versions",
     "title": "Three paintings of one house",
     "grade": "disputed",
+    "when": [1925],
     "body": [
       {
         "text": "The first is from 1925. In a seminar Jung described a big medieval house, which he entered from the street. He went straight down, through a vaulted Gothic room into a cellar with a square hole in the floor. He had a lantern with him. Lower down was a second cellar, “perhaps Roman”, with a hole as well, and through that one he looked into “a tomb filled with prehistoric pottery, bones, and skulls”. He mentions no salon, and no upstairs.",
@@ -127,6 +132,7 @@
     "id": "strata",
     "title": "Under the cellar",
     "grade": "idea",
+    "when": [1927],
     "body": [
       {
         "text": "In an essay of 1927 the house is back, as a comparison. That he had dreamt it Jung doesn’t say. Upstairs is from the nineteenth century and the ground floor from the sixteenth. In the cellar there are Roman walls, and under it “a filled-in cave, in the floor of which stone tools are found”. “That would be a sort of picture of our mental structure.”",
@@ -156,6 +162,7 @@
     "id": "breuer",
     "title": "The house was already there",
     "grade": "disputed",
+    "when": [1895],
     "body": [
       {
         "text": "Fourteen years before the dream, Freud and Josef Breuer brought out a book about hysteria. Breuer wrote the theoretical chapter. There the illness is a building, “ein mehrstöckiges Gebäude”, one with several floors, and you will only understand it if you have the ground plan of each of them.",
@@ -186,9 +193,10 @@
     "id": "skulls",
     "title": "Whose skulls?",
     "grade": "account",
+    "when": [1909],
     "body": [
       {
-        "text": "It was the skulls that Freud wanted to talk about. Whose were they? There had to be a wish behind them that someone was dead. Freud had a reason for asking. In Bremen, before they sailed, Jung had kept coming back to some corpses that had been found in the peat bogs. Freud fainted, and said later that “all this chatter about corpses” meant that Jung wished him dead.",
+        "text": "It was the skulls that Freud wanted to talk about. Whose were they? There had to be a wish behind them that someone was dead. Freud had a reason for asking. In Bremen in 1909, before they sailed, Jung had kept coming back to some corpses that had been found in the peat bogs. Freud fainted, and said later that “all this chatter about corpses” meant that Jung wished him dead.",
         "cites": [{ "s": "saban2019", "at": "p. 91" }, { "s": "jones2007", "at": "p. 13" }]
       },
       {

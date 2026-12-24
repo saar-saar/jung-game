@@ -1,0 +1,258 @@
+{
+  "chapters": [
+    {
+      "id": "young",
+      "from": 1875,
+      "title": "A parson’s son",
+      "then": "He hadn’t come to Zurich yet.",
+      "body": [
+        {
+          "text": "Jung was born in 1875 in Kesswil, a village on Lake Constance. His father was a Protestant pastor, and his mother came from a family of pastors. As a child he felt that he was two people: an ordinary Swiss boy, and somebody else, who might be very old. He studied medicine in Basel and finished in 1900.",
+          "cites": [
+            {
+              "s": "iaap",
+              "at": "the page on Jung"
+            },
+            {
+              "s": "incekara2024",
+              "at": "abstract"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hospital",
+      "from": 1900,
+      "title": "The hospital",
+      "then": "He was a doctor at the Burghölzli.",
+      "body": [
+        {
+          "text": "On 10 December 1900, aged 25, he started at the Burghölzli, the psychiatric hospital of Zurich. Three weeks later it counted 391 patients. He had rooms there as well. The director was Eugen Bleuler. The word test they worked on had given Jung a name in psychiatry by the time he was thirty. In between he spent a winter in Paris, studying with Pierre Janet.",
+          "cites": [
+            {
+              "s": "huggins2021",
+              "at": "pp. 96–97 and 99"
+            },
+            {
+              "s": "iaap",
+              "at": "the page on Jung"
+            },
+            {
+              "s": "saban2019",
+              "at": "p. 73 n. 9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freud",
+      "from": 1907,
+      "title": "Freud",
+      "then": "He was the man Freud had picked to succeed him.",
+      "body": [
+        {
+          "text": "In March 1907 Jung called on Freud in Vienna, and they talked for thirteen hours. A month later Freud saw his successor in him. Jung left the hospital in 1909 and moved with his family to a new house on the lake, in Küsnacht. That autumn the two of them lectured in America. At the beginning of 1913 Freud broke it off, by letter.",
+          "cites": [
+            {
+              "s": "doran2017",
+              "at": "sections 1 and 2"
+            },
+            {
+              "s": "huggins2021",
+              "at": "p. 99"
+            },
+            {
+              "s": "freud1914",
+              "at": "p. 22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "down",
+      "from": 1913,
+      "title": "Down",
+      "then": "He was writing down the fantasies that went into the Red Book.",
+      "body": [
+        {
+          "text": "He was 38, without Freud, and in April 1914 he gave up lecturing at the university too. He had begun to call up fantasies on purpose. He put them in a journal, and later, worked up and painted, in the Red Book. Hardly anybody knew. What he published in the same years, on the collective unconscious and the mask, comes out of it.",
+          "cites": [
+            {
+              "s": "incekara2024",
+              "at": "introduction"
+            },
+            {
+              "s": "schaller2019",
+              "at": "p. 18"
+            },
+            {
+              "s": "iaap",
+              "at": "the page on Jung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower",
+      "from": 1920,
+      "title": "Types, travels and a tower",
+      "then": "He was writing, travelling, and building at Bollingen.",
+      "body": [
+        {
+          "text": "Psychological Types came out in 1921, and one of the most widely used personality tests goes back to it. From 1923 on he was building a tower on the lake at Bollingen. He travelled a good deal, in North America and, in 1925 and 1926, in Africa. In 1928 a book from China put an end to the work on the Red Book.",
+          "cites": [
+            {
+              "s": "iaap",
+              "at": "the page on Jung"
+            },
+            {
+              "s": "sherry2010",
+              "at": "abstract"
+            },
+            {
+              "s": "saban2019",
+              "at": "p. 202"
+            },
+            {
+              "s": "zhou2025",
+              "at": "p. 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "from": 1933,
+      "title": "The years of Hitler",
+      "then": "He had taken over a society of psychotherapists with a German majority.",
+      "body": [
+        {
+          "text": "In 1933 Jung took over the presidency of a society of psychotherapists that had most of its members in Germany. He gave it up step by step, and was only out of it in July 1940. It is the part of his life that has been argued about most. In the same years he lectured at the technical university in Zurich, from 1933 to 1941, and was made a professor there in 1935.",
+          "cites": [
+            {
+              "s": "sorge2016",
+              "at": "pp. 9–10, 22 and 100 with n. 247"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "from": 1944,
+      "title": "After the heart attack",
+      "then": "He was living in Küsnacht and at Bollingen.",
+      "body": [
+        {
+          "text": "In 1944 he had a heart attack, and visions with it. After that came the books that people find strangest: on alchemy, on Job, on chance that means something, on flying saucers. In 1948 an institute with his name opened in Zurich. Toni Wolff died in 1953 and Emma Jung in 1955. Jung died at home in Küsnacht on 6 June 1961.",
+          "cites": [
+            {
+              "s": "martinovic2018",
+              "at": "p. 92"
+            },
+            {
+              "s": "sorge2016",
+              "at": "p. 101"
+            },
+            {
+              "s": "perussolo2025",
+              "at": "pp. 4–5"
+            },
+            {
+              "s": "iaap",
+              "at": "the page on Jung"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "end": 1961,
+  "places": {
+    "burgholzli": {
+      "what": "the hospital",
+      "years": "1900–1909",
+      "body": {
+        "text": "The psychiatric hospital of Zurich. Jung worked here as a doctor from December 1900, and lived here too, until he moved out in the spring of 1909.",
+        "cites": [
+          {
+            "s": "huggins2021",
+            "at": "pp. 96–97 and 99"
+          }
+        ]
+      }
+    },
+    "shore": {
+      "body": {
+        "text": "Küsnacht is on Lake Zurich, just outside the city. The path joins the places where Jung lived and worked. In the game it’s a short walk.",
+        "cites": [
+          {
+            "s": "iaap",
+            "at": "the page on Jung"
+          }
+        ]
+      }
+    },
+    "kusnacht": {
+      "what": "Jung’s house",
+      "years": "1909–1961",
+      "body": {
+        "text": "The house on the lake that Jung moved into with his family in the spring of 1909. He lived here until he died, in 1961.",
+        "cites": [
+          {
+            "s": "huggins2021",
+            "at": "p. 99"
+          },
+          {
+            "s": "iaap",
+            "at": "the page on Jung"
+          }
+        ]
+      }
+    },
+    "bollingen": {
+      "what": "Jung’s tower",
+      "years": "from 1923",
+      "body": {
+        "text": "Jung’s retreat, further up the lake. He built it himself, bit by bit, from 1923. There was no telephone. He chopped wood here, carved stone and wrote.",
+        "cites": [
+          {
+            "s": "sherry2010",
+            "at": "abstract"
+          }
+        ]
+      }
+    },
+    "below": {
+      "what": "Jung’s fantasies",
+      "years": "from 1913",
+      "body": {
+        "text": "A stage we built for the figures that Jung met in the fantasies he brought on himself from 1913.",
+        "cites": [
+          {
+            "s": "shamdasani2021",
+            "at": "pp. 168–169"
+          }
+        ]
+      }
+    },
+    "dream": {
+      "what": "Jung’s dream",
+      "years": "1909",
+      "body": {
+        "text": "The house Jung dreamt of in 1909, on the way back from America, as he told it at the end of his life.",
+        "cites": [
+          {
+            "s": "jones2007",
+            "at": "pp. 6 and 8–9"
+          }
+        ]
+      }
+    }
+  }
+}

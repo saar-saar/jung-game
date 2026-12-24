@@ -1,7 +1,8 @@
 import { GRADES, gradeMark } from '../art/marks.ts';
 import type { Palette } from '../art/pixels.ts';
-import { source } from '../content.ts';
+import { life, source } from '../content.ts';
 import type { Action, Entry, Grade, Paragraph, Source } from '../content-types.ts';
+import { along, chapterOf, lastYear, meanwhile, years } from '../life.ts';
 import { h, openSheet } from './dom.ts';
 import { marked } from './marked.ts';
 
@@ -26,9 +27,30 @@ export function sourceLine(s: Source) {
 }
 export const checkedLine = (s: Source) => h('span', { class: 'checked' }, CHECKED[s.checked]);
 
-const TRY: Record<Action, string> = { test: 'Sit down and try it', chance: 'Open the packets' };
+const TRY: Record<Action, string> = { test: 'Sit down and try it', chance: 'Open the packets', finds: 'See what lay on your path' };
 
-export function openEntry(entry: Entry, palette: Palette, actions: Record<Action | 'write', () => void>, onClose: () => void, terms: string[] = []) {
+/** Jung's life as a bar, one piece for each chapter, with these years marked on it. */
+export function lifeBar(when: readonly number[]) {
+  const now = chapterOf(life, when[0]);
+  const [from, to] = [along(life, when[0]), along(life, (when[1] ?? when[0]) + 1)];
+  return h('div', { class: 'bar-of-life', 'aria-hidden': 'true' },
+    life.chapters.map((c) => h('i', { class: c === now ? 'now' : '', style: `flex-grow:${lastYear(life, c) - c.from + 1}` })),
+    h('b', { style: `left:${from * 100}%;width:${(to - from) * 100}%` }));
+}
+const surname = (name: string) => name.split(' ').at(-1)!;
+/** "Diaconis and Mosteller 1989", "Rominger et al. 2024", "IAAP". */
+export function shortName(s: Source) {
+  if (s.short) return s.short;
+  const names = s.author.replace(/ \(ed\.\)$/, '').split(/, | and /);
+  return `${names.length > 2 ? `${surname(names[0])} et al.` : names.map(surname).join(' and ')} ${s.year}`;
+}
+/** Where a passage comes from, for the texts that stand outside the pages. */
+export const cited = (p: Paragraph) => h('p', null, p.text, ' ', h('span', { class: 'from' }, p.cites.flatMap((c, i) => {
+  const s = source(c.s);
+  return [i ? '; ' : 'From: ', h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer', title: `${s.author}, ${s.title}` }, shortName(s)), `, ${c.at}`];
+}), '.'));
+
+export function openEntry(entry: Entry, palette: Palette, actions: Record<Action | 'write' | 'life', () => void>, onClose: () => void, terms: string[] = []) {
   // Number sources in the order they are first used.
   const order = [...new Set([...entry.body, ...(entry.since ? [entry.since] : [])].flatMap((p) => p.cites.map((c) => c.s)))];
   const paragraph = (p: Paragraph) =>
@@ -48,6 +70,8 @@ export function openEntry(entry: Entry, palette: Palette, actions: Record<Action
     // The game speaking about the page, in its own lettering. The page itself starts at the title.
     h('p', { class: 'grade' }, h('span', { class: 'tag' }, markImage(entry.grade, palette)), h('span', null, h('b', null, `${grade.name}.`), ` ${grade.meaning}`)),
     h('h2', null, entry.title),
+    h('div', { class: 'when' }, lifeBar(entry.when),
+      h('p', null, h('b', null, `${years(entry.when)}.`), ` ${meanwhile(life, entry.when)} `, h('button', { type: 'button', class: 'inline', onclick: () => { close(); actions.life(); } }, 'His life, year by year'))),
     h('div', { class: 'columns' },
       h('div', { class: 'text' },
         entry.body.map(paragraph),

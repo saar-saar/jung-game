@@ -3,6 +3,7 @@
     "id": "march1917",
     "title": "Signed at Küsnacht, March 1917",
     "grade": "documented",
+    "when": [1917],
     "body": [
       {
         "text": "In the third year of the war Jung finished a short book on the unconscious and dated the preface from this village. “This war has inexorably shown to the man of culture that he is still a barbarian.” It showed as well, he thought, what comes of holding a neighbour “responsible for his own bad qualities”.",
@@ -20,6 +21,7 @@
     "id": "knife",
     "title": "New hilt, new blade",
     "grade": "disputed",
+    "when": [1912, 1914],
     "body": [
       {
         "text": "Freud had picked his successor. Looking back in 1914, he wrote that he had felt “this person could be only C. G. Jung”, and that it had been “a very unfortunate choice”.",
@@ -54,6 +56,7 @@
     "id": "munich",
     "title": "Munich, September 1913",
     "grade": "documented",
+    "when": [1913],
     "body": [
       {
         "text": "The psychoanalysts met in Munich with Jung in the chair. He was re-elected president, but two fifths of those present refused him their support. Freud, who thought he had run the meeting badly, remembered how it ended: “We took leave from one another without feeling the need to meet again!”",
@@ -78,10 +81,11 @@
     "id": "libido",
     "title": "Nothing but energy",
     "grade": "idea",
+    "when": [1912],
     "body": [
       {
-        "text": "This is what the break was about on paper. Libido, for Freud, was sexual. Jung thought the word had long outgrown that meaning in Freud’s own school, and he wanted to say so openly: “We conceive libido now simply as energy”.",
-        "cites": [{ "s": "fordham1915", "at": "pp. 35 and 40" }]
+        "text": "This is what the break was about on paper. Libido, for Freud, was sexual. Jung thought the word had long outgrown that meaning in Freud’s own school, and in New York, in September 1912, he said so openly: “We conceive libido now simply as energy”.",
+        "cites": [{ "s": "fordham1915", "at": "Introduction, p. 2; pp. 35 and 40" }]
       },
       {
         "text": "He means “that energy which manifests itself by vital processes, which is subjectively perceived as aspiration, longing and striving”. In a small child all of it goes into feeding. As the body grows it finds other places to go. Sexuality is the last of them, and the strongest.",
@@ -105,10 +109,11 @@
     "id": "types",
     "title": "Psychological Types",
     "grade": "idea",
+    "when": [1921],
     "body": [
       {
-        "text": "The book, he says, is “the fruit of nearly twenty years’ work” and of “personal dealings with friend and with foe”. It starts with the pair he had put forward in Munich, and with a warning people tend to skip: “every individual possesses both mechanisms”. Only the balance between them makes a type.",
-        "cites": [{ "s": "types1923", "at": "Foreword, p. 7; Introduction, p. 10" }]
+        "text": "The book came out in 1921. It is, he says, “the fruit of nearly twenty years’ work” and of “personal dealings with friend and with foe”. It starts with the pair he had put forward in Munich, and with a warning people tend to skip: “every individual possesses both mechanisms”. Only the balance between them makes a type.",
+        "cites": [{ "s": "types1923", "at": "Foreword, p. 7; Introduction, p. 10" }, { "s": "iaap", "at": "the page on Jung" }]
       },
       {
         "text": "To these he adds four functions: thinking, feeling, sensation and intuition. Why four? “I can give no a priori reason for selecting just these four as basic functions”. Long experience had suggested them, and that was all he claimed.",
@@ -136,10 +141,11 @@
     "id": "moltzer",
     "title": "A footnote on page 569",
     "grade": "documented",
+    "when": [1921],
     "body": [
       {
-        "text": "It stands under the definition of intuition, in small type. “The merit of having discovered the existence of this type is due to Miss M. Moltzer.” The type is the intuitive.",
-        "cites": [{ "s": "types1923", "at": "ch. XI, definition 35, p. 569 n. 1" }]
+        "text": "It stands in the types book of 1921, under the definition of intuition, in small type. “The merit of having discovered the existence of this type is due to Miss M. Moltzer.” The type is the intuitive.",
+        "cites": [{ "s": "types1923", "at": "ch. XI, definition 35, p. 569 n. 1" }, { "s": "iaap", "at": "the page on Jung" }]
       },
       {
         "text": "Mary Moltzer was his assistant. He thanks her for helping to translate the New York lectures. The analysis of an eleven-year-old girl that fills the end of that book was her work, as he says. When he came to define libido in his Munich paper, the footnote that explains it is a quotation signed with her name.",
@@ -159,6 +165,7 @@
     "id": "emma",
     "title": "Emma Jung’s desk",
     "grade": "documented",
+    "when": [1931],
     "body": [
       {
         "text": "Emma Jung (1882–1955) lived and worked with him, and saw patients of her own. One of the first was a patient of his who had dreamed that Emma had something for her. After that, many people in their circle were analysed by at least two of the three: him, her and Toni Wolff.",
@@ -185,6 +192,7 @@
     "id": "toni",
     "title": "The third chair",
     "grade": "documented",
+    "when": [1912],
     "body": [
       {
         "text": "Toni Wolff (1888–1953) came to Jung for analysis after her father’s death. He wrote to Freud about her intelligence and her feeling for philosophy and religion, and had her work on the book that came out in 1912. She became an analyst herself, and his lover.",
@@ -221,6 +229,7 @@
     "id": "presidency",
     "title": "The journal on the desk, 1933",
     "grade": "documented",
+    "when": [1933, 1940],
     "body": [
       {
         "text": "The issue of December 1933 names Jung as editor. In June he had taken over the General Medical Society for Psychotherapy, after its president resigned. His opening page says that psychotherapy has nothing to do with politics. A few lines further on he writes that the differences between Germanic and Jewish psychology, long known to people of insight, “sollen nicht mehr verwischt werden”: they are no longer to be blurred. He adds that he means no lower opinion of the Semitic kind.",
@@ -251,6 +260,7 @@
     "id": "page9",
     "title": "Page 9",
     "grade": "documented",
+    "when": [1934],
     "body": [
       {
         "text": "The first issue of 1934 opens with an article by the editor himself, on the state of psychotherapy. On page 9 Jung compares two peoples. The Jews belong to a cultivated race some three thousand years old, he writes, and like educated Chinese they are conscious over a wider range than the young Germanic peoples, whom he calls we. But the Jew, as a relative nomad, has never created a cultural form of his own and presumably never will, since all his instincts and gifts need a more or less civilised host people to unfold in.",
@@ -275,6 +285,7 @@
     "id": "verdicts",
     "title": "What the letters say",
     "grade": "disputed",
+    "when": [1933, 1936],
     "body": [
       {
         "text": "The society’s papers are kept at the ETH in Zurich. In May 1933 Jung worried in a letter that his cause might be thrown together with Freud’s, though it was “so antijüdisch wie möglich”, as anti-Jewish as possible. In November 1935 he wrote that the growing persecution of Jews in Germany was making it harder to keep the society going. A month later the Dutch withdrew their offer to host its congress, over the measures against Jews and the muzzling of opinion in Germany. He accused them of political resentment.",
@@ -314,6 +325,7 @@
     "id": "africa",
     "title": "Page 434",
     "grade": "documented",
+    "when": [1917],
     "body": [
       {
         "text": "The short book of 1917 is one of the places where Jung sets out the collective unconscious. He wants an image for the part of the modern mind that has stayed undeveloped, and takes a Black man. What we have, he writes, is “a crust of civilization over a dark-skinned brute”.",
@@ -349,6 +361,7 @@
     "id": "redbook",
     "title": "The book he kept back",
     "grade": "documented",
+    "when": [1913, 1930],
     "body": [
       {
         "text": "From 1913 Jung wrote down what he met in fantasies he had brought on deliberately. He worked it up by hand, in German, in the manner of a medieval manuscript, with his own paintings, and was still at it around 1930. He called it Liber Novus. Everyone else calls it the Red Book. The paintings were not to be called art. He refused the word: he had only used the means of art to give the unconscious a shape.",
@@ -384,6 +397,7 @@
     "id": "october1913",
     "title": "October 1913",
     "grade": "disputed",
+    "when": [1913],
     "body": [
       {
         "text": "A month after Munich Jung was on a train to Schaffhausen. In a tunnel a vision came over him: Europe under a flood. More followed, and he started writing them down in a journal. Three more came in June and early July of 1914. In August came the war. To Jung that proved the visions right: they had been about more than himself.",
@@ -420,6 +434,7 @@
     "id": "drop",
     "title": "Letting yourself drop",
     "grade": "idea",
+    "when": [1913],
     "body": [
       {
         "text": "On 12 December 1913 Jung tried something out on himself. “I devised such a boring method by fantasizing that I was digging a hole”, he told a seminar later. Then he fell, past grey rock, into a black cave. That is how he went on in the years that followed. He would let himself drop into a fantasy, watch what came, and if a figure in it spoke, he answered. Later he called it active imagination.",
@@ -454,6 +469,7 @@
     "id": "persona",
     "title": "The mask",
     "grade": "idea",
+    "when": [1916],
     "body": [
       {
         "text": "The word persona, Jung told his colleagues in 1916, is an excellent one, because it “was originally the mask which an actor wore, that served to indicate the character in which he appeared”. You take it for your own face. He thinks it is “a mask which simulates individuality”.",
@@ -481,6 +497,7 @@
     "id": "layers",
     "title": "Below the personal",
     "grade": "idea",
+    "when": [1917],
     "body": [
       {
         "text": "First comes what you yourself have forgotten or pushed away. Jung calls that the personal unconscious, and it can be brought back up. Under it he puts a second layer, “quite detached from what is personal”. Its contents may be found in every head. In 1917 he still called it “the absolute or collective unconscious”.",
@@ -508,6 +525,7 @@
     "id": "hero",
     "title": "The hero has to go",
     "grade": "account",
+    "when": [1925],
     "body": [
       {
         "text": "In 1925 Jung told a seminar about a dream from this time: the murder of Siegfried. That was also the name of the son Sabina Spielrein had once imagined having with him, who was to be “the greatest genius”. Nothing we have read says that the one has to do with the other.",
@@ -535,6 +553,7 @@
     "id": "elijah",
     "title": "An old man and Salome",
     "grade": "account",
+    "when": [1913],
     "body": [
       {
         "text": "On 21 December 1913 two figures from the Bible turned up who never meet there: the prophet Elijah, and Salome, blind, as his daughter. A serpent was with them. Jung talked with both.",
@@ -567,6 +586,7 @@
     "id": "philemon",
     "title": "Philemon",
     "grade": "account",
+    "when": [1914, 1919],
     "body": [
       {
         "text": "This old man first came in January 1914, and became one of the most important of all the figures Jung talked with. He didn’t come from nowhere. Fabiana Lopes da Silveira shows that Jung remade him from Ovid’s Metamorphoses and Goethe’s Faust, with a good deal of late antique magic, alchemy and Hermetic writing that Jung had been reading.",
@@ -598,6 +618,7 @@
     "id": "dead",
     "title": "What the dead asked for",
     "grade": "account",
+    "when": [1915, 1916],
     "body": [
       {
         "text": "In December 1915 a dead woman speaks to him in the journal. She tells him to seek community with the dead and teaches him a prayer for them.",
@@ -631,6 +652,7 @@
     "id": "monster",
     "title": "Out through the monster",
     "grade": "idea",
+    "when": [1917],
     "body": [
       {
         "text": "Leo Frobenius had collected stories in which a sea monster swallows the hero. Jung borrows the pattern in 1917. While the creature swims towards the sunrise, the man inside cuts away part of it, the heart for instance. It drifts ashore, and he “steps forth, often in company with all those beings whom the monster had previously swallowed”.",
@@ -663,9 +685,10 @@
     "id": "feet",
     "title": "Firm feet",
     "grade": "idea",
+    "when": [1916],
     "body": [
       {
-        "text": "He told his colleagues that this can go wrong. When the mask dissolves, fantasy pours in. It is hard to hold your own against it, and he calls it “one of the real dangers of analysis”. People dream “of flying through space like a comet”. Awake they turn dogmatic and look down on everybody who hasn’t been analysed.",
+        "text": "In 1916 he told his colleagues that this can go wrong. When the mask dissolves, fantasy pours in. It is hard to hold your own against it, and he calls it “one of the real dangers of analysis”. People dream “of flying through space like a comet”. Awake they turn dogmatic and look down on everybody who hasn’t been analysed.",
         "cites": [{ "s": "cp1920", "at": "ch. XV, pp. 458–459" }]
       },
       {

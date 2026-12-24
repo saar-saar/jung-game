@@ -31,6 +31,26 @@ export function arrival(maps: WorldMap[], door: Extract<Thing, { kind: 'door' }>
   return { map, x: x + dx, y: y + dy, facing: door.facing };
 }
 
+/** Free squares so many steps away, without going through a door. */
+export function around(map: WorldMap, x: number, y: number, from: number, to: number): [number, number][] {
+  const steps = new Map([[`${x},${y}`, 0]]);
+  const queue: [number, number][] = [[x, y]];
+  const out: [number, number][] = [];
+  while (queue.length) {
+    const [cx, cy] = queue.shift()!;
+    const n = steps.get(`${cx},${cy}`)!;
+    if (n >= from) out.push([cx, cy]);
+    if (n === to) continue;
+    for (const [dx, dy] of Object.values(STEP)) {
+      const [nx, ny] = [cx + dx, cy + dy];
+      if (steps.has(`${nx},${ny}`) || isSolid(map, nx, ny) || thingAt(map, nx, ny)) continue;
+      steps.set(`${nx},${ny}`, n + 1);
+      queue.push([nx, ny]);
+    }
+  }
+  return out;
+}
+
 export interface Spot { map: WorldMap; x: number; y: number }
 
 /**

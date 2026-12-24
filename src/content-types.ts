@@ -2,10 +2,12 @@
 export type Checked = 'passages' | 'abstract' | 'unopened';
 export type Grade = 'documented' | 'account' | 'disputed' | 'idea';
 
-export type Action = 'test' | 'chance';
+export type Action = 'test' | 'chance' | 'finds';
 
 export interface Source {
   author: string;
+  /** A shorter name, for authors that aren't people. */
+  short?: string;
   title: string;
   detail: string;
   year: number;
@@ -24,7 +26,9 @@ export interface Entry {
   id: string;
   title: string;
   grade: Grade;
-  /** Something to try: the word test, or the marriage packets. */
+  /** The year it is about, or the first and the last. It has to be in the text, or be the year of a source. */
+  when: [number] | [number, number];
+  /** Something to try: the word test, the marriage packets, or what chance has put on the path. */
   action?: Action;
   body: Paragraph[];
   /** How the idea or claim has fared since. Required for grade "idea". */
@@ -33,3 +37,16 @@ export interface Entry {
   further: { s: string; note: string }[];
 }
 export type Sources = Record<string, Source>;
+
+/** content/life.json: Jung's life in chapters, and what each place in the game was to him. */
+export interface Chapter {
+  id: string;
+  /** Its first year. It lasts until the next chapter begins. */
+  from: number;
+  title: string;
+  /** What he was doing then, in one sentence. Stands on every page that belongs here. */
+  then: string;
+  body: Paragraph[];
+}
+export interface Spot { what?: string; years?: string; body: Paragraph }
+export interface Life { chapters: Chapter[]; end: number; places: Record<string, Spot> }

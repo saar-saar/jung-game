@@ -12,6 +12,7 @@ export const shore: Place = {
     {
       id: 'shore',
       name: 'Along the lower lake',
+      outside: true,
       air: ['water', 'birds'],
       rows: [
         '###z################################################',
@@ -53,6 +54,7 @@ export const shore: Place = {
     {
       id: 'upper',
       name: 'Along the upper lake',
+      outside: true,
       air: ['water', 'birds'],
       rows: [
         '################################################',
@@ -61,7 +63,7 @@ export const shore: Place = {
         '#....T......,.....,........,...T......,........#',
         '#..,......T..........q.........,.....T....,....#',
         'k==============================================g',
-        '#....,.......,.==........,.......h.......,.....#',
+        '#....,.......,.==........,2......h.......,.....#',
         '#.T.........T..==....,.........a....T........T.#',
         '#ZZZZZZZ.,.....==.....,...ZZZZZZZZZZZZZZ..,....#',
         '~~~~~~~~ZZZZZZZZZZZZZZZZZZ?~~~~~~~~~~~?ZZZZZZZZ~',
@@ -74,6 +76,7 @@ export const shore: Place = {
         g: { tile: 'I', thing: { kind: 'door', map: 'tower', mark: 'g', facing: 'right' } },
         q: { tile: 'P', thing: { kind: 'say', lines: ['Bollingen, straight on. There’s nothing in between, says the sign.', 'It means houses.'] } },
         h: { tile: 'n', thing: { kind: 'say', lines: ['A bench. You sat on one before, further down the lake.', 'What have you forgotten since then?'] } },
+        2: { tile: 'φ', thing: { kind: 'entry', id: 'twice' } },
         1: { tile: '⌇', thing: { kind: 'say', lines: ['Something pale on the shingle. A branch, when you get close.', 'For a moment it was something else. What was it?'] } },
         a: {
           tile: '.',

@@ -3,6 +3,7 @@
     "id": "foundation",
     "title": "The name of a village",
     "grade": "documented",
+    "when": [1949],
     "body": [
       { "text": "In America the name Bollingen means books and a prize for poetry. The Mellon family paid for a foundation, and it was named after Jung’s summer house here. Its prize was first given in 1949, by a jury of the Library of Congress. It went to Ezra Pound, who had made radio broadcasts for the Fascists from Rome, had been charged with treason, and was in a hospital in Washington, certified insane.", "cites": [{ "s": "corrigan1967", "at": "pp. 43–44" }] },
       { "text": "The poet Robert Hillyer turned that into a plot. He drew a line from the Mellons by way of Jung to the library, and saw something like a fascist conspiracy to strangle American verse. In the course of 1949 the Saturday Review printed 106 letters about the quarrel. Twelve of them defended Jung. Exactly one defended the choice of Pound.", "cites": [{ "s": "corrigan1967", "at": "pp. 44 and 48–49" }] },
@@ -17,6 +18,7 @@
     "id": "tower",
     "title": "A house without a telephone",
     "grade": "disputed",
+    "when": [1923],
     "body": [
       { "text": "Jung began to build here in 1923, on the shore of Lake Zurich, some way up from his house in Küsnacht. He left out the telephone and the plumbing on purpose. He chopped wood for the stove, used an outhouse a short way off, carved stone, and wrote.", "cites": [{ "s": "sherry2010", "at": "abstract" }] },
       { "text": "His memoir gives the tower a chapter of its own and tells how one part followed another. Martin Gledhill, who wrote his doctoral thesis about the building, calls that chapter incomplete and inaccurate, and surprisingly short. The order in which the parts were added was tidied up afterwards, he argues, until it fitted a theory.", "cites": [{ "s": "gledhill2024", "at": "abstract" }, { "s": "gledhill2025", "at": "abstract of the chapter Constructing the Tower" }] },
@@ -33,6 +35,7 @@
     "id": "bill",
     "title": "Spirit against spirit",
     "grade": "documented",
+    "when": [1961],
     "body": [
       { "text": "On 30 January 1961 Jung wrote to Bill Wilson, one of the founders of Alcoholics Anonymous. By Wilson’s account the movement owed a great deal to Jung’s treatment of an American named Rowland Hazard. They found a formula in Latin, which has one word for the holy spirit and the kind in bottles: “Spiritus contra Spiritum”.", "cites": [{ "s": "bluhm2006", "at": "abstract" }, { "s": "unterrainer2025", "at": "section 4 and note 24" }] },
       { "text": "Historians went looking for the treatment in 1930 and 1931, because Wilson’s report pointed there, and couldn’t get it to fit. Amy Colwell Bluhm found out why. Going by the letters of Hazard and his relatives, it began in 1926.", "cites": [{ "s": "bluhm2006", "at": "abstract" }] },
@@ -49,6 +52,7 @@
     "id": "stone",
     "title": "Latin and Greek",
     "grade": "documented",
+    "when": [1951],
     "body": [
       { "text": "Of the stones Jung carved at Bollingen, one became famous. It carries alchemical inscriptions in Latin and Greek. Jay Sherry connects it with a daydream that Jung remembered from his schooldays, when he walked to school along the Rhine: a castle on a rock in an enormous lake, with a library in it, and a laboratory for alchemy.", "cites": [{ "s": "sherry2010", "at": "abstract" }] },
       { "text": "The artist and anthropologist Maud Oakes, whom an analysis had led to Jung’s work, came to see him here in 1951 and again in 1957. The book she published in 1987 is called The Stone Speaks.", "cites": [{ "s": "myers2017", "at": "p. 143, and the list of works cited" }] },
@@ -64,6 +68,7 @@
     "id": "emmastone",
     "title": "For Emma",
     "grade": "documented",
+    "when": [1955],
     "body": [
       { "text": "Emma Jung died in November 1955. For her memorial here Jung designed a cup, and on its rim a sphere with a cross through it. Diane Finiello Zervas reads the cup as the Grail, as Emma, and as her life’s work.", "cites": [{ "s": "miranda2019", "at": "p. 132 n. 34" }, { "s": "zervas2019", "at": "pp. 91–92" }] },
       { "text": "The sphere was his own sign. He had been drawing it since the years of the Red Book. In 1957 he put it on the four corners of the family’s gravestone in Küsnacht as well, which was set up when he died himself.", "cites": [{ "s": "zervas2019", "at": "pp. 60, 63–65 and 91–92" }] },
@@ -79,6 +84,7 @@
     "id": "tonistone",
     "title": "A stone in Chinese",
     "grade": "documented",
+    "when": [1953],
     "body": [
       { "text": "Toni Wolff died in 1953. Jung carved a memorial stone for her, and he did it in Chinese. Nobody knows why. One of the characters can’t be looked up, because he made it up.", "cites": [{ "s": "turner2021", "at": "abstract" }] },
       { "text": "Kevin Turner and Chia-Wei Yang find that earlier attempts to read the stone led nowhere. Their own reading goes by way of Chinese linguistics, kundalini yoga, Tibetan mysticism, synchronicity, Goethe, alchemy and the philosophers’ stone. That is a long road to one inscription.", "cites": [{ "s": "turner2021", "at": "abstract" }] },
@@ -94,6 +100,7 @@
     "id": "saucers",
     "title": "Things seen in the sky",
     "grade": "idea",
+    "when": [1958],
     "body": [
       { "text": "In 1958, past eighty, Jung published a book about flying saucers. Whether something was really up there he left open, even that it came from elsewhere. What he wanted to know was why so many people were seeing them just then, after the war, and what the round shapes had to say.", "cites": [{ "s": "schellinger2021", "at": "pp. 13–14" }] },
       { "text": "His answer: they carry our fears and wishes, and the round shape has always stood for what is whole. Between the state of mankind and the objects in the sky there was “no recognizable causal relationship”, he wrote. They only seemed to coincide in a way that had a meaning.", "cites": [{ "s": "schellinger2021", "at": "pp. 13–14" }] },
@@ -111,6 +118,7 @@
     "id": "lullaby",
     "title": "A little boat on the Rhine",
     "grade": "account",
+    "when": [1960],
     "body": [
       { "text": "On 8 December 1960 Jung talked with Hans Bender, a psychologist whose mother had died that summer. A tape was running. He told Bender about a young teacher who couldn’t sleep. Her doctor had tried everything and sent her to Jung for a single hour. He had no idea what to do with an hour.", "cites": [{ "s": "schellinger2021", "at": "pp. 2–3 and 35–36" }] },
       { "text": "Then he heard his mother, long dead, singing the lullaby she used to sing to his sister, about a girl in a little boat on the Rhine with little fishes in it. He told the patient how you sail with the wind behind you. The hour was up. Years later the doctor told him that she had slept ever since, and asked how he’d done it. “I couldn’t tell him that I had sung a lullaby”, Jung said. And: “I was never able to use it again”.", "cites": [{ "s": "schellinger2021", "at": "pp. 36–37" }] },
@@ -125,6 +133,7 @@
     "id": "circle",
     "title": "The circle in the floor",
     "grade": "idea",
+    "when": [1928],
     "body": [
       { "text": "The round tower had a floor of bare earth at first. When Jung paved it he laid in a circle with a cross through it. One arm runs from the door to the window opposite, the other from the hearth to a second window. On his bedroom wall upstairs there’s another, painted in 1928, which grows into a star with sixteen points. A large painting of Philemon is up there too. In 2019 it was still unpublished.", "cites": [{ "s": "zervas2019", "at": "p. 64 n. 6; pp. 90–91 with notes 51 and 52" }] },
       { "text": "He called such circles mandalas. He painted them, had his patients paint them, and in 1929 printed three of his own without saying whose they were. They stood for a process he had given a name: individuation, “the development of the psychological individual as a differentiated being”. In plainer words, becoming one particular person. It should lead, he wrote, to more solidarity with others, “and not to mere isolation”.", "cites": [{ "s": "zervas2019", "at": "pp. 61 and 91" }, { "s": "types1923", "at": "definition 29, pp. 561–562" }] }
@@ -141,6 +150,7 @@
     "id": "goldenflower",
     "title": "The book that stopped a book",
     "grade": "disputed",
+    "when": [1928],
     "body": [
       { "text": "In 1928 the sinologist Richard Wilhelm sent Jung his translation of a Daoist text about meditation, The Secret of the Golden Flower. Jung had been at work on the Red Book for years. Now he stopped. The contents, he wrote at the end of it in 1959, “found their way into actuality and I could no longer continue working on it”.", "cites": [{ "s": "zhou2025", "at": "p. 2" }] },
       { "text": "An old book from China seemed to describe what he and his patients had been through. He took that as confirmation of the collective unconscious, and in 1929 wrote a commentary to it. From Wilhelm, he said, he had learnt more “than from any other man”.", "cites": [{ "s": "zhou2025", "at": "pp. 2 and 11" }] },
@@ -158,6 +168,7 @@
     "id": "job",
     "title": "Ten visits",
     "grade": "idea",
+    "when": [1946, 1952],
     "body": [
       { "text": "Victor White, an English Dominican, came to Bollingen ten times, first in August 1946, last in July 1952. No theologian mattered more to Jung. They hoped that psychology and Catholic doctrine might be made to understand each other.", "cites": [{ "s": "miranda2019", "at": "pp. 121 and 123–124" }] },
       { "text": "They came apart over evil. For White, as for Thomas Aquinas, evil is a lack of good and nothing in itself. Jung couldn’t accept that after two wars. “Evil is—psychologically speaking—terribly real”, he wrote to White in 1949.", "cites": [{ "s": "miranda2019", "at": "pp. 112 and 125–126" }] },
@@ -174,6 +185,7 @@
     "id": "visions",
     "title": "What he saw in 1944",
     "grade": "account",
+    "when": [1944],
     "body": [
       { "text": "In 1944 Jung had a heart attack. In his telling he left his body and travelled, from Ceylon over the red and yellow desert of Arabia to the Mediterranean. He came upon a black block of stone, like a meteorite. There was a temple, and a Hindu sitting in the lotus position, who was expecting him. On the way he met his own doctor, in what he called his “primal form”.", "cites": [{ "s": "martinovic2018", "at": "p. 92" }] },
       { "text": "What comes after death, he wrote in a letter, is “so unspeakably glorious that our imagination and our feelings do not suffice to form even an approximate conception of it”. To Kristine Mann he spoke in 1945 of a “glimpse behind the veil”. The journey itself we know from the memoir, and Aniela Jaffé only began to put that together in the late 1950s.", "cites": [{ "s": "martinovic2018", "at": "p. 92" }, { "s": "huggins2020", "at": "p. 78 n. 2" }, { "s": "saban2019", "at": "p. 13" }] },
@@ -189,6 +201,7 @@
     "id": "ravenna",
     "title": "Four mosaics",
     "grade": "disputed",
+    "when": [1932],
     "body": [
       { "text": "In 1932 Jung and Toni Wolff stood in the baptistery in Ravenna and looked at four large mosaics for some twenty minutes. Peter was sinking in the sea, and Jesus reached out to him. Afterwards they went from shop to shop for photographs, and nobody had any. C. A. Meier, who was going to Italy, was told to bring some back. He came back with the news that there were no such mosaics. “That’s ridiculous, I saw them with my own eyes”, said Toni Wolff, in the account of it that E. A. Bennet wrote down.", "cites": [{ "s": "huggins2020", "at": "pp. 78–80" }] },
       { "text": "Jung told the story at least five times. To him it proved that something inside us can look exactly as if it were outside.", "cites": [{ "s": "huggins2020", "at": "pp. 78–79" }] },
@@ -203,6 +216,7 @@
     "id": "iknow",
     "title": "On television, 1959",
     "grade": "documented",
+    "when": [1959],
     "body": [
       { "text": "In October 1959 the BBC broadcast an interview with Jung, filmed at his home. Does he believe in God, John Freeman asks. He hesitates. “It’s difficult to answer”, he says. “I know. I don’t need to believe. I know.”", "cites": [{ "s": "ajaface2016", "at": "text above the film" }] },
       { "text": "He regretted the answer at once, he said later, and put it down to the interviewer’s clever technique. Steve Myers doesn’t believe him. Four years earlier Jung had told a newspaper almost the same: “I only believe in what I know. And that eliminates believing.”", "cites": [{ "s": "myers2017", "at": "p. 108" }] },
@@ -218,6 +232,7 @@
     "id": "alchemy",
     "title": "Fifteen years, and not a word",
     "grade": "idea",
+    "when": [1952],
     "body": [
       { "text": "“For fifteen years I studied alchemy, but I never spoke to anyone about it”, Jung told an interviewer in 1952. He didn’t want to put ideas into the heads of his patients or colleagues.", "cites": [{ "s": "saban2019", "at": "p. 216" }] },
       { "text": "He wasn’t after chemistry. In the furnaces and metals of the old books he saw a picture of what goes on in us, when what belongs together has been split and has to be joined again. That is how the subtitle of his last great work describes it: “An Inquiry into the Separation and Synthesis of Psychic Opposites in Alchemy”.", "cites": [{ "s": "saban2019", "at": "p. 43" }] },
@@ -235,6 +250,7 @@
     "id": "physicist",
     "title": "The physicist’s dreams",
     "grade": "disputed",
+    "when": [1932],
     "body": [
       { "text": "In 1932 the physicist Wolfgang Pauli came to Jung for treatment, a man in his early thirties at the end of his tether. Jung found him “chock-full of archaic material” and saw his chance. To have it “absolutely pure, without any influence myself”, he sent him to Erna Rosenbaum, who was a beginner.", "cites": [{ "s": "saban2019", "at": "p. 216" }, { "s": "lindorff1995", "at": "abstract" }] },
       { "text": "Pauli wrote down some thirteen hundred dreams, and the first four hundred became the basis for Psychology and Alchemy. He wasn’t allowed to say whose they were. He shows how, dream by dream, circles and centres begin to appear in them, and takes that for a natural process nobody had steered.", "cites": [{ "s": "zabriskie1995", "at": "abstract" }, { "s": "lindorff1995", "at": "abstract" }] },
@@ -252,6 +268,7 @@
     "id": "beetle",
     "title": "A beetle at the window",
     "grade": "account",
+    "when": [1919],
     "body": [
       { "text": "A woman was telling Jung a dream in which she had been given a golden scarab. Behind him something knocked on the window. He opened it and caught the insect as it flew in: a rose chafer, green and gold. “Here is your scarab”, he said, and gave it to her. By his account that broke the ice. She had been too sensible for her own good, and now the treatment could go on.", "cites": [{ "s": "saban2019", "at": "pp. 208–209" }] },
       { "text": "Vicente de Moura found out who she was. Maggy Reichstein was born in Indonesia in 1894, brought her sister to Zurich for treatment in 1919, and later went to Jung herself. Jung wrote that her case had remained the only one of its kind he had met with.", "cites": [{ "s": "demoura2014", "at": "abstract" }] },
@@ -268,6 +285,8 @@
     "id": "synchronicity",
     "title": "Connected, but not by a cause",
     "grade": "idea",
+    "when": [1952],
+    "action": "finds",
     "body": [
       { "text": "Sometimes two things happen together, neither causes the other, and yet it means something. Jung wanted to give that its own place in science. In May 1930, in a speech in memory of Richard Wilhelm, he spoke of a synchronistic principle, apparently for the first time. The long essay came out in 1952, in one volume with one by the physicist Wolfgang Pauli.", "cites": [{ "s": "schellinger2021", "at": "p. 6" }, { "s": "jung1958", "at": "editor’s note, p. 81" }] },
       { "text": "He was thinking of the things people tell after a death: “die Uhr steht still, ein Bild fällt von der Wand, ein Glas zerspringt”. The clock stops, a picture falls off the wall, a glass cracks. To call such things telepathy, he wrote, explains nothing, and neither does comparing them with radar. He had never heard of a radar wave that could take a bearing on the future.", "cites": [{ "s": "jung1958", "at": "letter to the editor, p. 83" }] },
@@ -285,6 +304,7 @@
     "id": "marriages",
     "title": "483 marriages",
     "grade": "disputed",
+    "when": [1958],
     "action": "chance",
     "body": [
       { "text": "Is there anything in astrology? To have something he could count, Jung collected the birth dates of married couples, sent to him from Zurich, London, Rome and Vienna. For every couple Liliane Frey-Rohn worked out fifty combinations: his sun with her moon, her moon with his, and so on. Jung couldn’t wait for all of them. So it was done in three packets, as the post had brought them: 180 couples, 220, and 83.", "cites": [{ "s": "jung1958", "at": "p. 86" }] },
@@ -305,8 +325,9 @@
     "id": "memoir",
     "title": "Whose book is this?",
     "grade": "disputed",
+    "when": [1961],
     "body": [
-      { "text": "Memories, Dreams, Reflections came out after Jung’s death and reads like an autobiography. A good deal of it was made by Aniela Jaffé, from talks with him, seminars and older writings. So it can’t properly be called a text by Jung, Mark Saban writes, though nobody he knows of doubts that he wrote the first three chapters himself.", "cites": [{ "s": "saban2019", "at": "p. 13" }] },
+      { "text": "Jung died in 1961. Memories, Dreams, Reflections came out after that, and reads like an autobiography. A good deal of it was made by Aniela Jaffé, from talks with him, seminars and older writings. So it can’t properly be called a text by Jung, Mark Saban writes, though nobody he knows of doubts that he wrote the first three chapters himself.", "cites": [{ "s": "saban2019", "at": "p. 13" }, { "s": "miranda2019", "at": "p. 134 n. 36" }] },
       { "text": "Then it was tidied. Alan Elms called his study of that The Auntification of C. G. Jung, and the word has stuck. A chapter about Toni Wolff was left out. Of his wife he says next to nothing. Small things shifted as well: in the interview Jung dated his visit to Ravenna to 1932, but anyone who reads the book will put it in 1933 or 1934.", "cites": [{ "s": "elms1994", "at": "abstract" }, { "s": "saban2019", "at": "pp. 13, 112 and 135" }, { "s": "huggins2020", "at": "p. 109" }] },
       { "text": "Much of what people know about his childhood, his visions and this tower comes from that one book. In this game it never counts as a second witness.", "cites": [{ "s": "saban2019", "at": "p. 13" }, { "s": "gledhill2024", "at": "abstract" }] }
     ],

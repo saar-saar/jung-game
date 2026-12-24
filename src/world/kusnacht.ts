@@ -11,6 +11,7 @@ export const kusnacht: Place = {
     {
       id: 'garden',
       name: 'Küsnacht',
+      outside: true,
       air: ['water', 'birds'],
       rows: [
         '#################################',
@@ -25,7 +26,7 @@ export const kusnacht: Place = {
         '#...............=.........,.....#',
         '#.,....,........=...............#',
         'k===============================q',
-        '#...............=h.....,........#',
+        '#..............l=h.....,........#',
         '#..T....,.......=...........T...#',
         '#.....1.........=.......RRRRR...#',
         '#.......j..,....=....,..RRRRR.,.#',
@@ -42,6 +43,7 @@ export const kusnacht: Place = {
         q: { tile: 'I', thing: { kind: 'door', map: 'upper', mark: 'k', facing: 'right' } },
         d: { tile: 'D', thing: { kind: 'door', map: 'hall', mark: 'd', facing: 'up' } },
         x: { tile: 'D', thing: { kind: 'door', map: 'boathouse', mark: 'x', facing: 'up' } },
+        l: { tile: 'λ', thing: { kind: 'life' } },
         1: { tile: 'Y', thing: { kind: 'entry', id: 'march1917' } },
         2: { tile: '+', thing: { kind: 'entry', id: 'october1913' } },
         g: { tile: '!', thing: { kind: 'say', lines: ['A long bone on the shingle, worn smooth.', 'Was it here before you came, or did you bring it?'] } },

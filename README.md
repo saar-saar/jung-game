@@ -4,7 +4,7 @@ A walkable world about the life and above all the work of C. G. Jung, from labor
 
 "Seeweg" (lake path) is a working title.
 
-**Playable now:** the Burghölzli in Zurich, with a word-association test you can take yourself and a bed that leads into a house Jung said he dreamt; Küsnacht, with a descent under the boathouse; and Bollingen, with three packets of marriages drawn by lot, to set beside Jung’s astrological experiment. A path along the lake joins them, and a boat. The waking world is seen from above in four Game Boy shades, the two dreams from the side in the sixteen colours of an EGA screen.
+**Playable now:** the Burghölzli in Zurich, with a word-association test you can take yourself and a bed that leads into a house Jung said he dreamt; Küsnacht, with a descent under the boathouse; and Bollingen, with three packets of marriages drawn by lot, to set beside Jung’s astrological experiment. A path along the lake joins them, and a boat. Outside, something sometimes lies on your path, purely by chance; you say whether it means anything, and the game does the sums. The waking world is seen from above in four Game Boy shades, the two dreams from the side in the sixteen colours of an EGA screen.
 **Sound and settings:** a piece of music for each place, water, birds, a fire and footsteps, all worked out in code while you play. You can set the volumes, the text size, the amount of movement and your own keys.
 **Not yet:** it isn’t online anywhere. Before that, the quotation rights need checking.
 
@@ -19,7 +19,7 @@ npm run dev
 
 `npm run build` writes a single file, `dist/index.html`. It opens straight from disk and makes no network calls.
 
-Walk with the arrow keys or WASD, look with Space or Enter, open the map with M and the notebook with N. The map shows every room with numbered spots, filled in once you’ve read them, and searches everything you’ve read. It also says which rooms lead into a dream. There, Space jumps, Enter looks and Escape wakes you up. Every key except Escape can be changed under the settings button, top right. On a phone there is a cross with buttons beside it.
+Walk with the arrow keys or WASD, look with Space or Enter, open the map with M and the notebook with N. The map shows every room with numbered spots, filled in once you’ve read them, and searches everything you’ve read. It also lays everything out along Jung’s life, year by year, and shows with a question mark where a dream begins. There, Space jumps, Enter looks and Escape wakes you up. Every key except Escape can be changed under the settings button, top right. On a phone there is a cross with buttons beside it, held upright or sideways.
 
 ## Check it
 
@@ -32,11 +32,12 @@ Walk with the arrow keys or WASD, look with Space or Enter, open the map with M 
 
 ## Where things are
 
-- `content/`: all writing and the source list. Edit here to change what the game says.
+- `content/`: all writing and the source list. Edit here to change what the game says. `life.json` holds the chapters of Jung’s life and a line on each place; every page has a year (`when`) and finds its own way into them.
 - `src/chance.ts` and `src/association.ts`: the arithmetic behind the two things you can try yourself. Their screens are in `src/ui/`.
 - `src/world/`: the maps, drawn in text characters. `places.ts` lists the places, `levels.ts` the two levels seen from the side: `descent.ts` under the boathouse and `dream.ts`, the house. What a level is made of stands in `level.ts`.
-- `src/art/`: tiles, characters, the four evidence marks, in `below.ts` everything drawn in the dreams, and in `plans.ts` the small drawings on the map.
-- `src/world/rooms.ts` and `src/search.ts`: what the map lists, and how it finds things back. Both follow from the maps and the content, so new entries appear by themselves. A new place also needs a spot on the lake (`ON_LAKE` in `plans.ts`).
+- `src/art/`: tiles, characters, the four evidence marks, in `below.ts` everything drawn in the dreams, in `lake.ts` the two big drawings on the map, one lying and one standing, and in `plans.ts` the small ones.
+- `src/world/rooms.ts` and `src/search.ts`: what the map lists, and how it finds things back. Both follow from the maps and the content, so new entries appear by themselves. A new place also needs a spot on the lake in both drawings (`lake.ts`).
+- `src/life.ts` works out what belongs to which year. `src/strays.ts` is chance: what can lie on the path, and the draw.
 - `src/modes/`: walking (`topdown.ts`), and running, jumping and climbing (`sideview.ts`, with the physics in `body.ts`).
 - `src/sound/`: `music.ts` holds the six pieces, written as steps of a scale; `synth.ts` is the instrument; `sound.ts` decides what plays when. Which piece belongs to a place (`tune`) and what you hear around you (`air`) stand with the maps.
 - `src/engine/settings.ts` and `src/ui/settings.ts`: the settings, and their page.

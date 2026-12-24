@@ -1295,5 +1295,41 @@
     "textUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10216061/fullTextXML",
     "checked": "passages",
     "checkedOn": "2026-12-24"
+  },
+  "iaap": {
+    "author": "International Association for Analytical Psychology",
+    "short": "IAAP",
+    "title": "Carl Gustav Jung",
+    "detail": "Page on Jung’s life and work, without a date or an author",
+    "year": 2026,
+    "url": "https://iaap.org/jung-analytical-psychology/carl-gustav-jung/",
+    "where": "IAAP",
+    "access": "free",
+    "textUrl": "https://iaap.org/jung-analytical-psychology/carl-gustav-jung/",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "diaconis1989": {
+    "author": "Persi Diaconis and Frederick Mosteller",
+    "title": "Methods for Studying Coincidences",
+    "detail": "Journal of the American Statistical Association 84 (1989), pp. 853–861",
+    "year": 1989,
+    "url": "https://doi.org/10.1080/01621459.1989.10478847",
+    "where": "Publisher’s page",
+    "access": "paid",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "rominger2024": {
+    "author": "Christian Rominger, Andreas Fink and Corinna M. Perchtold-Stefan",
+    "title": "Experiencing more meaningful coincidences is associated with more real-life creativity? Insights from three empirical studies",
+    "detail": "PLoS ONE 19 (2024), e0300121",
+    "year": 2024,
+    "url": "https://doi.org/10.1371/journal.pone.0300121",
+    "where": "Publisher’s page",
+    "access": "free",
+    "textUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11125470/fullTextXML",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
   }
 }

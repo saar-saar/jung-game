@@ -1,16 +1,18 @@
 import { GRADES } from '../art/marks.ts';
-import { LAKE, lakeMap, ON_LAKE, PLAN, roomPlan, zoomOf } from '../art/plans.ts';
+import { LAKE_COLOURS, lakeMap, LYING, STANDING } from '../art/lake.ts';
+import { PLAN, roomPlan, zoomOf } from '../art/plans.ts';
 import type { Palette } from '../art/pixels.ts';
-import { entries, source } from '../content.ts';
+import { entries, life, source } from '../content.ts';
+import { byChapter, lastYear, years } from '../life.ts';
 import { excerpt, search, type Doc } from '../search.ts';
-import { levelById } from '../world/levels.ts';
+import { LEVELS, levelById } from '../world/levels.ts';
 import { AREAS, WHERE, type Area, type Room, type Where } from '../world/rooms.ts';
 import { h, openSheet } from './dom.ts';
 import { marked } from './marked.ts';
-import { markImage } from './reader.ts';
+import { cited, lifeBar, markImage } from './reader.ts';
 
 /** What the panel shows. It outlives the panel, so that closing a page brings you back to where you were looking. */
-export interface MapView { query: string; order: 'place' | 'latest'; top: number; from?: string }
+export interface MapView { query: string; order: 'place' | 'life' | 'latest'; top: number; from?: string; /** The heading to open at. */ to?: string }
 export const freshView = (order: MapView['order'] = 'place'): MapView => ({ query: '', order, top: 0 });
 
 export interface Known {
@@ -20,6 +22,8 @@ export interface Known {
   met: string[];
   /** The levels the visitor has been in. Until then the map only says that a room leads somewhere. */
   down: string[];
+  /** How many things have been found on the path. */
+  finds: number;
   here: { map: string; x: number; y: number };
 }
 
@@ -44,7 +48,7 @@ const short = (area: Area) => area.name.replace(', Zurich', '');
 const roomName = ({ area, room }: Where) => (area.rooms.length > 1 ? `${short(area)}, ${room.name[0].toLowerCase()}${room.name.slice(1)}` : area.name);
 const andList = (n: number[]) => (n.length < 2 ? n.join('') : `${n.slice(0, -1).join(', ')} and ${n.at(-1)}`);
 
-export function openMap(view: MapView, known: Known, palette: Palette, touch: boolean, open: (id: string, terms: string[]) => void, onClose: () => void) {
+export function openMap(view: MapView, known: Known, palette: Palette, touch: boolean, open: (id: string, terms: string[]) => void, openFinds: () => void, onClose: () => void) {
   const has = new Set([...known.read, ...known.met]);
   const areas = AREAS.filter((a) => !levelById(a.id) || known.down.includes(a.id));
   const at = (room: Room) => room.map === known.here.map && known.here.y >= room.from && known.here.y < room.from + room.rows.length;
@@ -58,16 +62,32 @@ export function openMap(view: MapView, known: Known, palette: Palette, touch: bo
   const go = (id: string, terms: string[] = []) => { view.top = sheet.scrollTop; view.from = id; open(id, terms); };
 
   /* ---- the lake ---- */
-  const picture = lakeMap(known.here.map in ON_LAKE ? known.here.map : hereArea?.id).toCanvas(palette);
-  picture.setAttribute('aria-hidden', 'true');
-  const signs = new Map(areas.map((a) => [a.id, h('button', { type: 'button', style: signAt(a.id), onclick: () => {
+  const goTo = (id: string) => {
     view.query = field.value = '';
     view.order = 'place';
     show();
-    document.getElementById(`area-${a.id}`)!.scrollIntoView({ block: 'start' });
-  } }, short(a))]));
-  const lake = h('div', { class: 'lake' }, picture,
-    h('div', { class: 'signs' }, [...signs.values()]));
+    document.getElementById(id)?.scrollIntoView({ block: id.startsWith('down-') ? 'center' : 'start' });
+  };
+  const hereId = hereArea?.id;
+  const spot = (id: string) => ['left', 'top'].map((side, i) => `--${side}:${(LYING.signs[id][i] / [LYING.w, LYING.h][i]) * 100}%;--${side}-up:${(STANDING.signs[id][i] / [STANDING.w, STANDING.h][i]) * 100}%`).join(';');
+  const signs = new Map(areas.map((a) => {
+    const { what, years: when } = life.places[a.id];
+    return [a.id, h('button', { type: 'button', class: a.id === hereId ? 'here' : '', style: spot(a.id), onclick: () => goTo(`area-${a.id}`) },
+      h('b', null, short(a)), a.id === hereId ? h('span', null, 'You are here') : what && h('span', null, what, when && h('i', null, `, ${when}`)))];
+  }));
+  // A dream nobody has had yet shows as a question mark. It leads to the place where it begins, which says in which room.
+  const unknown = LEVELS.filter((l) => !known.down.includes(l.id)).map((l) => {
+    const above = AREAS.find((a) => a.rooms.some((r) => r.down?.to === l.id))!;
+    return h('button', { type: 'button', class: 'unknown', style: spot(l.id), 'aria-label': `Somewhere you haven’t been, by way of ${short(above)}`, onclick: () => goTo(`down-${l.id}`) }, 'How do I get there?');
+  });
+  const drawings = [LYING, STANDING].map((d, i) => {
+    const canvas = lakeMap(d, known.here.map in d.you ? known.here.map : hereId, known.down).toCanvas(LAKE_COLOURS);
+    canvas.className = i ? 'standing' : 'lying';
+    canvas.setAttribute('aria-hidden', 'true');
+    return canvas;
+  });
+  const lake = h('div', { class: 'lake', style: `--shape:${LYING.w / LYING.h};--shape-up:${STANDING.w / STANDING.h}` },
+    h('div', { class: 'picture' }, drawings, h('div', { class: 'signs' }, [...signs.values()], unknown)));
 
   /* ---- place by place ---- */
   const roomBlock = (area: Area, room: Room) => {
@@ -79,6 +99,8 @@ export function openMap(view: MapView, known: Known, palette: Palette, touch: bo
       style: `left:${((s.x + 0.5) / cols) * 100}%;top:${((s.y + 0.5) / rows) * 100}%`,
       onclick: has.has(s.key) && (() => go(s.key)),
     }, String(i + 1)));
+    const way = room.down && !known.down.includes(room.down.to) ? room.down : undefined;
+    if (way) spots.push(h('span', { class: 'nr read ask', style: `left:${((way.x + 0.5) / cols) * 100}%;top:${((way.y + 0.5) / rows) * 100}%` }, '?'));
     const missing = room.entries.flatMap((s, i) => (has.has(s.key) ? [] : [i + 1]));
     const asides = room.asides.filter((s) => has.has(s.key)).map((s) => WHERE.get(s.key)!);
     return h('div', { class: 'room' },
@@ -89,10 +111,28 @@ export function openMap(view: MapView, known: Known, palette: Palette, touch: bo
           ? [h('li', null, h('button', { type: 'button', class: 'title', 'data-id': s.key, onclick: () => go(s.key) }, h('span', { class: 'nr read' }, String(i + 1)), h('span', null, entries.get(s.key)!.title), mark(s.key)))]
           : []))),
         missing.length > 0 && h('p', { class: 'quiet' }, `Not read yet: ${andList(missing)}`),
-        room.down && !known.down.includes(room.down) && h('p', { class: 'quiet way' }, 'Something in here leads somewhere you haven’t been.'),
+        way && h('p', { class: 'quiet way', id: `down-${way.to}` }, 'The question mark leads somewhere you haven’t been.'),
         asides.length > 0 && h('details', null, h('summary', null, 'Heard and noticed here'), asides.map((w) => h('p', null, speaker(w) && h('b', null, `${speaker(w)}: `), linesOf(w))))));
   };
-  const byPlace = () => areas.map((a) => h('section', { id: `area-${a.id}` }, h('h3', null, a.name), a.rooms.map((r) => roomBlock(a, r))));
+  const byPlace = () => areas.map((a) => h('section', { id: `area-${a.id}` }, h('h3', null, a.name), h('div', { class: 'about-place' }, cited(life.places[a.id].body)), a.rooms.map((r) => roomBlock(a, r))));
+
+  /* ---- year by year: what was going on, and which pages belong to it ---- */
+  const byLife = () => byChapter(life, entries.values()).map(({ chapter: c, entries: all }) => {
+    const missing = new Map<string, number>();
+    for (const e of all) {
+      if (has.has(e.id)) continue;
+      const { area } = WHERE.get(e.id)!;
+      const name = areas.includes(area) ? short(area) : 'somewhere you haven’t been';
+      missing.set(name, (missing.get(name) ?? 0) + 1);
+    }
+    return h('section', { class: 'chapter', id: `life-${c.id}` },
+      h('h3', null, h('span', { class: 'span' }, years([c.from, lastYear(life, c)])), ' ', c.title),
+      lifeBar([c.from, lastYear(life, c)]),
+      c.body.map(cited),
+      h('ol', null, all.filter((e) => has.has(e.id)).map((e) => h('li', null, h('button', { type: 'button', class: 'title', 'data-id': e.id, onclick: () => go(e.id) },
+        h('span', { class: 'year' }, years(e.when)), h('span', null, e.title), mark(e.id))))),
+      missing.size > 0 && h('p', { class: 'quiet' }, `Not read yet: ${[...missing].map(([name, n]) => `${n} (${name})`).join(', ')}`));
+  });
 
   /* ---- a plain list: the latest first, or whatever a search found ---- */
   const line = (key: string, terms: string[], text?: string | null) => {
@@ -124,20 +164,21 @@ export function openMap(view: MapView, known: Known, palette: Palette, touch: bo
   // On a phone, make room for the results before the keyboard takes half the screen.
   if (touch) field.addEventListener('focus', () => find.scrollIntoView({ block: 'start' }));
   field.value = view.query;
-  const orders = (['place', 'latest'] as const).map((o) => h('button', { type: 'button', 'data-order': o, onclick: () => { view.order = o; view.query = field.value = ''; show(); } }, o === 'place' ? 'By place' : 'Latest first'));
+  const orders = (['place', 'life', 'latest'] as const).map((o) => h('button', { type: 'button', 'data-order': o, onclick: () => { view.order = o; view.query = field.value = ''; show(); } }, { place: 'By place', life: 'By year', latest: 'Latest first' }[o]));
   const find = h('div', { class: 'find' }, h('label', { for: 'find' }, 'Search what you’ve read'), field, h('div', { role: 'group', 'aria-label': 'Order' }, orders));
   function show() {
     const looking = view.query.trim() !== '';
     said.textContent = !looking && !has.size ? 'Nothing yet. Whatever you read is kept here, so you can find it again.' : '';
     lake.classList.toggle('searching', looking);
     for (const b of orders) b.setAttribute('aria-pressed', String(!looking && b.dataset.order === view.order));
-    list.replaceChildren(...(looking ? [results()] : view.order === 'latest' ? [latest()] : byPlace()));
+    list.replaceChildren(...(looking ? [results()] : view.order === 'latest' ? [latest()] : view.order === 'life' ? byLife() : byPlace()));
   }
 
   const sheet = openSheet('Map', 'map', () => [
     lake,
     h('h2', { class: 'hidden' }, 'Map'),
     find,
+    known.finds > 0 && h('p', { class: 'quiet' }, 'On your path so far: ', h('button', { type: 'button', class: 'inline', onclick: () => { view.top = sheet.scrollTop; openFinds(); } }, known.finds === 1 ? 'one thing' : `${known.finds} things`), '.'),
     said, list,
   ], onClose);
   show();
@@ -145,9 +186,7 @@ export function openMap(view: MapView, known: Known, palette: Palette, touch: bo
   const from = view.from && sheet.querySelector<HTMLElement>(`[data-id="${view.from}"]`);
   if (from) from.focus({ preventScroll: true });
   else if (!touch) field.focus({ preventScroll: true });
-  sheet.scrollTop = view.top;
+  if (view.to) document.getElementById(view.to)?.scrollIntoView({ block: 'start' });
+  else sheet.scrollTop = view.top;
+  view.to = undefined;
 }
-const signAt = (id: string) => {
-  const [x, y] = ON_LAKE[id].label!;
-  return `left:${(x / LAKE.w) * 100}%;top:${(y / LAKE.h) * 100}%`;
-};

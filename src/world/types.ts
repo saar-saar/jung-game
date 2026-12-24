@@ -13,9 +13,14 @@ export type Thing =
   /** Leads to the matching mark on another map, in any place; you arrive one step beyond it. */
   | { kind: 'door'; map: string; mark: string; facing: Facing }
   /** Leads into a level seen from the side (src/world/levels.ts). */
-  | { kind: 'descent'; to: string };
+  | { kind: 'descent'; to: string }
+  /** A board with Jung's life on it, year by year. */
+  | { kind: 'life' };
 /** Things you can stop and look at, as opposed to ways through. */
 export type Sight = Extract<Thing, { kind: 'entry' | 'say' | 'person' }>;
+export const isSight = (t: Thing | undefined): t is Sight => t?.kind === 'entry' || t?.kind === 'say' || t?.kind === 'person';
+/** Whatever else can be in front of you: a board, or something chance has put there (src/strays.ts). */
+export type Ahead = Exclude<Thing, { kind: 'door' | 'descent' }> | { kind: 'stray'; id: string };
 export const isWay = (t: Thing | undefined) => t?.kind === 'door' || t?.kind === 'descent';
 
 export interface Mark { tile: string; thing: Thing }
@@ -23,6 +28,8 @@ export interface WorldMap {
   id: string;
   /** Shown briefly on arrival. */
   name: string;
+  /** Out in the open, where chance may leave something on the path. */
+  outside?: true;
   /** What you hear here when nothing is playing. */
   air?: readonly Air[];
   rows: string[];

@@ -20,6 +20,12 @@
 7. *Memories, Dreams, Reflections* never counts as independent confirmation of something Jung said elsewhere. Aniela Jaffé compiled and edited it.
 8. A quotation taken from an article that quotes it is cited to that article. `docs/PRINT-CHECKS.md` lists them.
 9. Wikipedia is a signpost to sources, never a source.
+10. ● Every page says when it was: one year, or a first and a last. Each of those years must stand in the title, the text or the place cited, or be the year of a source the page cites. That way no date gets in on its own. The year is that of what the page is about. For a dream or a memory that is the year it belongs to, not the year in which Jung told it.
+11. ● `content/life.json` follows the same rules. It holds the chapters of his life and a line on each place, and every one of them names its source. Its dates come from research first. Where only the page of the International Association for Analytical Psychology has them, that page is named; it carries no date and no author.
+
+## Chance
+
+Outdoors something sometimes lies on the visitor's path (`src/strays.ts`). A coin decides whether, and lots decide what and where. The draw never looks at what has been read, and the lines never hint at a page. If either changes, the sums the game shows afterwards are untrue. The twelve things and their lines are ours. What Jung and his critics say about coincidence stands on the pages, with sources.
 
 ## Copyright
 

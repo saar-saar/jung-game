@@ -1,4 +1,4 @@
-import type { Entry, Paragraph, Sources } from './content-types.ts';
+import type { Entry, Life, Paragraph, Sources } from './content-types.ts';
 
 export const MAX_QUOTE_WORDS = 40;
 const GRADES = ['documented', 'account', 'disputed', 'idea'];
@@ -9,7 +9,7 @@ export function quotesIn(text: string): string[] {
 }
 
 /** Returns every breach of the sourcing rules (docs/SOURCING.md). Empty means the content may ship. */
-export function findProblems(entries: Entry[], sources: Sources): string[] {
+export function findProblems(entries: Entry[], sources: Sources, life?: Life): string[] {
   const out: string[] = [];
   const seen = new Set<string>();
 
@@ -46,9 +46,18 @@ export function findProblems(entries: Entry[], sources: Sources): string[] {
     e.body?.forEach((p, i) => paragraph(`${e.id}, paragraph ${i + 1}`, p));
     if (e.since) paragraph(`${e.id}, since`, e.since);
     if (e.grade === 'idea' && !e.since) out.push(`${e.id}: an idea needs a line on how it has fared`);
+    const known = `${e.title} ` + [...(e.body ?? []), ...(e.since ? [e.since] : [])]
+      .flatMap((p) => [p.text, ...(p.cites ?? []).flatMap((c) => [c.at, String(sources[c.s]?.year)])]).join(' ');
+    if (!e.when?.length) out.push(`${e.id}: no year`);
+    for (const y of e.when ?? []) if (!known.includes(String(y))) out.push(`${e.id}: ${y} is neither in the text nor the year of a source`);
     if (!e.question?.trim()) out.push(`${e.id}: no question`);
     if (!e.further?.length) out.push(`${e.id}: no further reading`);
     for (const f of e.further ?? []) if (!sources[f.s]) out.push(`${e.id}: unknown further reading "${f.s}"`);
   }
+  life?.chapters.forEach((c, i) => {
+    c.body.forEach((p) => paragraph(`life, ${c.id}`, p));
+    if (i && c.from <= life.chapters[i - 1].from) out.push(`life, ${c.id}: out of order`);
+  });
+  for (const [id, place] of Object.entries(life?.places ?? {})) paragraph(`place ${id}`, place.body);
   return out;
 }

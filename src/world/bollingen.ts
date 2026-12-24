@@ -12,6 +12,7 @@ export const bollingen: Place = {
     {
       id: 'tower',
       name: 'Bollingen',
+      outside: true,
       air: ['water', 'birds'],
       rows: [
         '###################################',
@@ -25,7 +26,7 @@ export const bollingen: Place = {
         '#.........█::::::::::::::█......T.#',
         '#,..1.....█::::::::::4:::█....h...#',
         'g=========I::::::::::::::█...,....#',
-        '#.....j.2.█::a:::::::::::█......,.#',
+        '#..l..j.2.█::a:::::::::::█......,.#',
         '#.........█::::::::::::::█.T......#',
         '#.........████████I███████...6....#',
         '#...T.............=............T..#',
@@ -43,6 +44,7 @@ export const bollingen: Place = {
         y: { tile: '∪', thing: { kind: 'door', map: 'shore', mark: 'y', facing: 'right' } },
         d: { tile: 'D', thing: { kind: 'door', map: 'hearth', mark: 'd', facing: 'up' } },
         e: { tile: 'D', thing: { kind: 'door', map: 'second', mark: 'e', facing: 'up' } },
+        l: { tile: 'λ', thing: { kind: 'life' } },
         1: { tile: 'P', thing: { kind: 'entry', id: 'foundation' } },
         2: { tile: '✉', thing: { kind: 'entry', id: 'bill' } },
         3: { tile: '≡', thing: { kind: 'entry', id: 'tower' } },

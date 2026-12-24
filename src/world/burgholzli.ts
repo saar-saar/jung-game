@@ -12,6 +12,7 @@ export const burgholzli: Place = {
     {
       id: 'grounds',
       name: 'Burghölzli, Zurich',
+      outside: true,
       air: ['birds'],
       rows: [
         'RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR',
@@ -26,7 +27,7 @@ export const burgholzli: Place = {
         '..T..#VVVV#..===..#....#...T..',
         '.....#....#..===..#.,..#......',
         '.....#V1VV#..===..#..T.#......',
-        '.........g...===..............',
+        '.........g...===.l............',
         '..============================',
         '.............===......,...qy..',
         '.T...,....T..===..T.......T...',
@@ -49,6 +50,7 @@ export const burgholzli: Place = {
             ],
           },
         },
+        l: { tile: 'λ', thing: { kind: 'life' } },
         q: {
           tile: 'n',
           thing: { kind: 'say', lines: ['A bench facing the water. Nothing here to read.', 'What were you thinking about just before you sat down?'] },

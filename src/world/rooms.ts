@@ -3,7 +3,8 @@ import { EGA_SHADES } from '../art/ega.ts';
 import type { Palette } from '../art/pixels.ts';
 import { LEVELS } from './levels.ts';
 import { PLACES } from './places.ts';
-import { isWay, type Sight } from './types.ts';
+import { isSight, type Sight } from './types.ts';
+import { findMark } from './world.ts';
 
 /** Something to look at. Entries go by their id, people and remarks by map and mark. */
 export interface Spot { key: string; x: number; y: number; thing: Sight }
@@ -18,8 +19,8 @@ export interface Room {
   entries: Spot[];
   /** People and remarks. */
   asides: Spot[];
-  /** The level you can get into from here. */
-  down?: string;
+  /** The level you can get into from here, and the square where that happens. */
+  down?: { to: string; x: number; y: number };
 }
 export interface Area { id: string; name: string; palette: Palette; rooms: Room[] }
 
@@ -39,10 +40,14 @@ export const AREAS: Area[] = PLACES.map((place) => ({
     name: map.name === place.name ? 'Outside' : map.name,
     from: 0,
     rows: map.rows,
-    down: Object.values(map.marks).flatMap(({ thing }) => (thing.kind === 'descent' ? [thing.to] : []))[0],
+    down: Object.entries(map.marks).flatMap(([ch, { thing }]) => {
+      if (thing.kind !== 'descent') return [];
+      const [x, y] = findMark(map, ch);
+      return [{ to: thing.to, x, y }];
+    })[0],
     ...split(map.rows.flatMap((row, y) => [...row].flatMap((ch, x): Spot[] => {
       const thing = map.marks[ch]?.thing;
-      return thing && !isWay(thing) ? [{ key: keyOf(map.id, ch, thing as Sight), x, y, thing: thing as Sight }] : [];
+      return isSight(thing) ? [{ key: keyOf(map.id, ch, thing), x, y, thing }] : [];
     }))),
   })),
 }));

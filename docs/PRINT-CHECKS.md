@@ -1,7 +1,7 @@
 # Still to check
 
 ## Read only as an abstract
-Of the 64 entries, three rest on abstracts alone: Emma Jung’s desk, in Bollingen A house without a telephone, and in the dreamt house Upside down. The others below use an abstract for part of what they say, and only for what it says itself. That is not always safe. Launer’s abstract finds “little evidence” for a long affair between Jung and Spielrein; the article behind it describes an affair of five months and its aftermath.
+Of the 65 entries, three rest on abstracts alone: Emma Jung’s desk, in Bollingen A house without a telephone, and in the dreamt house Upside down. The others below use an abstract for part of what they say, and only for what it says itself. That is not always safe. Launer’s abstract finds “little evidence” for a long affair between Jung and Spielrein; the article behind it describes an affair of five months and its aftermath.
 
 ### Burghölzli
 
@@ -46,6 +46,14 @@ Of the 64 entries, three rest on abstracts alone: Emma Jung’s desk, in Bolling
 | Knox 2026 | What he saw in 1944 | |
 | Elms 1994 | Whose book is this? | The study itself. We know its findings through Saban. |
 
+### Along the shore, and his life year by year
+
+| Source | Used in | What to look for |
+|---|---|---|
+| Diaconis and Mosteller 1989 | The same thing twice | The four causes in their own words, and what exactly they say about synchronicity |
+| Sherry 2010 | The line on Bollingen | As above |
+| IAAP, the page on Jung (free) | His birth and death, Kesswil, his parents, Paris, North America | Read in full, but it has no date and no author. A signed source would be better, for example the Historical Dictionary of Switzerland. His day of birth, the year he married and the journeys to New Mexico and India are missing because we have no source for them. |
+
 ### The dreamt house
 
 | Source | Used in | What to look for |
@@ -61,10 +69,11 @@ Of the 64 entries, three rest on abstracts alone: Emma Jung’s desk, in Bolling
 ## Our own arithmetic
 The sums in “Three packets” are not from a source. Each of fifty combinations has a chance of 16 in 360, which gives Müller’s 4.4 per cent, and they are treated as independent of each other. Real horoscopes are not: Venus is never far from the sun, and an ascendant always has its descendant opposite. The chances for the highest of fifty (6, 0.3 and 80 in 100) are therefore approximate. Someone who knows statistics should look at the page, `src/chance.ts` and the text in `src/ui/chance.ts`.
 
+The sums under “What lay on your path” are ours too. What chance would have managed is the sum, over everything found, of the share of the twelve things that would have fitted at that moment. “Fitted” means that the word stood on a page read or in a conversation heard; `src/strays.ts` lists the words.
+
 ## Left out because it could not be confirmed
 - **Bleuler and eugenics.** Swissinfo describes him as a supporter of the eugenics movement and of sterilisation. The entry on Bleuler is one-sided until this is sourced and added.
-- **The dates of Jung's post at the Burghölzli.** Commonly given as 1900 to 1909. Needs a citable source, for example the Historical Dictionary of Switzerland.
-- **The house in Küsnacht.** Sources differ on 1908 or 1909, and its own museum's site could not be opened. So the game gives no year, does not quote the inscription over the door and does not say that you can visit it. The rooms, the garden and the boathouse are ours.
+- **The house in Küsnacht.** Its own museum's site could not be opened. The game says that the family moved in in the spring of 1909 (Huggins 2021). It doesn't say when the house was built, does not quote the inscription over the door and does not say that you can visit it. The rooms, the garden and the boathouse are ours.
 - **When which part of the tower was built.** Only the beginning, 1923, is sourced. Commonly given are 1927, 1931, 1935 and 1955, but those years come from the memoir, in the chapter that Gledhill calls inaccurate.
 - **The year of the stone with the inscriptions,** commonly 1950, and what is carved on it.
 - **Where Toni Wolff’s stone stands.** In the game it’s in the garden at Bollingen. The abstract doesn’t say, and the page doesn’t either.

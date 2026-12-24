@@ -1,9 +1,11 @@
 import { gradeMark } from '../art/marks.ts';
 import { person, type Facing, type Look } from '../art/people.ts';
+import { drawStray } from '../art/strays.ts';
 import { TILES } from '../art/tiles.ts';
 import type { Grade } from '../content-types.ts';
-import { isWay, type Place, type Sight, type Thing, type WorldMap } from '../world/types.ts';
-import { arrival, isSolid, STEP, thingAt, tileAt } from '../world/world.ts';
+import { toss } from '../strays.ts';
+import { type Ahead, isWay, type Place, type Thing, type WorldMap } from '../world/types.ts';
+import { around, arrival, isSolid, STEP, thingAt, tileAt } from '../world/world.ts';
 import { bobAt, drawTag } from './marks.ts';
 
 const T = 16;
@@ -11,15 +13,15 @@ const STEP_MS = 190;
 const VISITOR: Look = { hair: 1, coat: 2, legs: 0 };
 
 interface Hooks {
-  onThing(thing: Sight): void;
+  onThing(thing: Ahead): void;
   onArrive(map: WorldMap, place: Place): void;
   /** Sets foot on a square, or goes through a door on it. The tile says what that sounds like. */
   onStep(tile: string): void;
   onWay(tile: string): void;
   /** Stepped onto the way down. The screen is dark at that moment. */
   onDescent(to: string): void;
-  /** The evidence mark to float over an entry, or null once it has been read. */
-  markFor(entryId: string): Grade | null;
+  /** The evidence mark to float over an entry, or null once it has been read. "life" is for the boards. */
+  markFor(entryId: string): Grade | 'life' | null;
   readonly reducedMotion: boolean;
 }
 
@@ -34,6 +36,8 @@ export class TopDown {
   /** Room kept free above the map, in world pixels, so the buttons never cover it. */
   headroom = 0;
   place: Place;
+  /** What chance has put on the ground here, until you've had a look at it or walked away. */
+  stray: { id: string; x: number; y: number } | null = null;
   private readonly maps: WorldMap[];
   private readonly places: readonly Place[];
   private readonly hooks: Hooks;
@@ -67,6 +71,7 @@ export class TopDown {
   arrive(door: { map: string; mark: string; facing: Facing }) {
     const a = arrival(this.maps, { kind: 'door', ...door });
     Object.assign(this, { map: a.map, x: a.x, y: a.y, facing: a.facing, place: this.placeOf(a.map) });
+    this.stray = this.map.outside ? toss(around(this.map, this.x, this.y, 3, 8)) : null;
     this.hooks.onArrive(this.map, this.place);
   }
   /** Starts dark and fades in, for coming back up. */
@@ -93,6 +98,7 @@ export class TopDown {
     this.facing = held;
     const [dx, dy] = STEP[held];
     if (isSolid(this.map, this.x + dx, this.y + dy)) return;
+    if (this.strayAt(this.x + dx, this.y + dy)) return this.act(); // you can't step over it without looking
     this.x += dx;
     this.y += dy;
     this.progress = 0;
@@ -100,11 +106,14 @@ export class TopDown {
     this.hooks.onStep(tileAt(this.map, this.x, this.y));
   }
 
+  private strayAt(x: number, y: number) { return this.stray?.x === x && this.stray.y === y; }
+
   /** What the player is facing, if it is something to look at. */
-  ahead(): Sight | undefined {
+  ahead(): Ahead | undefined {
     const [dx, dy] = STEP[this.facing];
+    if (this.strayAt(this.x + dx, this.y + dy)) return { kind: 'stray', id: this.stray!.id };
     const thing = thingAt(this.map, this.x + dx, this.y + dy);
-    return isWay(thing) ? undefined : (thing as Sight | undefined);
+    return isWay(thing) ? undefined : (thing as Ahead | undefined);
   }
 
   act() {
@@ -147,7 +156,12 @@ export class TopDown {
         ctx.drawImage(this.sprite(tile, () => TILES[tile].draw()), x * T - cx, y * T - cy);
         const thing = thingAt(this.map, x, y);
         if (thing?.kind === 'person') ctx.drawImage(this.person(thing.name, thing.look, this.turned.get(thing) ?? thing.facing, 0), x * T - cx, y * T - cy - 3);
-        const grade = thing?.kind === 'entry' ? this.hooks.markFor(thing.id) : null;
+        if (this.strayAt(x, y)) {
+          ctx.drawImage(this.sprite(`stray/${this.stray!.id}`, () => drawStray(this.stray!.id)), x * T - cx, y * T - cy);
+          // a glint, so it's noticed
+          if (!this.hooks.reducedMotion && this.clock % 1900 < 170) { ctx.fillStyle = this.place.palette[3]; ctx.fillRect(x * T - cx + 12, y * T - cy, 1, 5); ctx.fillRect(x * T - cx + 10, y * T - cy + 2, 5, 1); }
+        }
+        const grade = thing?.kind === 'entry' ? this.hooks.markFor(thing.id) : thing?.kind === 'life' ? this.hooks.markFor('life') : null;
         if (grade) floats.push([this.sprite(`mark/${grade}`, () => gradeMark(grade)), x, y]);
       }
     }

@@ -1,19 +1,22 @@
 import './style.css';
 import { EGA_SHADES } from './art/ega.ts';
 import type { Palette } from './art/pixels.ts';
-import { entries } from './content.ts';
+import { entries, life } from './content.ts';
 import { Input } from './engine/input.ts';
 import { empty, load, store } from './engine/save.ts';
-import { keyName, keysFor, learnNames, loadSettings, lookBelow, storeSettings, TEXT_SIZES, walkingKeys } from './engine/settings.ts';
+import { actionFor, keyName, keysFor, learnNames, loadSettings, lookBelow, storeSettings, TEXT_SIZES, walkingKeys } from './engine/settings.ts';
 import { cellOf } from './modes/body.ts';
 import { SideView } from './modes/sideview.ts';
+import { chapterOf } from './life.ts';
 import { TopDown } from './modes/topdown.ts';
 import { groundOf, wayOf } from './sound/ground.ts';
 import { Sound } from './sound/sound.ts';
+import { fitting, type Heard, metBefore, strayById } from './strays.ts';
 import { openAbout } from './ui/about.ts';
 import { openWordTest } from './ui/association.ts';
 import { openPackets } from './ui/chance.ts';
 import { sheetOpen, watchSheets } from './ui/dom.ts';
+import { openFinds } from './ui/finds.ts';
 import { freshView, openMap, type MapView } from './ui/map.ts';
 import { openNotebook } from './ui/notebook.ts';
 import { openEntry } from './ui/reader.ts';
@@ -21,8 +24,8 @@ import { openSettings } from './ui/settings.ts';
 import type { Layer, Level } from './world/level.ts';
 import { LEVELS, levelById } from './world/levels.ts';
 import { PLACES } from './world/places.ts';
-import { keyFor, WHERE } from './world/rooms.ts';
-import type { Sight } from './world/types.ts';
+import { AREAS, keyFor, WHERE } from './world/rooms.ts';
+import { type Ahead, isSight } from './world/types.ts';
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const canvas = $<HTMLCanvasElement>('view');
@@ -38,6 +41,9 @@ const sound = new Sound(settings);
 let walking = false;
 let under = false;
 let talk: { key: string; lines: string[]; next: number } | null = null;
+/** The thing on the path you're looking at, until you've said what you make of it. */
+let choosing: string | null = null;
+let lastPlace: string | undefined;
 let mapView = freshView();
 let shades: Palette;
 let helpUntil = 0;
@@ -55,7 +61,7 @@ const persist = () => {
 };
 /** Called whenever a panel closes: put the player back in control. */
 const back = () => { input.clear(); if (walking) canvas.focus(); };
-const markFor = (id: string) => (read.has(id) ? null : entries.get(id)?.grade ?? null);
+const markFor = (id: string) => (id === 'life' ? (met.has('life') ? null : 'life') : read.has(id) ? null : entries.get(id)?.grade ?? null);
 function paint(palette: Palette) {
   shades = palette;
   palette.forEach((c, i) => document.documentElement.style.setProperty(`--shade-${i}`, c));
@@ -63,11 +69,11 @@ function paint(palette: Palette) {
 
 const world = new TopDown(PLACES, {
   onThing: look,
-  onArrive: (map, place) => { paint(place.palette); announce(map.name); hear(); persist(); },
+  onArrive: (map, place) => { paint(place.palette); announce(map.name, place.id === lastPlace ? '' : placeLine(place.id)); lastPlace = place.id; hear(); persist(); },
   onStep: (tile) => sound.step(groundOf(tile)),
   onWay: (tile) => sound.effect(wayOf(tile)),
   onDescent: (to) => goBelow(levelById(to)!),
-  markFor,
+  markFor: (id) => markFor(id),
   get reducedMotion() { return calm(); },
 }, save.at);
 const below = new SideView(LEVELS[0], {
@@ -76,7 +82,7 @@ const below = new SideView(LEVELS[0], {
   onStep: (ground) => sound.step(ground),
   onSound: (name) => sound.effect(name),
   onOut: (door) => { sound.effect('wake'); setUnder(false); world.arrive(door); world.wake(); },
-  markFor,
+  markFor: (id) => entries.get(id) && !read.has(id) ? entries.get(id)!.grade : null,
   get reducedMotion() { return calm(); },
 });
 const input = new Input(settings, { listening: () => walking && !sheetOpen(), jumps: () => under && !talk, act, notebook, map: () => showMap(freshView(mapView.order)), wake });
@@ -109,20 +115,70 @@ function wake() {
 }
 
 function act() {
-  if (talk) say();
+  // Pressing on doesn't choose for you.
+  if (choosing) { if (document.activeElement?.parentElement?.id !== 'talk-choice') $('talk-yes').focus(); }
+  else if (talk) say();
   else if (free()) (under ? below : world).act();
 }
-function look(thing: Sight) {
+function look(thing: Ahead) {
   input.clear();
   if (thing.kind === 'entry') return openById(thing.id);
+  if (thing.kind === 'life') { met.add('life'); persist(); return showMap({ ...freshView('life'), to: firstChapter(world.place.id) }); }
+  if (thing.kind === 'stray') return find(thing.id);
+  if (!isSight(thing)) return;
   $('talk-name').textContent = thing.kind === 'person' ? thing.name : '';
   talk = { key: keyFor(thing), lines: thing.lines, next: 0 };
   $('talk').classList.toggle('above', (under ? below : world).low);
   $('talk').hidden = false;
   say();
 }
+/** Something on the path. What it means is up to you. */
+function find(id: string) {
+  const stray = strayById(id)!;
+  choosing = id;
+  talk = { key: '', lines: [stray.line], next: 1 };
+  $('talk-name').textContent = '';
+  $('talk-line').textContent = `${stray.line} Does it mean anything that it’s lying here?`;
+  $('talk-no').textContent = `It’s just ${stray.name}`;
+  $('talk-next').hidden = true;
+  $('talk-choice').hidden = false;
+  $('talk').classList.toggle('above', world.low);
+  $('talk').hidden = false;
+  sound.murmur('', stray.line);
+}
+function settle(sign: boolean) {
+  if (!choosing) return;
+  const heard = everything();
+  save.finds.push({ id: choosing, map: world.map.id, sign, met: metBefore(strayById(choosing)!, heard), fits: fitting(heard).length });
+  world.stray = null;
+  endTalk();
+  if (save.finds.length === 1) {
+    talk = { key: '', lines: ['You walk on. The map will remember what lay on your path, and what you said about it.'], next: 0 };
+    $('talk').hidden = false;
+    say();
+  } else back();
+  persist();
+}
+/** All you've read and heard so far, the latest first. */
+const everything = (): Heard => [
+  ...[...read].reverse().flatMap((id) => {
+    const e = entries.get(id);
+    return e ? [{ key: id, text: [e.title, ...e.body.map((p) => p.text), e.since?.text ?? '', e.question].join(' ') }] : [];
+  }),
+  ...[...met].reverse().flatMap((key) => {
+    const thing = WHERE.get(key)?.spot.thing;
+    return thing && thing.kind !== 'entry' ? [{ key, text: thing.lines.join(' ') }] : [];
+  }),
+];
+function showFinds(done = back) {
+  const name = (map: string) => AREAS.flatMap((a) => a.rooms).find((r) => r.map === map)?.name.replace(/^Outside$/, '') || AREAS.find((a) => a.rooms.some((r) => r.map === map))?.name || '';
+  openFinds(save.finds, everything(), (map) => name(map).replace(/^Along/, 'along'), shades, (id) => openById(id, [], () => (sheetOpen() ? back() : showFinds(done))), (text) => { note(`${text}\n`); notebook(); }, done);
+}
 function endTalk() {
   talk = null;
+  choosing = null;
+  $('talk-choice').hidden = true;
+  $('talk-next').hidden = false;
   $('talk').hidden = true;
 }
 function say() {
@@ -131,7 +187,7 @@ function say() {
   const line = talk.lines[talk.next++];
   $('talk-line').textContent = line;
   sound.murmur($('talk-name').textContent!, line);
-  if (talk.next === talk.lines.length) { met.add(talk.key); persist(); }
+  if (talk.next === talk.lines.length && talk.key) { met.add(talk.key); persist(); }
   $('talk-next').textContent = talk.next === talk.lines.length ? 'Walk on' : 'Next';
 }
 /** "terms" are the words that led here from the map, and "done" is what closing the page brings back. */
@@ -145,6 +201,8 @@ function openById(id: string, terms: string[] = [], done = back) {
     write: () => keep(`${entry.title}\n${entry.question}`),
     test: () => openWordTest(keep, back),
     chance: () => openPackets(keep, back),
+    finds: () => showFinds(),
+    life: () => showMap({ ...freshView('life'), to: `life-${chapterOf(life, entry.when[0]).id}` }),
   }, done, terms);
 }
 function showMap(view: MapView) {
@@ -154,10 +212,11 @@ function showMap(view: MapView) {
     read: [...read], met: [...met],
     // Saves from before the map kept no note of having been below, but having read something there proves it.
     down: LEVELS.map((l) => l.id).filter((id) => save.down.includes(id) || [...read].some((r) => WHERE.get(r)?.area.id === id)),
+    finds: save.finds.length,
     here: under ? { map: below.level.id, x, y } : { map: world.map.id, x: world.x, y: world.y },
   };
   // A page opened from the map leads back to it, unless something else has opened in the meantime.
-  openMap(view, known, shades, touch, (id, terms) => openById(id, terms, () => (sheetOpen() ? back() : showMap(view))), back);
+  openMap(view, known, shades, touch, (id, terms) => openById(id, terms, () => (sheetOpen() ? back() : showMap(view))), () => showFinds(() => (sheetOpen() ? back() : showMap(view))), back);
 }
 function note(text: string) {
   save.notebook = `${save.notebook.trimEnd()}${save.notebook.trim() ? '\n\n' : ''}${text}`;
@@ -166,9 +225,18 @@ function note(text: string) {
 function notebook() {
   openNotebook(() => save.notebook, (t) => { save.notebook = t; persist(); }, back);
 }
-function announce(text: string) {
+/** What a place was to Jung, and when. */
+function placeLine(id: string) {
+  const p = life.places[id];
+  return p?.years ? `${p.what}, ${p.years}` : '';
+}
+/** Where to open his life from a board: the time he came to this place. */
+const firstChapter = (place: string) => `life-${chapterOf(life, parseInt(life.places[place]?.years?.match(/\d{4}/)?.[0] ?? '1875', 10)).id}`;
+function announce(text: string, more = '') {
   const el = $('where');
-  el.textContent = text;
+  el.replaceChildren(text);
+  if (more) { const small = document.createElement('small'); small.textContent = more; el.append(small); }
+  el.classList.toggle('long', !!more);
   el.classList.remove('shown');
   void el.offsetWidth; // restart the animation
   el.classList.add('shown');
@@ -187,6 +255,14 @@ function prompt(now: number) {
 }
 
 $('talk-next').addEventListener('click', act);
+$('talk-yes').addEventListener('click', () => settle(true));
+$('talk-no').addEventListener('click', () => settle(false));
+addEventListener('keydown', (e) => {
+  if (!choosing || sheetOpen()) return;
+  const action = actionFor(settings.keys, e.code, false);
+  if (action === 'left' || action === 'up') $('talk-yes').focus();
+  if (action === 'right' || action === 'down') $('talk-no').focus();
+});
 $('wake').addEventListener('click', wake);
 $('open-map').addEventListener('click', () => showMap(freshView(mapView.order)));
 $('open-notebook').addEventListener('click', notebook);
@@ -234,7 +310,8 @@ $('start').addEventListener('click', () => {
   helpUntil = performance.now() + 12_000;
   sound.begin();
   canvas.focus();
-  announce(under ? below.level.plan.name : world.map.name);
+  lastPlace = under ? below.level.id : world.place.id;
+  announce(under ? below.level.plan.name : world.map.name, placeLine(lastPlace));
 });
 
 const asleep = levelById(save.at?.map);

@@ -18,13 +18,13 @@ export function openAbout(palette: Palette, settings: Settings, hasKeys: boolean
   const to = (action: Parameters<typeof keysFor>[1]) => keysFor(settings, action);
   openSheet('About and sources', 'about', (close) => [
     h('h2', null, 'About and sources'),
-    h('p', null, 'You are a visitor. There is nothing to win, no order to follow, and no harm in missing things.'),
+    h('p', null, 'You are a visitor. There is nothing to win, no order to follow, and no harm in missing things. If you’d like to know when all this was, there’s a board at the hospital, at the house and at the tower with Jung’s life on it, year by year. The map has it too.'),
     ...(hasKeys ? [
       h('p', null, `To walk, use ${walk === 'arrow keys' ? 'the arrow keys' : walk}${orWalk ? `, or ${orWalk === 'arrow keys' ? 'the arrow keys' : orWalk}` : ''}. To look at whatever you’re facing: ${to('look')}. For the map, where you can find anything you’ve read again: ${to('map')}. For your notebook: ${to('notebook')}.`),
-      h('p', null, `Two rooms lead into a dream, and the map says which ones. There, up and down climb the ladders. To jump: ${to('jump')} (hold it to jump higher). To look: ${keyName(lookBelow(settings.keys)!, settings.names)}. You can’t get hurt there. Escape, or the Wake up button, takes you back at any moment.`),
+      h('p', null, `Two rooms lead into a dream. On the map they are question marks until you’ve been there. There, up and down climb the ladders. To jump: ${to('jump')} (hold it to jump higher). To look: ${keyName(lookBelow(settings.keys)!, settings.names)}. You can’t get hurt there. Escape, or the Wake up button, takes you back at any moment.`),
     ] : [
       h('p', null, 'Slide your thumb over the cross to walk, and tap Look when you’re facing something. The map finds anything you’ve read again.'),
-      h('p', null, 'Two rooms lead into a dream, and the map says which ones. There, up and down climb the ladders, and there is a button to jump (hold it to jump higher). You can’t get hurt there. The Wake up button takes you back at any moment.'),
+      h('p', null, 'Two rooms lead into a dream. On the map they are question marks until you’ve been there. There, up and down climb the ladders, and there is a button to jump (hold it to jump higher). You can’t get hurt there. The Wake up button takes you back at any moment.'),
     ]),
     h('p', null, 'Sound, larger text, less movement and other keys are under ', h('button', { type: 'button', class: 'inline', onclick: () => { close(); hooks.settings(); } }, 'Settings'), '.'),
     h('h3', null, 'What the marks mean'),
@@ -32,6 +32,7 @@ export function openAbout(palette: Palette, settings: Settings, hasKeys: boolean
     h('p', null, 'A mark floats over anything you haven’t read yet. On the map, the numbers you’ve read are filled in and the rest are hollow.'),
     h('h3', null, 'What is made up'),
     h('p', null, 'The buildings are not floor plans of the real Burghölzli, of the house in Küsnacht or of the tower in Bollingen. What stands on the desks was put there by us, and so were the stones: what is carved on them we describe, but how they look here, and where they stand, is our own. The porter, the nurse, the postman and everyone else you can talk to are invented, and they never tell you facts. Real people don’t speak in this game. You read what they wrote, or what others wrote about them.'),
+    h('p', null, 'Now and then something is lying on your path outside. That is chance, and nothing else: a coin is tossed each time you step into the open, and which thing it is, and where, are drawn by lot. The game never looks at what you’ve read. The map keeps a list, and counts how much chance alone would have made fit.'),
     h('p', null, 'The music and every other sound are ours too, worked out by the game while you play. No tune is taken from anywhere, and none is meant to be what Jung heard. Everything goes quiet during the word test, because that one measures time.'),
     h('p', null, 'The boathouse and the descent under it are our invention: a set to walk through, not a map of anyone’s mind. Jung described the figures you meet there. How they look is our own drawing, and no picture is copied from the Red Book.'),
     h('p', null, 'The house you can dream at the Burghölzli follows the last and longest version of what Jung said he dreamt: the salon, the brick floor, the Roman cellar, the ring in the slab, the cave and the two skulls. That it gets darker on the way down he said of the dream, and that it gets narrower he wrote later, about the same house. The attic isn’t his, and neither is the furniture. That you get there from a bed in the hospital was our idea.'),
