@@ -9,6 +9,8 @@ export interface Source {
   year: number;
   url: string;
   where: string;
+  /** What a reader without a library card finds behind the link. Left out where we couldn't tell. */
+  access?: 'free' | 'paid';
   /** Plain text used by scripts/check-quotes.ts. Required before a source may be quoted. */
   textUrl?: string;
   checked: Checked;

@@ -110,7 +110,7 @@ async function visitEverything(list: typeof things) {
     const page = await open(wide, { read: [], notebook: '', at: spot });
     await page.click('#start');
     await page.waitForTimeout(80);
-    if (['1', '6', 'q', 'a', 'x', '9'].includes(ch)) await page.screenshot({ path: shot(`world-${map.id}-${ch}`) });
+    if (['1', '6', 'q', 'a', 'i', 'x', '9'].includes(ch)) await page.screenshot({ path: shot(`world-${map.id}-${ch}`) });
     await page.keyboard.press('Space');
     await seeThrough(page, thing, `${map.id} "${ch}"`, 'Space');
     await page.context().close();
@@ -123,7 +123,7 @@ async function seeThrough(page: any, thing: Sight, where: string, next: string) 
     check((await page.locator('.entry h2').textContent({ timeout: 3000 })) === entry.title, `${thing.id}: opens`);
     check((await page.locator('.entry .sources li').count()) > 0, `${thing.id}: lists sources`);
     check(await page.evaluate(() => { const d = document.querySelector('dialog')!; return d.scrollWidth <= d.clientWidth; }), `${thing.id}: fits its width`);
-    if (['complex', 'shoemaker', 'africa', 'philemon', 'types', 'redbook'].includes(thing.id)) await page.screenshot({ path: shot(`entry-${thing.id}`) });
+    if (['complex', 'shoemaker', 'africa', 'page9', 'presidency', 'october1913', 'philemon', 'types', 'redbook'].includes(thing.id)) await page.screenshot({ path: shot(`entry-${thing.id}`) });
     await page.keyboard.press('Escape');
     await page.waitForSelector('dialog', { state: 'detached', timeout: 2000 }).catch(() => problems.push(`${thing.id}: Escape should close it`));
     return;

@@ -213,21 +213,19 @@
     "grade": "documented",
     "body": [
       {
-        "text": "In the year Hitler came to power, Jung became president of the General Medical Society for Psychotherapy and editor of its journal, the Zentralblatt für Psychotherapie. He made it a condition that the society be rebuilt as an international and politically neutral body, outside the laws that brought German organisations into line with Nazism.",
-        "cites": [
-          { "s": "lammers2012", "at": "abstract" },
-          { "s": "moriarty2021", "at": "abstract" }
-        ]
+        "text": "The issue of December 1933 names Jung as editor. In June he had taken over the General Medical Society for Psychotherapy, after its president resigned. His opening page says that psychotherapy has nothing to do with politics. A few lines further on he writes that the differences between Germanic and Jewish psychology, long known to people of insight, “sollen nicht mehr verwischt werden”: they are no longer to be blurred. He adds that he means no lower opinion of the Semitic kind.",
+        "cites": [{ "s": "zfp1933", "at": "Jung’s foreword, pp. 139–140; report, p. 142" }]
       },
       {
-        "text": "In Germany it was a threatened profession with ambitions, and it did well out of being led by a relative of Hermann Göring. Jung had ambitions too. Besides keeping psychotherapy alive there and keeping it in touch with other countries, William Schoenl shows, he wanted his own school to gain ground.",
-        "cites": [
-          { "s": "cocks1997", "at": "abstract" },
-          { "s": "schoenl2016", "at": "abstract" }
-        ]
+        "text": "Turn the page. M. H. Göring, leader of the new German society, expects every member who writes or speaks to have worked through Hitler’s Mein Kampf and to accept it as a foundation. The managing editor closes with an announcement. The next congress will serve a Germanic science of the soul, just as the editor’s foreword announces it for the journal.",
+        "cites": [{ "s": "zfp1933", "at": "pp. 140–141 and 144" }]
       },
       {
-        "text": "In 1934 he worked with a Zurich lawyer, Wladimir Rosenbaum, to soften what the anti-Jewish laws did to German Jewish colleagues. In that first period he also said things now and then that Schoenl, who does not think he was antisemitic as the Nazis were, calls antisemitic all the same.",
+        "text": "In May 1934 an international society was founded above the national ones, and it elected Jung its president. Its statutes, which he had drafted, call it “eine politisch und konfessionell neutrale internationale Organisation”, politically and religiously neutral. A note under that same article says that it does not cover the internal affairs of the national groups. Germany was one of those.",
+        "cites": [{ "s": "zfp1934c", "at": "minutes, p. 134; statutes, art. 2, p. 135" }]
+      },
+      {
+        "text": "That neutrality had been his condition for taking the post, Ann Lammers writes. In 1934 he also worked with a Zurich lawyer, Wladimir Rosenbaum, to soften what the anti-Jewish laws did to German Jewish colleagues. And he wanted his own school to gain ground in Germany, as William Schoenl shows.",
         "cites": [
           { "s": "lammers2012", "at": "abstract" },
           { "s": "schoenl2016", "at": "abstract" }
@@ -236,8 +234,33 @@
     ],
     "question": "At what point does staying in the room in order to help become lending the room your name?",
     "further": [
+      { "s": "zfp1933", "note": "The issue itself, in German. Jung’s foreword is on page 139, Göring’s call on page 140." },
       { "s": "lammers2012", "note": "Works from letters of the 1930s that had not been published before, some of them printed in translation." },
       { "s": "cocks1997", "note": "The history of the whole profession under Nazism. Jung is one figure in it, not the centre." }
+    ]
+  },
+  {
+    "id": "page9",
+    "title": "Page 9",
+    "grade": "documented",
+    "body": [
+      {
+        "text": "The first issue of 1934 opens with an article by the editor himself, on the state of psychotherapy. On page 9 Jung compares two peoples. The Jews belong to a cultivated race some three thousand years old, he writes, and like educated Chinese they are conscious over a wider range than the young Germanic peoples, whom he calls we. But the Jew, as a relative nomad, has never created a cultural form of his own and presumably never will, since all his instincts and gifts need a more or less civilised host people to unfold in.",
+        "cites": [{ "s": "zfp1934a", "at": "p. 9" }]
+      },
+      {
+        "text": "“Das arische Unbewußte hat ein höheres Potential”, he goes on: the Aryan unconscious has a higher potential than the Jewish. He calls that the advantage and the drawback of a youth not yet wholly estranged from barbarism. It was a grave mistake, in his view, to apply Jewish categories, which don’t even hold for all Jews, to Christian Germans and Slavs.",
+        "cites": [{ "s": "zfp1934a", "at": "p. 9" }]
+      },
+      {
+        "text": "Freud and his Germanic followers did not know the Germanic soul, he writes. Has the mighty phenomenon of National Socialism taught them better, “auf den eine ganze Welt mit erstaunten Augen blickt”, at which a whole world looks with astonished eyes? His own warnings had been suspected of antisemitism for decades. That suspicion, he says, came from Freud.",
+        "cites": [{ "s": "zfp1934a", "at": "p. 9" }]
+      }
+    ],
+    "question": "Read the first paragraph again with a people you belong to in the place of the Jews. At which word do you stop?",
+    "further": [
+      { "s": "zfp1934a", "note": "The article itself, in German. Read the whole of page 9, not only the line about potential." },
+      { "s": "burston2025", "note": "Weighs his publications, speeches and letters on this point." }
     ]
   },
   {
@@ -287,29 +310,29 @@
         "cites": [{ "s": "cp1920", "at": "ch. XIV, p. 434" }]
       },
       {
-        "text": "In 1988 Farhad Dalal argued that this is no slip of the pen. Such views, in Dalal’s reading, are built into the foundations of two of the main ideas: the collective unconscious and individuation.",
-        "cites": [{ "s": "dalal1988", "at": "abstract" }]
+        "text": "It was no slip. In an essay that came out in English in 1928 he traces the American laugh, walk, dance and music to “the great influence of the negro”, and doesn’t find it unfavourable. Africa is another matter. The white man is in the minority there, and “if he submits to the primitive influence he is already lost”.",
+        "cites": [{ "s": "contributions1928", "at": "“Mind and the Earth”, pp. 136–137" }]
       },
       {
-        "text": "Thirty years later, in November 2018, thirty-five Jungian clinicians and academics published an open letter in the journal that had printed Dalal. No adequate acknowledgement or apology had come from their field, they wrote. They named harm to the people Jung had written about, and racism in the structure of Jungian organisations.",
-        "cites": [
-          { "s": "openletter2019", "at": "abstract" },
-          { "s": "samuels2019", "at": "abstract" }
-        ]
+        "text": "In the manuscript about his African journey, never published, he can turn it around as well. White Americans, he notes, project many of their own mistakes onto Black people and so come by a very clean conscience. Giovanni Sorge, who quotes this, finds both in him: racism as the place he starts from, and a constant questioning of the white man’s superiority.",
+        "cites": [{ "s": "sorge2019", "at": "pp. 9, 11 and 17" }]
       },
       {
-        "text": "Giovanni Sorge read the manuscript Jung wrote about his African journey of 1925–26, which has not been published. He finds the common equation of so-called primitive people with children and the mentally ill, and beside it doubt about the superiority of the white man. Andrew Samuels, who signed the letter, has no patience with the defence that Jung was only a man of his time.",
+        "text": "Farhad Dalal argued in 1988 that such views are built into the foundations of two main ideas: the collective unconscious and individuation. Thirty years later thirty-five people from the field signed an open letter, most of them Jungian analysts. They regretted having taken so long, and called on their field “to accept responsibility for correcting and changing theories that harm people of colour”. One of them, Andrew Samuels, has no patience with the defence that Jung was only a man of his time.",
         "cites": [
-          { "s": "sorge2024", "at": "abstract" },
+          { "s": "dalal1988", "at": "abstract" },
+          { "s": "openletter2019", "at": "the letter" },
+          { "s": "samuels2019", "at": "abstract" },
           { "s": "samuels2025", "at": "abstract" }
         ]
       }
     ],
     "question": "The idea many people love and the sentence nobody would defend are in the same chapter. What do you do with the chapter?",
     "further": [
-      { "s": "openletter2019", "note": "The letter itself, with what its writers propose to do." },
-      { "s": "dalal1988", "note": "The paper it answers, thirty years late." },
-      { "s": "sorge2024", "note": "Uses the unpublished African manuscript. Doesn’t acquit him." }
+      { "s": "openletter2019", "note": "The whole letter, with the names. Two pages." },
+      { "s": "sorge2024", "note": "Uses the unpublished African manuscript. Takes Jung seriously and doesn’t acquit him." },
+      { "s": "dalal1988", "note": "The paper the letter answers, thirty years late." },
+      { "s": "contributions1928", "note": "“Mind and the Earth”, from page 99. Judge the tone for yourself." }
     ]
   },
   {
@@ -318,10 +341,12 @@
     "grade": "documented",
     "body": [
       {
-        "text": "From 1913 Jung wrote down what he met in fantasies he had brought on deliberately. He worked it up by hand, in German, in the manner of a medieval manuscript, with his own paintings, and was still at it around 1930. He called it Liber Novus. Everyone else calls it the Red Book.",
+        "text": "From 1913 Jung wrote down what he met in fantasies he had brought on deliberately. He worked it up by hand, in German, in the manner of a medieval manuscript, with his own paintings, and was still at it around 1930. He called it Liber Novus. Everyone else calls it the Red Book. The paintings were not to be called art. He refused the word: he had only used the means of art to give the unconscious a shape.",
         "cites": [
           { "s": "mcniff2011", "at": "text of the review" },
-          { "s": "shamdasani2010", "at": "abstract" }, { "s": "lopes2024", "at": "abstract" }
+          { "s": "shamdasani2010", "at": "abstract" },
+          { "s": "lopes2024", "at": "abstract" },
+          { "s": "incekara2024", "at": "section Hallucinations" }
         ]
       },
       {
@@ -358,17 +383,21 @@
         ]
       },
       {
-        "text": "He had been afraid that he was losing his mind. Those who have studied it don’t agree on what to call it. Lucinda Hill writes of a breakdown that lasted from 1912 to 1916. Fatih Incekara and Jan Dirk Blom went through the published journals and see no psychosis. They see a man with extraordinarily vivid mental images, something for which there was no word at the time.",
+        "text": "He was thirty-eight and afraid that he was losing his mind. In Freud’s circle some were sure of it: Freud wrote to colleagues that Jung was “crazy”, and Ernest Jones called him “mentally deranged to a serious extent”. In 1961 R. F. C. Hull, the translator of his Collected Works, read the Red Book, still unpublished, and called it “the work of a lunatic”.",
+        "cites": [{ "s": "incekara2024", "at": "introduction, quoting the letters and Deirdre Bair’s biography" }]
+      },
+      {
+        "text": "Researchers still don’t agree on what to call it. Lucinda Hill writes of a breakdown that lasted from 1912 to 1916. Fatih Incekara and Jan Dirk Blom went through the published journals. Some of what he reports, above all the hallucinations by day, does fall under psychotic symptoms, they write. But symptoms are not yet a disorder, and they don’t see one here. They see a man with extraordinarily vivid mental images, something for which there was no word at the time.",
         "cites": [
-          { "s": "ferrell2015", "at": "abstract" },
           { "s": "lhill2022", "at": "abstract" },
-          { "s": "incekara2024", "at": "abstract" }
+          { "s": "ferrell2015", "at": "abstract" },
+          { "s": "incekara2024", "at": "sections Hallucinations and Discussion" }
         ]
       }
     ],
     "question": "If an image came to you that strongly, whom would you tell? What would you want that person not to say?",
     "further": [
-      { "s": "incekara2024", "note": "Two researchers read his journals for what he saw, heard and sensed, and in what state he was at the time. Free to read." },
+      { "s": "incekara2024", "note": "Two researchers read his journals for what he saw, heard and sensed, and in what state he was at the time." },
       { "s": "odajnyk2010", "note": "How he himself tied the visions to the war." }
     ]
   },
@@ -492,12 +521,17 @@
           { "s": "boechat2017", "at": "abstract" },
           { "s": "boccassini2025", "at": "abstract" }
         ]
+      },
+      {
+        "text": "Neither of them stayed who they were. Later, Incekara and Blom write, Jung recognised the wise old Philemon in this Elijah, and his own soul in the young Salome.",
+        "cites": [{ "s": "incekara2024", "at": "section Hallucinations" }]
       }
     ],
     "question": "If two people who have never met turned up side by side in a dream of yours, who would they be?",
     "further": [
       { "s": "boechat2017", "note": "How the Red Book is put together. Useful before you open it." },
-      { "s": "boccassini2025", "note": "The ancestry of the figures, as far back as Jung tried to trace it." }
+      { "s": "boccassini2025", "note": "The ancestry of the figures, as far back as Jung tried to trace it." },
+      { "s": "incekara2024", "note": "What he saw and heard, sorted by what a psychiatrist would call it today." }
     ]
   },
   {
@@ -510,12 +544,19 @@
         "cites": [{ "s": "lopes2024", "at": "abstract" }]
       },
       {
+        "text": "On hot summer days in June 1916 he saw and heard Philemon in his garden, in daylight, and talked with him there. Two researchers who went through the journals, Fatih Incekara and Jan Dirk Blom, count this among the hallucinations, not among the vivid mental images that explain a good part of the rest.",
+        "cites": [{ "s": "incekara2024", "at": "section Hallucinations" }]
+      },
+      {
         "text": "From him the line runs on to what Jung later described as the archetype of the wise old man. First came the figure, then the theory.",
         "cites": [{ "s": "lopes2024", "at": "abstract" }]
       }
     ],
     "question": "When you give yourself good advice, whose voice is it in? Which books has that voice been reading?",
-    "further": [{ "s": "lopes2024", "note": "Follows Philemon from the Roman poem to the Red Book." }]
+    "further": [
+      { "s": "lopes2024", "note": "Follows Philemon from the Roman poem to the Red Book." },
+      { "s": "incekara2024", "note": "What he saw and heard, sorted by what a psychiatrist would call it today." }
+    ]
   },
   {
     "id": "dead",
@@ -527,16 +568,25 @@
         "cites": [{ "s": "ghill2025", "at": "abstract" }]
       },
       {
-        "text": "Ginny Hill thinks these pages set him the work of the second half of his life: making the Red Book, and founding a community around his psychology. The same study asks how far he took one of his dreams about the dead as a prompt to begin his relationship with Toni Wolff.",
-        "cites": [{ "s": "ghill2025", "at": "abstract" }]
+        "text": "Some weeks later, on a Sunday at the end of January 1916, the front doorbell began to ring and there was nobody there. That is how he told it in his old age. “The whole house was filled as if there were a crowd present, crammed full of spirits.” What in the world is this, he asked himself, and they answered in chorus.",
+        "cites": [{ "s": "sermons1916", "at": "Lance S. Owens’s introduction, quoting Memories, Dreams, Reflections" }]
       },
       {
-        "text": "It wasn’t the first time. In 1899 and 1900 he had sat at a table where dead relatives were said to speak, and then he made it his medical dissertation.",
-        "cites": [{ "s": "cp1920", "at": "ch. I, p. 16" }, { "s": "shamdasani2015", "at": "abstract" }]
+        "text": "Their answer became the opening of a small book: “The dead came back from Jerusalem, where they found not what they sought.” He had it printed in 1916, under the name of a Gnostic teacher from Alexandria. It was never for sale. He gave it to friends and students, and it was the only part of the Red Book material that he let into wider circulation.",
+        "cites": [{ "s": "sermons1916", "at": "Sermo I; introduction" }]
+      },
+      {
+        "text": "Ginny Hill thinks that the weeks around that winter set him the work of the second half of his life: making the Red Book, and founding a community around his psychology. The dead themselves were no strangers to him. In 1899 and 1900 he had sat at a table where dead relatives were said to speak, and then he made it his medical dissertation.",
+        "cites": [
+          { "s": "ghill2025", "at": "abstract" },
+          { "s": "cp1920", "at": "ch. I, p. 16" },
+          { "s": "shamdasani2015", "at": "abstract" }
+        ]
       }
     ],
     "question": "Whom would you let speak, if it could only be one sentence?",
     "further": [
+      { "s": "sermons1916", "note": "The Seven Sermons in full, in the old translation. Strange, and an evening’s reading." },
       { "s": "ghill2025", "note": "Goes through the first volumes of the journals, dream by dream." },
       { "s": "shamdasani2015", "note": "The séances of his student years, and how they stayed with him." }
     ]

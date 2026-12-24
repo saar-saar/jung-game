@@ -17,8 +17,11 @@ export function markImage(grade: Grade, palette: Palette) {
   return canvas;
 }
 
+const ACCESS = { free: 'free to read', paid: 'paid access' };
+const access = (s: Source) => s.access ? ` (${ACCESS[s.access]})` : '';
+
 export function sourceLine(s: Source) {
-  return [`${s.author}, `, h('cite', null, s.title), `, ${s.detail}. `, h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.where), '. '];
+  return [`${s.author}, `, h('cite', null, s.title), `, ${s.detail}. `, h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.where), `${access(s)}. `];
 }
 export const checkedLine = (s: Source) => h('span', { class: 'checked' }, CHECKED[s.checked]);
 
@@ -53,7 +56,7 @@ export function openEntry(entry: Entry, palette: Palette, actions: { write(): vo
         h('h3', null, 'Read further'),
         h('ul', null, entry.further.map((f) => {
           const s = source(f.s);
-          return h('li', null, h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.title), ` (${s.author.replace(/ \(ed\.\)$/, '')}, ${s.year}). ${f.note}`, s.checked === 'unopened' && h('span', { class: 'checked' }, ` ${CHECKED.unopened}`));
+          return h('li', null, h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.title), ` (${s.author.replace(/ \(ed\.\)$/, '')}, ${s.year}${s.access ? `, ${ACCESS[s.access]}` : ''}). ${f.note}`, s.checked === 'unopened' && h('span', { class: 'checked' }, ` ${CHECKED.unopened}`));
         })),
         h('h3', null, 'Sources'),
         h('ol', { class: 'sources' }, order.map((id, i) => h('li', { id: `source-${i + 1}`, tabindex: '-1' }, sourceLine(source(id)), source(id).checked === 'passages' && h('span', { class: 'at' }, `Used here: ${places(id)}. `), checkedLine(source(id))))))),
