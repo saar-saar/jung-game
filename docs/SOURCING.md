@@ -36,7 +36,12 @@ Some twenty places said more than their source, or something slightly different.
 - a page number that stops one page too early
 - “nothing we have read says so”. Look in all the sources, not only in the one the paragraph cites. The page on Siegfried said this of the link with Sabina Spielrein, while Saban, p. 174, discusses it. The second reading missed that, because it laid each paragraph beside its own source only.
 
-The pages on the shadow, the anima and the archetypes were written after that reading, from the sources opened beside them. Nobody has gone over them a second time.
+The pages on the shadow, the anima and the archetypes came later and were read a second time on the same day, 14 paragraphs in all. Quotations, years and page numbers held. In nine places the text said more or less than its source. New kinds of slip:
+
+- a condition dropped (“very moral people are hard to live with”; Jung says it of those who don’t know their shadow)
+- a harsh view made kinder than it was (Jung’s animus doesn’t just want to be right, it insists on the last word)
+- two things run together because they share a word (the shadow in the dream is Jung’s second personality, not yet the shadow of his theory)
+- a study’s average reported without the cases that went the other way
 
 ## Religion
 
@@ -74,7 +79,7 @@ Read on 24 December 2026. This is our own reading, not legal advice.
 What that comes to here:
 
 - Every quotation stands in a paragraph that discusses it, in quotation marks, with author, title and place one click away.
-- None is longer than 40 words. Together they are 1692 of the 15,836 words on the pages, about one in nine. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
+- None is longer than 40 words. Together they are 1692 of the 15,960 words on the pages, about one in nine. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
 - *Psychology and Religion* (1938) and *The Integration of the Personality* (1939) are quoted from scans that libraries put on the Internet Archive. The first is marked there as in the public domain, the second carries no such mark. We treat both as protected.
 - Only published texts are quoted. The *Red Book* is quoted only by way of articles that quote it.
 
