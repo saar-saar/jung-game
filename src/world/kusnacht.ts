@@ -4,12 +4,14 @@ export const kusnacht: Place = {
   id: 'kusnacht',
   name: 'Küsnacht',
   palette: ['#1a1f3d', '#4a5789', '#a0aecb', '#e9ecec'],
+  tune: 'house',
   start: { map: 'garden', x: 1, y: 11, facing: 'right' },
   front: { map: 'garden', at: [16, 1] },
   maps: [
     {
       id: 'garden',
       name: 'Küsnacht',
+      air: ['water', 'birds'],
       rows: [
         '#################################',
         '#..T....RRRRRRR<^>RRRRRRR...,...#',
@@ -55,6 +57,7 @@ export const kusnacht: Place = {
     {
       id: 'hall',
       name: 'Ground floor',
+      air: ['clock'],
       rows: [
         'WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW',
         'WMvMMvMMMFWMMMMuMMMMWMMvMMvMMMW',
@@ -141,6 +144,7 @@ export const kusnacht: Place = {
     {
       id: 'boathouse',
       name: 'The boathouse',
+      air: ['water'],
       rows: [
         'WWWWWWWWWWW',
         'WM/MMMMMvMW',

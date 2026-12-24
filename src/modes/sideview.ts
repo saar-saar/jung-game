@@ -4,6 +4,7 @@ import { gradeMark } from '../art/marks.ts';
 import type { Pixels } from '../art/pixels.ts';
 import type { Grade } from '../content-types.ts';
 import { cellAt, descent, layerAt, markAt, marksBelow, type Layer } from '../world/descent.ts';
+import type { Effect, Ground } from '../sound/synth.ts';
 import type { Sight, Thing } from '../world/types.ts';
 import { BODY_H, bodyAt, CELL, cellOf, centre, holds, step, type Body, type Held } from './body.ts';
 import { bobAt, drawTag } from './marks.ts';
@@ -17,7 +18,9 @@ interface Hooks {
   /** Walked or climbed out. The screen is dark at that moment. */
   onOut(door: Extract<Thing, { kind: 'door' }>): void;
   markFor(entryId: string): Grade | null;
-  reducedMotion: boolean;
+  onStep(ground: Ground): void;
+  onSound(name: Effect): void;
+  readonly reducedMotion: boolean;
 }
 
 /** Below the boathouse: seen from the side, with jumping and climbing. Everything that moves is worked out in body.ts. */
@@ -64,8 +67,16 @@ export class SideView {
     }
     this.fade = Math.max(0, this.fade - dt / 260);
     const before = this.body.x + this.body.y;
+    const { ground, climbing, vy } = this.body;
+    const paces = Math.floor(this.walked / 18);
     for (this.spare += dt / 1000; this.spare >= STEP_S; this.spare -= STEP_S) step(this.body, held, cellAt, STEP_S);
     this.walked += Math.abs(this.body.x + this.body.y - before);
+    if (Math.floor(this.walked / 18) > paces) {
+      if (this.body.climbing) this.hooks.onSound('rung');
+      else if (this.body.ground && ground) this.hooks.onStep(this.layer.look === 'deep' ? 'stone' : 'wood');
+    }
+    if ((ground || climbing) && !this.body.ground && this.body.vy < -60) this.hooks.onSound('jump');
+    if (!ground && !climbing && this.body.ground && vy > 120) this.hooks.onSound('land');
     const [x, y] = cellOf(this.body);
     const here = markAt(x, y)?.thing;
     if (here?.kind === 'door') this.leave(here);

@@ -5,12 +5,14 @@ export const bollingen: Place = {
   id: 'bollingen',
   name: 'Bollingen',
   palette: ['#2b1d1a', '#7a5340', '#c9a574', '#f3e6c4'],
+  tune: 'tower',
   start: { map: 'tower', x: 1, y: 10, facing: 'right' },
   front: { map: 'tower', at: [17, 1] },
   maps: [
     {
       id: 'tower',
       name: 'Bollingen',
+      air: ['water', 'birds'],
       rows: [
         '###################################',
         '#..T....,..ⅠⅡⅢⅣⅤ..,...ⅰⅱⅲ...T.....#',
@@ -76,6 +78,7 @@ export const bollingen: Place = {
     {
       id: 'hearth',
       name: 'The round tower',
+      air: ['fire'],
       rows: [
         '     WWWWW     ',
         '   WWWM4MWWW   ',

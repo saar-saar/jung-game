@@ -5,12 +5,14 @@ export const burgholzli: Place = {
   id: 'burgholzli',
   name: 'Burghölzli, Zurich',
   palette: ['#17302b', '#4a7061', '#9dba93', '#e2ecc9'],
+  tune: 'ward',
   start: { map: 'grounds', x: 14, y: 14, facing: 'up' },
   front: { map: 'grounds', at: [14, 1.5] },
   maps: [
     {
       id: 'grounds',
       name: 'Burghölzli, Zurich',
+      air: ['birds'],
       rows: [
         'RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR',
         'RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR',
@@ -71,6 +73,7 @@ export const burgholzli: Place = {
     {
       id: 'downstairs',
       name: 'Ground floor',
+      air: ['clock'],
       rows: [
         'WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW',
         'WMvMMvMMvMWMMMMuMMMMWMvMMvMMvMW',

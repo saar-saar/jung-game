@@ -5,7 +5,8 @@ A walkable world about the life and above all the work of C. G. Jung, from labor
 "Seeweg" (lake path) is a working title.
 
 **Playable now:** the Burghölzli in Zurich, with a word-association test you can take yourself; Küsnacht, with a descent under the boathouse; and Bollingen, with three packets of marriages drawn by lot, to set beside Jung’s astrological experiment. A path along the lake joins them, and a boat. The waking world is seen from above in four Game Boy shades, the descent from the side in the sixteen colours of an EGA screen.
-**Planned:** sound, larger text, keys of your own choice.
+**Sound and settings:** a piece of music for each place, water, birds, a fire and footsteps, all worked out in code while you play. You can set the volumes, the text size, the amount of movement and your own keys.
+**Not yet:** it isn’t online anywhere. Before that, the quotation rights need checking.
 
 ## Run it
 
@@ -18,7 +19,7 @@ npm run dev
 
 `npm run build` writes a single file, `dist/index.html`. It opens straight from disk and makes no network calls.
 
-Walk with the arrow keys or WASD, look with Space or Enter, open the map with M and the notebook with N. The map shows every room with numbered spots, filled in once you’ve read them, and searches everything you’ve read. In the descent, Space jumps, Enter looks and Escape wakes you up. On a phone there is a cross with buttons beside it.
+Walk with the arrow keys or WASD, look with Space or Enter, open the map with M and the notebook with N. The map shows every room with numbered spots, filled in once you’ve read them, and searches everything you’ve read. In the descent, Space jumps, Enter looks and Escape wakes you up. Every key except Escape can be changed under the settings button, top right. On a phone there is a cross with buttons beside it.
 
 ## Check it
 
@@ -27,6 +28,7 @@ Walk with the arrow keys or WASD, look with Space or Enter, open the map with M 
 | `npm run check` | Sourcing rules, types and unit tests. Includes a search through every position in the descent: everything can be reached and there is nowhere you can get stuck. |
 | `npm run check:quotes` | Downloads the sources and confirms every quotation word for word. Needs the network and `pdftotext`. |
 | `npm run build` then `npm run test:play` | Plays the built game in a browser (needs Playwright) and saves screenshots in `shots/`. |
+| `npm run listen` | Renders the music and every other sound to `shots/sound/`, measures how loud they are, and complains about anything silent, broken or too loud (needs Playwright). |
 
 ## Where things are
 
@@ -36,5 +38,7 @@ Walk with the arrow keys or WASD, look with Space or Enter, open the map with M 
 - `src/art/`: tiles, characters, the four evidence marks, in `below.ts` everything drawn in the descent, and in `plans.ts` the small drawings on the map.
 - `src/world/rooms.ts` and `src/search.ts`: what the map lists, and how it finds things back. Both follow from the maps and the content, so new entries appear by themselves. A new place also needs a spot on the lake (`ON_LAKE` in `plans.ts`).
 - `src/modes/`: walking (`topdown.ts`), and running, jumping and climbing (`sideview.ts`, with the physics in `body.ts`).
+- `src/sound/`: `music.ts` holds the five pieces, written as steps of a scale; `synth.ts` is the instrument; `sound.ts` decides what plays when. Which piece belongs to a place (`tune`) and what you hear around you (`air`) stand with the maps.
+- `src/engine/settings.ts` and `src/ui/settings.ts`: the settings, and their page.
 - `docs/SOURCING.md`: the rules for what may go in.
 - `docs/PRINT-CHECKS.md`: what still has to be checked by hand, and what was left out because of it.

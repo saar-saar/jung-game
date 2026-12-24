@@ -13,11 +13,14 @@ const VISITOR: Look = { hair: 1, coat: 2, legs: 0 };
 interface Hooks {
   onThing(thing: Sight): void;
   onArrive(map: WorldMap, place: Place): void;
+  /** Sets foot on a square, or goes through a door on it. The tile says what that sounds like. */
+  onStep(tile: string): void;
+  onWay(tile: string): void;
   /** Stepped onto the way down. The screen is dark at that moment. */
   onDescent(): void;
   /** The evidence mark to float over an entry, or null once it has been read. */
   markFor(entryId: string): Grade | null;
-  reducedMotion: boolean;
+  readonly reducedMotion: boolean;
 }
 
 /** Walking about, seen from above. One square at a time, like the Game Boy games it borrows from. */
@@ -83,7 +86,7 @@ export class TopDown {
       this.progress = Math.min(1, this.progress + dt / STEP_MS);
       if (this.progress < 1) return;
       const thing = thingAt(this.map, this.x, this.y);
-      if (thing?.kind === 'door') { this.pending = () => this.arrive(thing); return; }
+      if (thing?.kind === 'door') { this.hooks.onWay(tileAt(this.map, this.x, this.y)); this.pending = () => this.arrive(thing); return; }
       if (thing?.kind === 'descent') { this.pending = () => this.hooks.onDescent(); return; }
     }
     if (!held) return;
@@ -94,6 +97,7 @@ export class TopDown {
     this.y += dy;
     this.progress = 0;
     this.foot = this.foot === 1 ? 2 : 1;
+    this.hooks.onStep(tileAt(this.map, this.x, this.y));
   }
 
   /** What the player is facing, if it is something to look at. */

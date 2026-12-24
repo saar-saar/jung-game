@@ -4,16 +4,21 @@ import type { Palette } from './art/pixels.ts';
 import { entries } from './content.ts';
 import { Input } from './engine/input.ts';
 import { empty, load, store } from './engine/save.ts';
+import { keyName, keysFor, learnNames, loadSettings, lookBelow, storeSettings, TEXT_SIZES, walkingKeys } from './engine/settings.ts';
 import { cellOf } from './modes/body.ts';
 import { SideView } from './modes/sideview.ts';
 import { TopDown } from './modes/topdown.ts';
+import { groundOf, wayOf } from './sound/ground.ts';
+import { Sound } from './sound/sound.ts';
 import { openAbout } from './ui/about.ts';
 import { openWordTest } from './ui/association.ts';
 import { openPackets } from './ui/chance.ts';
-import { sheetOpen } from './ui/dom.ts';
+import { sheetOpen, watchSheets } from './ui/dom.ts';
 import { freshView, openMap, type MapView } from './ui/map.ts';
 import { openNotebook } from './ui/notebook.ts';
 import { openEntry } from './ui/reader.ts';
+import { openSettings } from './ui/settings.ts';
+import { descent, type Layer } from './world/descent.ts';
 import { PLACES } from './world/places.ts';
 import { BELOW, keyFor, WHERE } from './world/rooms.ts';
 import type { Sight } from './world/types.ts';
@@ -25,7 +30,11 @@ const save = load();
 const read = new Set(save.read);
 const met = new Set(save.met);
 const touch = matchMedia('(pointer: coarse)').matches;
-const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const wantsCalm = matchMedia('(prefers-reduced-motion: reduce)');
+const settings = loadSettings();
+const sound = new Sound(settings);
+/** How many half steps the music sinks with each layer of the descent. */
+const SINK = [0, 3, 7];
 const HATCH = { map: 'boathouse', mark: '0', facing: 'down' } as const;
 
 let walking = false;
@@ -34,7 +43,10 @@ let talk: { key: string; lines: string[]; next: number } | null = null;
 let mapView = freshView();
 let shades: Palette;
 let helpUntil = 0;
+/** A phone or tablet may have a keyboard after all. */
+let hasKeys = !touch;
 
+const calm = () => settings.motion === 'less' || (settings.motion === 'device' && wantsCalm.matches);
 const free = () => walking && !talk && !sheetOpen();
 const persist = () => {
   save.read = [...read];
@@ -53,21 +65,29 @@ function paint(palette: Palette) {
 
 const world = new TopDown(PLACES, {
   onThing: look,
-  onArrive: (map, place) => { paint(place.palette); announce(map.name); persist(); },
+  onArrive: (map, place) => { paint(place.palette); announce(map.name); hear(); persist(); },
+  onStep: (tile) => sound.step(groundOf(tile)),
+  onWay: (tile) => sound.effect(wayOf(tile)),
   onDescent: () => goBelow(),
   markFor,
-  reducedMotion,
+  get reducedMotion() { return calm(); },
 }, save.at);
 const below = new SideView({
   onThing: look,
-  onLayer: (layer) => { if (walking) announce(layer.name); },
-  onOut: (door) => { setUnder(false); world.arrive(door); world.wake(); },
+  onLayer: (layer) => { if (walking) announce(layer.name); hear(layer); },
+  onStep: (ground) => sound.step(ground),
+  onSound: (name) => sound.effect(name),
+  onOut: (door) => { sound.effect('wake'); setUnder(false); world.arrive(door); world.wake(); },
   markFor,
-  reducedMotion,
+  get reducedMotion() { return calm(); },
 });
-const input = new Input({ listening: () => walking && !sheetOpen(), jumps: () => under && !talk, act, notebook, map: () => showMap(freshView(mapView.order)), wake });
+const input = new Input(settings, { listening: () => walking && !sheetOpen(), jumps: () => under && !talk, act, notebook, map: () => showMap(freshView(mapView.order)), wake });
 input.bindTouch($('cross'), $('act'), $('jump'));
 
+/** Music and surroundings for wherever you are now. */
+function hear(layer?: Layer) {
+  sound.enter(under ? { tune: 'below', air: ['cave'], lower: SINK[descent.layers.indexOf(layer ?? descent.layers[0])] } : { tune: world.place.tune, air: world.map.air ?? [] });
+}
 function setUnder(on: boolean) {
   under = on;
   document.body.classList.toggle('under', on);
@@ -80,7 +100,7 @@ function goBelow(at?: { x: number; y: number }) {
   paint(EGA_SHADES);
   below.enter(at);
   helpUntil = performance.now() + 12_000;
-  if (!at) persist();
+  if (!at) { sound.effect('down'); persist(); }
 }
 function wake() {
   if (!under || !walking) return;
@@ -108,7 +128,9 @@ function endTalk() {
 function say() {
   if (!talk) return;
   if (talk.next === talk.lines.length) { endTalk(); return back(); }
-  $('talk-line').textContent = talk.lines[talk.next++];
+  const line = talk.lines[talk.next++];
+  $('talk-line').textContent = line;
+  sound.murmur($('talk-name').textContent!, line);
   if (talk.next === talk.lines.length) { met.add(talk.key); persist(); }
   $('talk-next').textContent = talk.next === talk.lines.length ? 'Walk on' : 'Next';
 }
@@ -151,12 +173,13 @@ function announce(text: string) {
   void el.offsetWidth; // restart the animation
   el.classList.add('shown');
 }
+const walkers = () => walkingKeys(settings)!.replace(/^a/, 'A');
 /** What the keys do down here, until it's no longer news, and a nudge beside anything you can look at. */
 function prompt(now: number) {
   let text = '';
   if (under && free() && !below.busy) {
-    if (below.ahead()) text = touch ? 'Tap Look' : 'Enter to look';
-    else if (now < helpUntil) text = touch ? 'The cross walks and climbs.' : 'Arrows walk and climb. Space jumps. Escape wakes you up.';
+    if (below.ahead()) text = hasKeys ? `${keyName(lookBelow(settings.keys)!, settings.names)} to look` : 'Tap Look';
+    else if (now < helpUntil) text = hasKeys ? `${walkers()} walk and climb. ${keyName(settings.keys.jump[0], settings.names)} jumps. Escape wakes you up.` : 'The cross walks and climbs.';
   }
   const el = $('prompt');
   if (el.textContent !== text) el.textContent = text;
@@ -167,11 +190,41 @@ $('talk-next').addEventListener('click', act);
 $('wake').addEventListener('click', wake);
 $('open-map').addEventListener('click', () => showMap(freshView(mapView.order)));
 $('open-notebook').addEventListener('click', notebook);
-$('open-about').addEventListener('click', () => openAbout(shades, () => {
-  removeEventListener('pagehide', persist); // or leaving the page would put everything back
-  store(empty());
-  location.reload();
-}, back));
+$('open-about').addEventListener('click', about);
+$('open-settings').addEventListener('click', preferences);
+function about() {
+  openAbout(shades, settings, hasKeys, {
+    startOver() {
+      removeEventListener('pagehide', persist); // or leaving the page would put everything back
+      store(empty());
+      location.reload();
+    },
+    settings: preferences,
+  }, back);
+}
+function preferences() {
+  openSettings(settings, hasKeys, { changed: () => { storeSettings(settings); apply(); sound.volumes(); }, sample: () => sound.effect('door'), about }, back);
+}
+/** Puts the settings to use, except the sound, which has to wait for a click. */
+function apply() {
+  const root = document.documentElement;
+  root.style.setProperty('--text', String(TEXT_SIZES[settings.text]));
+  root.classList.toggle('large', settings.text > 1);
+  root.classList.toggle('calm', calm());
+  $('sound').textContent = settings.sound ? 'Sound is on' : 'Sound is off';
+  $('sound').setAttribute('aria-pressed', String(settings.sound));
+  $('controls-hint').textContent = !hasKeys
+    ? `Slide your thumb on the cross to walk. Tap Look when you’re ${under ? 'beside' : 'facing'} something.`
+    : under ? `${walkers()} to walk and climb, ${keyName(settings.keys.jump[0], settings.names)} to jump, ${keyName(lookBelow(settings.keys)!, settings.names)} to look.`
+      : `${walkers()} to walk, ${keysFor(settings, 'look')} to look at what you’re facing.`;
+}
+$('sound').addEventListener('click', () => { settings.sound = !settings.sound; storeSettings(settings); apply(); sound.volumes(); });
+wantsCalm.addEventListener('change', apply);
+watchSheets((label) => {
+  // Reading goes over the music. The word test measures time, so nothing may sound there. The settings are for listening.
+  sound.hush(label === null || label === 'Settings' ? 1 : label === 'Word test' ? 0 : 0.35);
+  if (label !== 'Word test') sound.effect(label === null ? 'close' : 'open');
+});
 if (save.at) $('start').textContent = 'Keep walking';
 $('start').addEventListener('click', () => {
   $('title').hidden = true;
@@ -179,6 +232,7 @@ $('start').addEventListener('click', () => {
   walking = true;
   world.lookAt = null;
   helpUntil = performance.now() + 12_000;
+  sound.begin();
   canvas.focus();
   announce(under ? 'The descent' : world.map.name);
 });
@@ -190,9 +244,12 @@ else {
   const front = world.place.front;
   if (front?.map === world.map.id) world.lookAt = front.at;
 }
-$('controls-hint').textContent = touch
-  ? `Slide your thumb on the cross to walk. Tap Look when you’re ${under ? 'beside' : 'facing'} something.`
-  : under ? 'Arrow keys to walk and climb, Space to jump, Enter to look.' : 'Arrow keys to walk, Space to look at what you’re facing.';
+hear();
+apply();
+void learnNames(settings.names).then(apply);
+// Some browsers stop the sound when you leave, and only let it go on after a tap or a key.
+for (const type of ['pointerdown', 'keydown'] as const) addEventListener(type, () => { if (walking) sound.begin(); });
+addEventListener('keydown', (e) => { if (e.code && !sheetOpen()) hasKeys = true; });
 canvas.tabIndex = -1;
 canvas.addEventListener('pointerdown', () => { if (talk) act(); });
 addEventListener('pagehide', persist);
@@ -203,11 +260,16 @@ function fit() {
   const zoom = Math.max(2, Math.floor(Math.min(w / 300, h / 180)));
   canvas.width = Math.ceil(w / zoom);
   canvas.height = Math.ceil(h / zoom);
-  world.headroom = below.headroom = Math.ceil(64 / zoom);
+  // The buttons at the top take more room on a phone, below ground, and with larger text.
+  const bar = Math.ceil($('corner').getBoundingClientRect().bottom - $('stage').getBoundingClientRect().top);
+  document.documentElement.style.setProperty('--bar', `${bar}px`);
+  world.headroom = below.headroom = Math.ceil((bar + 10) / zoom);
   canvas.style.width = `${canvas.width * zoom}px`;
   canvas.style.height = `${canvas.height * zoom}px`;
 }
-new ResizeObserver(fit).observe($('stage'));
+const watcher = new ResizeObserver(fit);
+watcher.observe($('stage'));
+watcher.observe($('corner'));
 fit();
 
 let last = performance.now();
@@ -226,6 +288,7 @@ function tick(now: number) {
     world.draw(ctx, canvas.width, canvas.height);
     at.at = `${world.map.id}:${world.x},${world.y}:${world.facing}:${world.busy ? 'moving' : 'still'}`;
   }
+  at.sound = sound.report;
   prompt(now);
   requestAnimationFrame(tick);
 }

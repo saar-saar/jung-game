@@ -1,7 +1,7 @@
 /**
  * Plays the built game in a real browser: walks with key presses, opens every entry, talks to everyone, takes the word
  * test, goes down into the descent and comes out both ways, finds things back on the map, and repeats the essentials on
- * a phone.
+ * a phone. Also listens to the real output, changes the settings, and tries the largest text on a phone.
  * Screenshots go to shots/.
  */
 import { createRequire } from 'node:module';
@@ -41,14 +41,15 @@ function besides(map: WorldMap, ch: string) {
 const things = maps.flatMap((m) => Object.entries(m.marks).filter(([, k]) => !isWay(k.thing)).map(([ch, k]) => ({ map: m, ch, thing: k.thing as Sight })));
 
 const browser = await chromium.launch();
-async function open(options: object, save?: object) {
+async function open(options: object, save?: object, settings?: object, before?: () => void) {
   const context = await browser.newContext(options);
+  if (before) await context.addInitScript(before);
   const page = await context.newPage();
-  if (save) {
+  if (save || settings) {
     // Put the save in place from another file on the same disk, before the game opens. A script that runs at every load
     // is no use here: right after a reload it may find storage empty, and write over what the game saved.
     await page.goto(new URL('../package.json', import.meta.url).href);
-    await page.evaluate((s: string) => localStorage.setItem('seeweg/1', s), JSON.stringify(save));
+    await page.evaluate((all: Record<string, string>) => { for (const [k, v] of Object.entries(all)) if (v) localStorage.setItem(k, v); }, { 'seeweg/1': save && JSON.stringify(save), 'seeweg/settings': settings && JSON.stringify(settings) });
   }
   page.on('pageerror', (e: Error) => problems.push(`script error: ${e.message}`));
   page.on('console', (m: { type(): string; text(): string }) => { if (m.type() === 'error') problems.push(`console: ${m.text()}`); });
@@ -58,6 +59,9 @@ async function open(options: object, save?: object) {
   return page;
 }
 const at = (page: any): Promise<string> => page.evaluate(() => document.documentElement.dataset.at);
+/** What the game says it is playing: state, piece, bar, surroundings, how loud. */
+const heard = (page: any): Promise<string> => page.evaluate(() => document.documentElement.dataset.sound);
+const fits = (page: any): Promise<boolean> => page.evaluate(() => { const d = document.querySelector('dialog') ?? document.getElementById('stage')!; return d.scrollWidth <= d.clientWidth; });
 const wide = { viewport: { width: 1280, height: 800 } };
 
 async function walkThrough() {
@@ -116,6 +120,7 @@ async function boatAndPackets() {
   await page.click('#start');
   await page.keyboard.down('ArrowLeft');
   await isAt(page, '^tower:18,20:', 'the boat goes to Bollingen');
+  check((await heard(page)).startsWith('running:tower:'), `sound: Bollingen has its own music, not ${await heard(page)}`);
   await page.keyboard.up('ArrowLeft');
   await isAt(page, 'still$', 'gets out');
   await page.waitForTimeout(400);
@@ -197,6 +202,7 @@ async function goDown() {
   await page.click('#start');
   await page.keyboard.down('ArrowUp');
   await isAt(page, '^below:', 'steps onto the hatch');
+  check(/^running:below:\d+:cave:/.test(await heard(page)), `sound: the descent has its own music, not ${await heard(page)}`);
   await page.keyboard.up('ArrowUp');
   await page.waitForTimeout(500);
   await page.screenshot({ path: shot('below-arrive') });
@@ -361,9 +367,141 @@ async function phone() {
   await down.context().close();
 }
 
+/** Sound that is really there, and that keeps quiet when it should. */
+async function listenIn() {
+  const tap = () => {
+    const connect = AudioNode.prototype.connect as (...a: unknown[]) => unknown;
+    AudioNode.prototype.connect = function (this: AudioNode, to: unknown, ...rest: unknown[]) {
+      if (to instanceof AudioDestinationNode) {
+        const a = this.context.createAnalyser();
+        a.fftSize = 32768;
+        connect.call(this, a);
+        (window as any).loudness = () => { const x = new Float32Array(a.fftSize); a.getFloatTimeDomainData(x); return Math.sqrt(x.reduce((s, v) => s + v * v, 0) / x.length); };
+      }
+      return connect.call(this, to, ...rest);
+    } as typeof AudioNode.prototype.connect;
+  };
+  const loud = (page: any): Promise<number> => page.evaluate(() => (window as any).loudness?.() ?? 0);
+  const desk = things.find((t) => t.thing.kind === 'entry' && t.thing.id === 'wordlist')!;
+  const { path: _, ...spot } = besides(desk.map, desk.ch);
+  const page = await open(wide, { read: [], notebook: '', at: spot }, undefined, tap);
+  check((await loud(page)) === 0, 'sound: none before you start');
+  await page.click('#start');
+  await page.waitForFunction(() => (window as any).loudness() > 0.004, null, { timeout: 8000 }).catch(() => problems.push('sound: nothing comes out'));
+  await page.keyboard.press('Space');
+  await page.waitForSelector('.entry');
+  await page.waitForFunction(() => document.documentElement.dataset.sound!.endsWith(':0.35'), null, { timeout: 2000 }).catch(() => problems.push('sound: softer while reading'));
+  await page.getByRole('button', { name: 'Sit down and try it' }).click();
+  await page.waitForTimeout(2600);
+  check((await loud(page)) < 0.0002, `sound: silent during the word test, not ${await loud(page)}`);
+  await page.keyboard.press('Escape');
+  await page.waitForFunction(() => document.documentElement.dataset.sound!.endsWith(':1'), null, { timeout: 2000 }).catch(() => problems.push('sound: comes back after the test'));
+  await page.click('#open-settings');
+  await page.getByRole('button', { name: 'Sound is on' }).click();
+  await page.waitForFunction(() => document.documentElement.dataset.sound!.startsWith('suspended'), null, { timeout: 2000 }).catch(() => problems.push('sound: can be switched off'));
+  await page.reload();
+  check((await page.locator('#sound').textContent()) === 'Sound is off', 'sound: stays off after a reload');
+  await page.click('#start');
+  await page.waitForTimeout(300);
+  check((await heard(page)).startsWith('off:'), 'sound: switched off, nothing is started at all');
+  await page.context().close();
+}
+
+/** Other keys, less movement, larger text; kept after a reload and after starting over. */
+async function otherwise() {
+  const desk = things.find((t) => t.thing.kind === 'entry' && t.thing.id === 'wordlist')!;
+  const { path: _, ...spot } = besides(desk.map, desk.ch);
+  const swiss = () => Object.defineProperty(navigator, 'keyboard', { value: { getLayoutMap: async () => new Map([['KeyZ', 'y'], ['KeyY', 'z'], ['KeyJ', 'j']]) } });
+  const page = await open(wide, { read: ['hero'], notebook: 'mine', at: spot }, undefined, swiss);
+  const says = () => page.locator('.settings .status').textContent();
+  const key = async (row: string, slot: number, press: string) => { await page.getByRole('row', { name: row }).getByRole('button').nth(slot).click(); await page.keyboard.press(press); return says(); };
+  await page.click('#start');
+  await page.click('#open-settings');
+  check((await key('Look at something', 0, 'j')) === 'J: look at something.', `keys: says what J does now, not "${await says()}"`);
+  check((await key('Open the map', 0, 'n'))!.includes('“Open the notebook” is now on M'), `keys: two actions trade keys, not "${await says()}"`);
+  check((await key('Look at something', 1, 'Escape')) === 'Left as it was.' && await page.locator('.settings').isVisible(), 'keys: Escape cancels and leaves the panel open');
+  check((await key('Look at something', 1, 'Space'))!.includes('Below ground a shared key jumps') === false, 'keys: Space can come back as a second key');
+  check((await key('Jump', 1, 'j'))!.includes('Looking needs one'), `keys: keeps a way to look below ground, not "${await says()}"`);
+  check((await key('Open the map', 1, 'F5'))!.includes('can’t be used'), 'keys: leaves the browser its own');
+  await page.screenshot({ path: shot('settings-keys') });
+  await page.getByRole('button', { name: 'Less', exact: true }).click();
+  await page.getByRole('button', { name: 'Larger', exact: true }).click();
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('dialog', { state: 'detached' });
+  await page.keyboard.press('j');
+  check(await page.locator('.entry').isVisible(), 'keys: J looks');
+  await page.screenshot({ path: shot('entry-larger') });
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('dialog', { state: 'detached' });
+  await page.keyboard.press('n');
+  check(await page.locator('.map').isVisible(), 'keys: N opens the map');
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('dialog', { state: 'detached' });
+  await page.click('#open-about');
+  check((await page.locator('.about').textContent())!.includes('To look at whatever you’re facing: J or Space.'), 'about: names the keys you chose');
+  check((await page.locator('.about').textContent())!.includes('To jump: Space or Y'), 'about: goes by what is printed on a Swiss keyboard');
+  await page.getByRole('button', { name: 'Start over' }).click();
+  await page.getByRole('button', { name: 'Erase my notebook and start over' }).click();
+  await page.waitForFunction(() => document.getElementById('start')!.textContent === 'Start walking', null, { timeout: 3000 }).catch(() => problems.push('settings: starting over works'));
+  check((await page.locator('#controls-hint').textContent()) === 'Arrow keys to walk, J or Space to look at what you’re facing.', `settings: survive starting over, not "${await page.locator('#controls-hint').textContent()}"`);
+  check(await page.evaluate(() => document.documentElement.matches('.calm.large')), 'settings: movement and text size survive starting over');
+  await page.click('#open-settings');
+  await page.getByRole('button', { name: 'Usual keys' }).click();
+  await page.keyboard.press('Escape');
+  check((await page.locator('#controls-hint').textContent()) === 'Arrow keys to walk, Space or Enter to look at what you’re facing.', 'keys: go back to the usual ones');
+  await page.context().close();
+}
+
+/** The largest text on a phone: nothing runs off the side, and no conversation outgrows its box. */
+async function largest() {
+  const long = things.flatMap((t) => (t.thing.kind === 'entry' ? [] : [{ ...t, size: Math.max(...t.thing.lines.map((l) => l.length)) }])).sort((a, b) => b.size - a.size)[0];
+  const pages = ['wordlist', 'marriages', 'types', 'redbook'].map((id) => things.find((t) => t.thing.kind === 'entry' && t.thing.id === id)!);
+  await Promise.all([long, ...pages].map(async ({ map, ch, thing }) => {
+    const { path: _, ...spot } = besides(map, ch);
+    const page = await open(devices['iPhone 13'], { read: ['hero'], notebook: '', at: spot }, { text: 3 });
+    const name = `largest text, ${map.id} "${ch}"`;
+    check(await fits(page), `${name}: the title fits`);
+    await page.tap('#start');
+    await page.waitForTimeout(80);
+    await page.tap('#act');
+    if (thing.kind !== 'entry') {
+      const whole = () => page.evaluate(() => { const [t, s] = ['talk', 'stage'].map((id) => document.getElementById(id)!); return t.scrollHeight <= t.clientHeight + 1 && t.getBoundingClientRect().top >= s.getBoundingClientRect().top; });
+      for (let i = 0; i < thing.lines.length; i++) { check(await whole(), `${name}: line ${i + 1} fits`); if (i === 0) await page.screenshot({ path: shot('phone-largest-talk') }); await page.tap('#talk-next'); }
+      for (const id of ['open-map', 'open-notebook', 'open-about', 'open-settings']) {
+        await page.tap(`#${id}`);
+        check(await fits(page), `largest text: ${id} fits`);
+        await page.screenshot({ path: shot(`phone-largest-${id.slice(5)}`) });
+        await page.keyboard.press('Escape');
+        await page.waitForSelector('dialog', { state: 'detached' });
+      }
+    } else {
+      check(await fits(page), `${name}: the page fits`);
+      if (thing.id === 'types') await page.screenshot({ path: shot('phone-largest-entry') });
+      if (thing.id === 'wordlist') {
+        await page.getByRole('button', { name: 'Sit down and try it' }).tap();
+        await page.getByRole('button', { name: 'Start the test' }).tap();
+        check(await fits(page), `${name}: the word test fits`);
+        for (const again of [false, true]) {
+          for (const i of WORDS.keys()) { await page.keyboard.type(`reply${i}`); await page.keyboard.press('Enter'); }
+          if (!again) await page.getByRole('button', { name: 'Go on' }).tap();
+        }
+        check(await fits(page), `${name}: the results fit`);
+        await page.screenshot({ path: shot('phone-largest-results') });
+      }
+      if (thing.id === 'marriages') {
+        await page.getByRole('button', { name: 'Open the packets' }).tap();
+        for (const nr of ['first', 'second', 'third']) await page.getByRole('button', { name: `Open the ${nr} packet` }).tap();
+        await page.getByRole('button', { name: 'Lay them side by side' }).tap();
+        check(await fits(page), `${name}: the packets fit`);
+      }
+    }
+    await page.context().close();
+  }));
+}
+
 const part = Math.ceil(things.length / 4);
-const results = await Promise.allSettled([walkThrough(), boatAndPackets(), goDown(), visitBelow(), findBack(), phone(), ...[0, 1, 2, 3].map((i) => visitEverything(things.slice(i * part, (i + 1) * part)))]);
+const results = await Promise.allSettled([walkThrough(), boatAndPackets(), goDown(), visitBelow(), findBack(), phone(), listenIn(), otherwise(), largest(), ...[0, 1, 2, 3].map((i) => visitEverything(things.slice(i * part, (i + 1) * part)))]);
 for (const r of results) if (r.status === 'rejected') problems.push(String(r.reason));
 await browser.close();
 if (problems.length) { console.error(`Playthrough found problems:\n${problems.map((p) => `  - ${p}`).join('\n')}`); process.exit(1); }
-console.log(`Playthrough passed: ${things.length + marksBelow.filter((m) => m.thing.kind !== 'door').length} things visited, word test and packets completed, the boat taken both ways, descent entered and left both ways, pages found back on the map, phone checked.`);
+console.log(`Playthrough passed: ${things.length + marksBelow.filter((m) => m.thing.kind !== 'door').length} things visited, word test and packets completed, the boat taken both ways, descent entered and left both ways, pages found back on the map, phone and largest text checked, sound heard and silenced, keys changed.`);

@@ -1,5 +1,7 @@
 import type { Facing, Look } from '../art/people.ts';
 import type { Palette } from '../art/pixels.ts';
+import type { TuneId } from '../sound/music.ts';
+import type { Air } from '../sound/synth.ts';
 
 export type Thing =
   /** Opens a sourced entry from /content. */
@@ -21,6 +23,8 @@ export interface WorldMap {
   id: string;
   /** Shown briefly on arrival. */
   name: string;
+  /** What you hear here when nothing is playing. */
+  air?: readonly Air[];
   rows: string[];
   /** Characters in "rows" that are not tiles: what stands there, and on which tile. */
   marks: Record<string, Mark>;
@@ -29,6 +33,7 @@ export interface Place {
   id: string;
   name: string;
   palette: Palette;
+  tune: TuneId;
   maps: WorldMap[];
   start: { map: string; x: number; y: number; facing: Facing };
   /** The square the title screen looks at when you were last outdoors here. */

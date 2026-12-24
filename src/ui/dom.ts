@@ -15,6 +15,9 @@ export function h<K extends keyof HTMLElementTagNameMap>(tag: K, props: Props | 
 }
 
 let current: HTMLDialogElement | null = null;
+let watch: (label: string | null) => void = () => {};
+/** Hears about every panel that opens, by its label, and about the last one closing (null). */
+export const watchSheets = (f: typeof watch) => { watch = f; };
 export const sheetOpen = () => current !== null;
 
 /** Opens a panel over the world. Escape, the close button and a click outside all close it. */
@@ -26,12 +29,14 @@ export function openSheet(label: string, className: string, build: (close: () =>
   dialog.addEventListener('click', (e) => { if (e.target === dialog) close(); });
   dialog.addEventListener('close', () => {
     dialog.remove();
-    if (current === dialog) current = null;
+    const last = current === dialog;
+    if (last) { current = null; watch(null); }
     onClose?.();
   });
   document.body.append(dialog);
   current = dialog;
   dialog.showModal();
+  watch(label);
   dialog.scrollTop = 0;
   return dialog;
 }

@@ -5,12 +5,14 @@ export const shore: Place = {
   id: 'shore',
   name: 'The shore path',
   palette: ['#16303a', '#46707c', '#98bdb9', '#e5eedc'],
+  tune: 'path',
   start: { map: 'shore', x: 3, y: 5, facing: 'right' },
   front: { map: 'shore', at: [24, 5] },
   maps: [
     {
       id: 'shore',
       name: 'Along the lower lake',
+      air: ['water', 'birds'],
       rows: [
         '###z################################################',
         '#..=....T...,......T..........,...T.......,...T....#',
@@ -51,6 +53,7 @@ export const shore: Place = {
     {
       id: 'upper',
       name: 'Along the upper lake',
+      air: ['water', 'birds'],
       rows: [
         '################################################',
         '#...T....,.....T.....,.......T....,.....T...,..#',

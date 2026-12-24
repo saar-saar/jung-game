@@ -2,25 +2,37 @@ import { GRADES } from '../art/marks.ts';
 import type { Palette } from '../art/pixels.ts';
 import { sources } from '../content.ts';
 import type { Grade } from '../content-types.ts';
+import { keyName, keysFor, lookBelow, walkingKeys, type Settings } from '../engine/settings.ts';
 import { h, openSheet } from './dom.ts';
 import { checkedLine, markImage, sourceLine } from './reader.ts';
 
-export function openAbout(palette: Palette, startOver: () => void, onClose: () => void) {
+interface Hooks { startOver(): void; settings(): void }
+
+export function openAbout(palette: Palette, settings: Settings, hasKeys: boolean, hooks: Hooks, onClose: () => void) {
   const again = h('button', { type: 'button', onclick: () => {
-    if (again.dataset.sure) return startOver();
+    if (again.dataset.sure) return hooks.startOver();
     again.dataset.sure = 'yes';
     again.textContent = 'Erase my notebook and start over';
   } }, 'Start over');
-  openSheet('About and sources', 'about', () => [
+  const [walk, orWalk] = [walkingKeys(settings), walkingKeys(settings, 1)];
+  const to = (action: Parameters<typeof keysFor>[1]) => keysFor(settings, action);
+  openSheet('About and sources', 'about', (close) => [
     h('h2', null, 'About and sources'),
     h('p', null, 'You are a visitor. There is nothing to win, no order to follow, and no harm in missing things.'),
-    h('p', null, 'Walk with the arrow keys or WASD. Space or Enter looks at whatever you’re facing. M opens the map, where you can find anything you’ve read again. N opens your notebook.'),
-    h('p', null, 'Below ground, up and down climb the ladders, Space jumps (hold it to jump higher) and Enter looks. You can’t get hurt there. Escape, or the Wake up button, takes you back at any moment.'),
+    ...(hasKeys ? [
+      h('p', null, `To walk, use ${walk === 'arrow keys' ? 'the arrow keys' : walk}${orWalk ? `, or ${orWalk === 'arrow keys' ? 'the arrow keys' : orWalk}` : ''}. To look at whatever you’re facing: ${to('look')}. For the map, where you can find anything you’ve read again: ${to('map')}. For your notebook: ${to('notebook')}.`),
+      h('p', null, `Below ground, up and down climb the ladders. To jump: ${to('jump')} (hold it to jump higher). To look: ${keyName(lookBelow(settings.keys)!, settings.names)}. You can’t get hurt there. Escape, or the Wake up button, takes you back at any moment.`),
+    ] : [
+      h('p', null, 'Slide your thumb over the cross to walk, and tap Look when you’re facing something. The map finds anything you’ve read again.'),
+      h('p', null, 'Below ground, up and down climb the ladders, and there is a button to jump (hold it to jump higher). You can’t get hurt there. The Wake up button takes you back at any moment.'),
+    ]),
+    h('p', null, 'Sound, larger text, less movement and other keys are under ', h('button', { type: 'button', class: 'inline', onclick: () => { close(); hooks.settings(); } }, 'Settings'), '.'),
     h('h3', null, 'What the marks mean'),
     h('ul', { class: 'legend' }, (Object.keys(GRADES) as Grade[]).map((g) => h('li', null, markImage(g, palette), h('span', null, h('b', null, `${GRADES[g].name}. `), GRADES[g].meaning)))),
     h('p', null, 'A mark floats over anything you haven’t read yet. On the map, the numbers you’ve read are filled in and the rest are hollow.'),
     h('h3', null, 'What is made up'),
     h('p', null, 'The buildings are not floor plans of the real Burghölzli, of the house in Küsnacht or of the tower in Bollingen. What stands on the desks was put there by us, and so were the stones: what is carved on them we describe, but how they look here, and where they stand, is our own. The porter, the nurse, the postman and everyone else you can talk to are invented, and they never tell you facts. Real people don’t speak in this game. You read what they wrote, or what others wrote about them.'),
+    h('p', null, 'The music and every other sound are ours too, worked out by the game while you play. No tune is taken from anywhere, and none is meant to be what Jung heard. Everything goes quiet during the word test, because that one measures time.'),
     h('p', null, 'The boathouse and the descent under it are our invention: a set to walk through, not a map of anyone’s mind. Jung described the figures you meet there. How they look is our own drawing, and no picture is copied from the Red Book.'),
     h('p', null, 'Jung wrote about patients, and about people outside Europe, in the language of his time. Quotations keep that language. Where a quotation is in German, the English beside it is our own translation.'),
     h('p', null, 'None of this is medical advice. If something here stirs up more than you want to carry alone, talk to someone you trust or to a doctor.'),

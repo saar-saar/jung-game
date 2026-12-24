@@ -1,15 +1,12 @@
 import type { Facing } from '../art/people.ts';
 import type { Held } from '../modes/body.ts';
+import { actionFor, type Settings } from './settings.ts';
 
-const KEYS: Record<string, Facing> = {
-  ArrowUp: 'up', ArrowDown: 'down', ArrowLeft: 'left', ArrowRight: 'right', KeyW: 'up', KeyS: 'down', KeyA: 'left', KeyD: 'right',
-};
-/** Look at something, or jump where jumping is possible. Enter always looks. */
-const SPACE = ['Space', 'KeyZ'];
+const WAYS = ['up', 'down', 'left', 'right'] as const;
 
 interface Hooks {
   listening(): boolean;
-  /** True where Space jumps. */
+  /** True where you can jump. */
   jumps(): boolean;
   act(): void;
   notebook(): void;
@@ -25,22 +22,25 @@ export class Input {
   private jump = false;
   private readonly hooks: Hooks;
 
-  constructor(hooks: Hooks) {
+  constructor(settings: Settings, hooks: Hooks) {
     this.hooks = hooks;
     addEventListener('keydown', (e) => {
       if (!hooks.listening() || e.ctrlKey || e.metaKey || e.altKey) return;
-      const onButton = e.target instanceof HTMLButtonElement;
-      const f = KEYS[e.code];
-      if (f) { this.press(f); e.preventDefault(); }
-      else if (SPACE.includes(e.code) && hooks.jumps()) { this.jump = true; e.preventDefault(); }
-      else if ((e.code === 'Enter' || SPACE.includes(e.code)) && !onButton) { e.preventDefault(); if (!e.repeat) hooks.act(); }
-      else if (e.code === 'KeyN') { e.preventDefault(); hooks.notebook(); }
-      else if (e.code === 'KeyM') { e.preventDefault(); hooks.map(); }
-      else if (e.code === 'Escape' && !e.repeat) hooks.wake();
+      if (e.code === 'Escape') { if (!e.repeat) hooks.wake(); return; }
+      const action = actionFor(settings.keys, e.code, hooks.jumps());
+      if (!action) return;
+      // On a button these two press the button.
+      if (action === 'look' && e.target instanceof HTMLButtonElement && (e.code === 'Enter' || e.code === 'Space')) return;
+      e.preventDefault();
+      if (action === 'look') { if (!e.repeat) hooks.act(); }
+      else if (action === 'jump') this.jump = true;
+      else if (action === 'map') hooks.map();
+      else if (action === 'notebook') hooks.notebook();
+      else this.press(action);
     });
     addEventListener('keyup', (e) => {
-      if (KEYS[e.code]) this.release(KEYS[e.code]);
-      if (SPACE.includes(e.code)) this.jump = false;
+      for (const f of WAYS) if (settings.keys[f].includes(e.code)) this.release(f);
+      if (settings.keys.jump.includes(e.code)) this.jump = false;
     });
     addEventListener('blur', () => this.clear());
   }

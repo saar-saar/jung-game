@@ -16,6 +16,7 @@
         <button id="open-map" type="button">Map</button>
         <button id="open-notebook" type="button">Notebook</button>
         <button id="open-about" type="button" aria-label="About and sources">About<span> and sources</span></button>
+        <button id="open-settings" type="button" aria-label="Settings"><svg viewBox="0 0 11 11" aria-hidden="true"><path d="M0 1h11v1H0zM0 5h11v1H0zM0 9h11v1H0zM6 0h2v3H6zM2 4h2v3H2zM7 8h2v3H7z" /></svg></button>
       </nav>
       <div id="talk" hidden>
         <div aria-live="polite"><strong id="talk-name"></strong><p id="talk-line"></p></div>
@@ -24,7 +25,10 @@
       <section id="title">
         <h1>Seeweg</h1>
         <p>A walk along Lake Zurich, through the life and work of C. G. Jung</p>
-        <button id="start" class="main" type="button">Start walking</button>
+        <div class="start">
+          <button id="start" class="main" type="button">Start walking</button>
+          <button id="sound" type="button">Sound is on</button>
+        </div>
         <p id="controls-hint"></p>
       </section>
     </div>
