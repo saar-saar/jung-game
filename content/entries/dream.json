@@ -6,21 +6,24 @@
     "when": [1934],
     "body": [
       {
-        "text": "In 1934 Jung used a house again, this time to show what a complex does to someone. It turns on two rooms, the cellar and the attic.",
-        "cites": [{ "s": "huskinson2012", "at": "abstract" }]
+        "text": "Somebody hears a noise upstairs at night. He hurries down to the cellar, finds no burglar there, and tells himself that he must have imagined it. With this little scene Jung showed in 1934 what people do with a complex, a sore spot they would rather not know about. They do go and look, but in the one place where they are sure to find nothing.",
+        "cites": [{ "s": "huskinson2012", "at": "abstract" }, { "s": "bachelard1958", "at": "p. 91" }]
       },
       {
-        "text": "The French philosopher Gaston Bachelard used the passage in his celebrated book The Poetics of Space. But in his version, Lucy Huskinson discovered, cellar and attic have changed places. What comes out is a mind standing on its head.",
-        "cites": [{ "s": "huskinson2012", "at": "abstract" }]
+        "text": "The scene became known in another version. Gaston Bachelard, a French philosopher, retells it in his famous book The Poetics of Space, but there the noise comes from the cellar, and the man runs up to the attic. “In reality, this prudent man did not dare venture into the cellar.” Lucy Huskinson found out that the two rooms had changed places by a mistake in translation.",
+        "cites": [{ "s": "bachelard1958", "at": "p. 91" }, { "s": "huskinson2012", "at": "abstract" }]
       },
       {
-        "text": "She has a second objection, and that one is aimed at Jung’s readers. Many take his house for little more than a diagram. She also reads it as a description of how people live in the world, and of having a place there or not having one.",
-        "cites": [{ "s": "huskinson2012", "at": "abstract" }]
+        "text": "It makes a difference. For Bachelard the cellar is the unconscious, and that is where the fear lives. In Jung’s own version the cellar is the safe place, and the trouble is upstairs, where you live yourself.",
+        "cites": [{ "s": "bachelard1958", "at": "p. 91" }, { "s": "huskinson2012", "at": "abstract" }]
       }
     ],
-    "unknown": "how the two passages read next to each other. We know them only from the summary of Huskinson’s article.",
-    "question": "What do you keep upstairs that belongs downstairs?",
-    "further": [{ "s": "huskinson2012", "note": "Also on the houses Jung lived in or meant to build, and what they have to do with this one." }]
+    "unknown": "how Jung’s own sentence runs, word for word. We know it only from the summary of Huskinson’s article.",
+    "question": "Where did you last look for something because you were sure it wouldn’t be there?",
+    "further": [
+      { "s": "huskinson2012", "note": "The discovery of the swap, and what it means to compare a mind with a house." },
+      { "s": "bachelard1958", "note": "The chapter on the house, in a reader for a course on poetry at Princeton. Look for the cellar and the attic." }
+    ]
   },
   {
     "id": "housedream",
@@ -89,8 +92,8 @@
       }
     ],
     "since": {
-      "text": "A hypothesis can be tested. In 1976 George Domino took 62 students and three dreams of each, and compared the dreamer by night with the same person by day. If Jung is right, you’d expect opposites. Wherever he found a connection, it was a likeness. Christian Roesler, a Jungian himself, and Daniel Widmer wrote in 2023 that there is “no actual evidence of dream compensatory activity, as claimed by Jung”. Another idea of his does better: that a dream shows the state of the whole mind, including what you don’t know about it.",
-      "cites": [{ "s": "domino1976", "at": "abstract" }, { "s": "roesler2023", "at": "section 5" }]
+      "text": "An idea like that can be tested. In 1976 George Domino took 62 students and three dreams of each, and compared the dreamer by night with the same person by day. Wherever he found a connection, it was a likeness and not the opposite. Christian Roesler, a Jungian himself, and Daniel Widmer saw “no actual evidence” for compensation in 2023 either. But they do see support for something else Jung said: that a dream hides nothing, and shows how things stand with you, including what you don’t know. In the long therapy they looked at, the dreams changed along with the patient. And in 2004 Daniel Wegner and his colleagues had people keep someone out of their thoughts before they went to sleep. They dreamt about that person more than others did who had been told to think of them.",
+      "cites": [{ "s": "domino1976", "at": "abstract" }, { "s": "roesler2023", "at": "sections 5 and 6 and the discussion" }, { "s": "wegner2004", "at": "abstract" }]
     },
     "question": "Who were you in the last dream you remember? Do you leave that person at home by day?",
     "further": [
@@ -118,8 +121,8 @@
         "cites": [{ "s": "jones2007", "at": "pp. 9–11 and 24" }]
       },
       {
-        "text": "Richard Noll puts the embellishments down to Jaffé. Raya Jones, who laid the tellings side by side, disagrees: Jung had told a friend much the same in 1951 and 1952. She thinks he may have come to take the picture from his essay for the dream. “Like a poet who finally gets the rhyme right, Jung finally discovered the perfect image.” What he took from it was the same every time. But if the theory helped furnish the house, the house can’t prove the theory.",
-        "cites": [{ "s": "jones2007", "at": "pp. 6, 9 and 24" }]
+        "text": "Richard Noll puts the embellishments down to Jaffé. Raya Jones, who laid the tellings side by side, disagrees: Jung had told a friend much the same in 1951 and 1952. She thinks he may have come to take the picture from his essay for the dream. What he took from it was the same every time. “Like a poet who finally gets the rhyme right, Jung finally discovered the perfect image.”",
+        "cites": [{ "s": "jones2007", "at": "pp. 8–13" }]
       }
     ],
     "question": "Which of your dreams has got better with telling?",
@@ -149,8 +152,8 @@
       }
     ],
     "since": {
-      "text": "Seen from this cellar, it looks as if Freud had nothing like it. That is a misunderstanding, Steve Myers writes, and Jung helped it along. Freud too believed that we carry something of our ancestors in us, though he thought differently about what it was and how much it mattered. What broke the two of them up, in his view, was mainly what each of them thought about sexuality. Whether that lowest floor exists is a separate question. The theory depends on an old idea, that what our ancestors lived through changes what we inherit, and that made it untenable while Jung was still alive, Jones writes. Christian Roesler found no firm scientific foundation for the claim that everyone is born with such complex patterns.",
-      "cites": [{ "s": "myers2009", "at": "abstract" }, { "s": "jones2007", "at": "p. 6" }, { "s": "roesler2012", "at": "abstract" }]
+      "text": "Jung helped a misunderstanding along here, Steve Myers writes: as if there had been nothing like this cellar in Freud’s house. Freud too believed that we carry something of our ancestors in us, though he thought differently about what it was and how much it mattered. And is that lowest floor really there? The theory depends on an old idea, that what our ancestors lived through changes what we inherit, and that made it untenable while Jung was still alive, Raya Jones writes. Jung himself had put it more carefully in 1917: it isn’t images that are handed down, only the possibility of them. In that form people still work on it.",
+      "cites": [{ "s": "myers2009", "at": "abstract" }, { "s": "jones2007", "at": "p. 6" }, { "s": "cp1920", "at": "ch. XIV, p. 410" }, { "s": "becker2019", "at": "abstract" }]
     },
     "question": "What is the oldest thing in you that still works?",
     "further": [
@@ -166,11 +169,11 @@
     "when": [1895],
     "body": [
       {
-        "text": "Fourteen years before the dream, Freud and Josef Breuer brought out a book about hysteria. Breuer wrote the theoretical chapter. There the illness is a building, “ein mehrstöckiges Gebäude”, one with several floors, and you will only understand it if you have the ground plan of each of them.",
+        "text": "Fourteen years before the dream, Freud and Josef Breuer brought out a book about hysteria. Breuer wrote the theoretical chapter. There the illness is a building with several floors, and you will only understand it if you have the ground plan of each of them.",
         "cites": [{ "s": "breuer1895", "at": "p. 215" }]
       },
       {
-        "text": "Some pages earlier he had warned against pictures of this kind. When we think, we use images of space, “wir sprechen in räumlichen Metaphern”: a tree with its roots in the dark, a building and its gloomy basement. That is harmless as long as you remember “dass alles Räumliche hier Metapher ist”, that everything spatial here is a metaphor. Otherwise you end up with mythology.",
+        "text": "Some pages earlier he had warned against pictures of this kind. When we think, he says, we use images of space: a tree with its roots in the dark, a building and its gloomy basement. That is harmless as long as you remember that all of it is a metaphor. Otherwise you end up with mythology.",
         "cites": [{ "s": "breuer1895", "at": "p. 199" }]
       },
       {
@@ -197,16 +200,16 @@
     "when": [1909],
     "body": [
       {
-        "text": "It was the skulls that Freud wanted to talk about. Whose were they? There had to be a wish behind them that someone was dead. Freud had a reason for asking. In Bremen in 1909, before they sailed, Jung had kept coming back to some corpses that had been found in the peat bogs. Freud fainted, and said later that “all this chatter about corpses” meant that Jung wished him dead.",
-        "cites": [{ "s": "saban2019", "at": "p. 91" }, { "s": "jones2007", "at": "p. 13" }]
+        "text": "It was the skulls that Freud wanted to talk about. To him a dream was about a wish, so somewhere there had to be a wish that someone was dead. Whose skulls were they? He had a reason of his own for asking. In Bremen in 1909, before they sailed, Jung had kept coming back to some corpses that had been found in the peat bogs. Freud fainted, and said later that “all this chatter about corpses” meant that Jung wished him dead.",
+        "cites": [{ "s": "saban2019", "at": "pp. 91 and 94–95" }, { "s": "jones2007", "at": "p. 13" }]
       },
       {
-        "text": "Jung was sure that Freud was wrong about the dream, by his own account, and gave an answer that would do. “My wife and my sister-in-law”, he said. “After all, I had to name someone whose death was worth the wishing!” So the dream comes with a lie, and it is the dreamer who tells us so. He gives a whole list of reasons: he wanted to hear what Freud thought, he didn’t feel up to a quarrel, he was afraid of losing a friend. The longer the list gets, Mark Saban remarks, the less it convinces.",
-        "cites": [{ "s": "saban2019", "at": "pp. 91 and 95" }]
+        "text": "Jung found no such wish in himself. To him the skulls belonged to the earliest people, to something very old in himself, and everything in him resisted what Freud was making of them. But Freud went on asking, and Jung was afraid of losing him as a friend. So he gave him what he seemed to be waiting for. “My wife and my sister-in-law”, he said. It wasn’t true, and he tells us so himself: “After all, I had to name someone whose death was worth the wishing!” It had to be something that suited the theory.",
+        "cites": [{ "s": "saban2019", "at": "pp. 94–95" }]
       },
       {
-        "text": "D. W. Winnicott, a psychoanalyst, reviewed the memoir and thought that Jung was never more of one piece than when he told that lie: “the nearest he came to a unit self”. Now he had somewhere to hide things. Saban sees the opposite, a step back to the boy with a secret he could tell nobody. From then on, he writes, the conversation that mattered took place inside Jung only.",
-        "cites": [{ "s": "saban2019", "at": "p. 101" }]
+        "text": "What does a lie like that do? D. W. Winnicott, a psychoanalyst, thought that it did him good. Now he had somewhere to hide things, and he was never more of one piece: “the nearest he came to a unit self”. Mark Saban sees a step back, to the boy with a secret he could tell nobody. Either way, what the dream meant to him he kept from the man he’d been closest to.",
+        "cites": [{ "s": "saban2019", "at": "pp. 94–95 and 101" }]
       }
     ],
     "question": "When did you last give the answer that was wanted, and what was the real one?",

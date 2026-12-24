@@ -1,5 +1,6 @@
 import type { Facing, Look } from '../art/people.ts';
 import type { Palette } from '../art/pixels.ts';
+import type { How } from '../modes/going.ts';
 import type { TuneId } from '../sound/music.ts';
 import type { Air } from '../sound/synth.ts';
 
@@ -13,7 +14,7 @@ export type Thing =
   /** Leads to the matching mark on another map, in any place; you arrive one step beyond it. */
   | { kind: 'door'; map: string; mark: string; facing: Facing }
   /** Leads into a level seen from the side (src/world/levels.ts). */
-  | { kind: 'descent'; to: string }
+  | { kind: 'descent'; to: string; how: How }
   /** A board with Jung's life on it, year by year. */
   | { kind: 'life' };
 /** Things you can stop and look at, as opposed to ways through. */

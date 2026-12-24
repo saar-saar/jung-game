@@ -166,7 +166,7 @@ export const burgholzli: Place = {
         '9': { tile: 'Q', thing: { kind: 'entry', id: 'sun' } },
         e: { tile: 'L', thing: { kind: 'entry', id: 'preface' } },
         a: { tile: 's', thing: { kind: 'entry', id: 'spielrein' } },
-        z: { tile: 'β', thing: { kind: 'descent', to: 'dream' } },
+        z: { tile: 'β', thing: { kind: 'descent', to: 'dream', how: 'sink' } },
         h: {
           tile: 'c',
           thing: { kind: 'say', lines: ['A room nobody uses. Someone has turned the chair to face the window.', 'Which of your own rooms do you avoid?'] },

@@ -36,6 +36,8 @@ export function openAbout(palette: Palette, settings: Settings, hasKeys: boolean
     h('p', null, '“We” are one person and an AI. The person had the idea and decides what goes in. The AI, Claude, read the sources, wrote the pages and the program, and made the drawings and the music. As far as we know, no Jung scholar has read it all through. But every paragraph names its source, so you can look for yourself.'),
     h('p', null, 'What is quoted belongs to its authors, their heirs or their publishers. It is quoted briefly, for comment, with its author and its place. If you hold rights in something here, or have found a mistake, please ', link(TELL_US, 'tell us on GitHub'), '. You need a free account for that, and what you write there is public.'),
     h('p', null, 'Seeweg has no connection with the Jung family, the Foundation of the Works of C.G. Jung or any institute.'),
+    h('h3', null, 'For and against'),
+    h('p', null, 'Some of Jung’s ideas can be counted: whether dreams make up for the day, whether people come in types. There we say what the counting found, for him and against him. Many can’t. No study will tell you whether a dream meant something. There we say what people have done with an idea, and leave the rest to you. A critic isn’t right because of coming later. Who says something stands beside it, and so does how much of it we’ve read.'),
     h('h3', null, 'The name'),
     cited(life.name),
     h('h3', null, 'What the marks mean'),

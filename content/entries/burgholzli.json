@@ -86,7 +86,7 @@
       { "text": "The delays were not scattered about. They came where the words “strike against emotionally accentuated complexes”. In these lectures, given in America in 1909, a complex behaves like a bruise. Touch it with a word and the answer comes late, or comes out odd, or can’t be repeated correctly afterwards.", "cites": [{ "s": "cp1920", "at": "ch. II, lecture I, pp. 99–113 and n. 125" }] },
       { "text": "He exempted nobody. “Every human mind contains much that is unacknowledged and hence unconscious as such; and no one can boast that he stands completely above his complexes.”", "cites": [{ "s": "cp1920", "at": "ch. II, lecture I, p. 113" }] }
     ],
-    "since": { "text": "A French-language study repeated the original experiment with healthy volunteers and again found that slow answers and complex-laden answers went closely together (r = 0.93). That supports the pattern. It does not prove that something called a complex is sitting behind it. Two studies have since put the test together with brain recording. Jung himself attached less and less importance to the method as his thinking changed.", "cites": [{ "s": "guibert2018", "at": "abstract" }, { "s": "petchkovsky2019", "at": "abstract" }, { "s": "bennet1973", "at": "text of the review" }] },
+    "since": { "text": "The pattern has held up. A French-language study repeated the original experiment with healthy volunteers and again found that slow answers and complex-laden answers went closely together (r = 0.93). Two studies have since put the test together with brain recording. At a conference in Basel in 2018, where most speakers doubted that archetypes come with our biology, most of them saw solid evidence for complexes. Jung himself attached less and less importance to the test as his thinking changed.", "cites": [{ "s": "guibert2018", "at": "abstract" }, { "s": "petchkovsky2019", "at": "abstract" }, { "s": "roesler2019", "at": "abstract" }, { "s": "bennet1973", "at": "text of the review" }] },
     "unknown": "how many people took part in that French study. The summary gives a strong result and no number.",
     "question": "Which word would you rather not be asked about quickly?",
     "further": [
@@ -104,10 +104,11 @@
       { "text": "He already suspected the head nurse. Her pulse ran at 120 and he thought her expression “impudent”. Then he did the arithmetic. On the dangerous words her median answer slowed by two units of a fifth of a second. Her friend’s slowed by six. “You will see that I was wrong in my surmise and that the test proved my error.”", "cites": [{ "s": "cp1920", "at": "ch. II, lecture I, pp. 108–110" }] },
       { "text": "By his account the friend confessed that same evening.", "cites": [{ "s": "cp1920", "at": "ch. II, lecture I, p. 113" }] }
     ],
-    "since": { "text": "One success, reported by the man who ran the test. Jung hoped it could be made rapid and sure. Reviewing the collected papers in 1973, E. A. Bennet noted that Jung also shared a contemporary’s doubts about using the method in legal proceedings.", "cites": [{ "s": "cp1920", "at": "ch. II, lecture I, p. 113" }, { "s": "bennet1973", "at": "text of the review" }] },
+    "since": { "text": "One success, by his own report. For a few years people all over Europe hoped to catch criminals this way, and in America the lie detector came out of the same kind of work. In court it never caught on. Jung believed in it longer than most. In 1934 he tested Hans Näf, who was accused of murder, and told the jury that the answers pointed to guilt. Näf was convicted. At a second trial, in 1938, another expert said that a frightened man might answer like that too. The test had less weight this time, and Näf was found innocent.", "cites": [{ "s": "hofman2025", "at": "introduction and last section before the conclusions" }] },
     "question": "He was sure about the wrong person until he counted. When did counting last change your mind about someone?",
     "further": [
-      { "s": "cp1920", "note": "Pages 106 to 113 read like a detective story with tables." }
+      { "s": "cp1920", "note": "Pages 106 to 113 read like a detective story with tables." },
+      { "s": "hofman2025", "note": "How the word test went to court, and what became of it there." }
     ]
   },
   {
@@ -152,8 +153,8 @@
       { "text": "Jung’s medical thesis, published in 1902, is about a medium he calls S. W. He writes that he sat in on her séances in 1899 and 1900, when she was fifteen and a half, and that he filled in his diary after each one.", "cites": [{ "s": "cp1920", "at": "ch. I, p. 16 and n. 1" }] },
       { "text": "In trance she spoke as dead relatives. She used a literary German, with an ease that was “quite contrary to her usual uncertain and embarrassed manner in the waking state”. In time it faded, and Jung records everything from trance to “conscious lying”.", "cites": [{ "s": "cp1920", "at": "ch. I, pp. 18 and 83" }] },
       { "text": "He did not conclude that spirits had spoken, nor simply that she had cheated. Perhaps, he wrote, such second selves are “character-formations for the future personality, or their attempts to burst forth”.", "cites": [{ "s": "cp1920", "at": "ch. I, p. 84" }] },
-      { "text": "He tells his readers that he was “acquainted with the family”, and that “a few unimportant dates have been altered”. S. W. was his cousin, Helene Preiswerk, and the first spirit to speak was the grandfather they shared. The dates weren’t so unimportant. The transcript of a séance at his own home has survived, and it is from 18 August 1897, two years before he says it began. She later became a dressmaker in Paris and died of tuberculosis in 1911.", "cites": [{ "s": "cp1920", "at": "ch. I, pp. 16 and 18" }, { "s": "shamdasani2015", "at": "author’s version, pp. 6–8 and n. 10" }] },
-      { "text": "The cool observer of the thesis came later too. Sonu Shamdasani, working from the unpublished papers, finds that Jung was quite taken by the spiritualist books at first, and may have had a book about her in mind, on the model of a famous seeress. In 1925 he said that he had overlooked the most important thing: she had been in love with him.", "cites": [{ "s": "shamdasani2015", "at": "author’s version, pp. 12–13 and 18" }] }
+      { "text": "He tells his readers that he was “acquainted with the family”, and that “a few unimportant dates have been altered”. S. W. was his cousin, Helene Preiswerk, and the first spirit to speak was the grandfather they shared. One date does matter: the transcript of a séance at his own home is from 18 August 1897, two years before he says it began. She later became a dressmaker in Paris, and died of tuberculosis in 1911.", "cites": [{ "s": "cp1920", "at": "ch. I, pp. 16 and 18" }, { "s": "shamdasani2015", "at": "author’s version, pp. 6–8 and n. 10" }] },
+      { "text": "He hadn’t always been the cool observer of the thesis. Sonu Shamdasani, working from the unpublished papers, finds that Jung was quite taken by the spiritualist books at first, and may have had a book about her in mind, on the model of a famous seeress. In 1925 he said himself that he had overlooked the most important thing: she had been in love with him.", "cites": [{ "s": "shamdasani2015", "at": "author’s version, pp. 12–13 and 18" }] }
     ],
     "question": "He changed her name and kept quiet about his own place in the room. What would you have wanted the footnote to say?",
     "further": [
@@ -205,12 +206,12 @@
       { "text": "The parallel has suffered as well. In the Greek text, Huggins argues, there is no tube: the sun is playing a double pipe, and that is where the wind comes from. Jung also wrote that the patient had never travelled. A letter of 1907 shows that he knew better.", "cites": [{ "s": "huggins2021", "at": "conclusions 3 and 5, pp. 140–141" }] },
       { "text": "Yet the case became a foundation stone for the collective unconscious, the idea that some images do not come from a person’s own life.", "cites": [{ "s": "huggins2021", "at": "abstract" }] }
     ],
-    "since": { "text": "John Merchant went back over the examples Jung offered and concluded that it is hard to show archetypes at work independently of someone’s personal emotional experience.", "cites": [{ "s": "merchant2009", "at": "abstract" }] },
     "question": "Two strangers describe the same picture. What would you need to know before you called it more than a coincidence?",
     "further": [
       { "s": "pu1916", "note": "Part I, chapter IV. See for yourself how the comparison is made." },
       { "s": "huggins2021", "note": "The patient’s whole history, from the archives. The six conclusions are on pages 139 to 142." },
-      { "s": "walker2005", "note": "On the quarrel over whether Jung took his main idea from Honegger." }
+      { "s": "walker2005", "note": "On the quarrel over whether Jung took his main idea from Honegger." },
+      { "s": "merchant2009", "note": "Goes back over the examples Jung gave for archetypes, and asks what they show." }
     ]
   }
 ]

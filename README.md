@@ -38,7 +38,7 @@ Walk with the arrow keys or WASD, look with Space or Enter, open the map with M 
 - `src/art/`: tiles, characters, the four evidence marks, in `below.ts` everything drawn in the dreams, in `lake.ts` the two big drawings on the map, one lying and one standing, and in `plans.ts` the small ones.
 - `src/world/rooms.ts` and `src/search.ts`: what the map lists, and how it finds things back. Both follow from the maps and the content, so new entries appear by themselves. A new place also needs a spot on the lake in both drawings (`lake.ts`).
 - `src/life.ts` works out what belongs to which year. `src/strays.ts` is chance: what can lie on the path, and the draw.
-- `src/modes/`: walking (`topdown.ts`), and running, jumping and climbing (`sideview.ts`, with the physics in `body.ts`).
+- `src/modes/`: walking (`topdown.ts`), and running, jumping and climbing (`sideview.ts`, with the physics in `body.ts`). What it looks like to go down into a dream is in `going.ts`, or for the third one in `topdown.ts` itself.
 - `src/sound/`: `music.ts` holds the six pieces, written as steps of a scale; `synth.ts` is the instrument; `sound.ts` decides what plays when. Which piece belongs to a place (`tune`) and what you hear around you (`air`) stand with the maps.
 - `src/engine/settings.ts` and `src/ui/settings.ts`: the settings, and their page.
 - `docs/SOURCING.md`: the rules for what may go in.

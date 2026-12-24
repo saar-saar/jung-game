@@ -208,7 +208,7 @@ async function goDown() {
   const page = await open(wide, { read: [], notebook: '', at: { map: 'boathouse', x: 7, y: 5, facing: 'up' } });
   await page.click('#start');
   await page.keyboard.down('ArrowUp');
-  await isAt(page, '^below:', 'steps onto the hatch');
+  await isAt(page, '^below:', 'steps onto the hatch, and drops for three seconds', 20_000); // slow frames count for less than they take
   check(/^running:below:\d+:cave:/.test(await heard(page)), `sound: the descent has its own music, not ${await heard(page)}`);
   await page.keyboard.up('ArrowUp');
   await page.waitForTimeout(500);
@@ -283,9 +283,14 @@ async function lieDown() {
   await page.waitForSelector('dialog', { state: 'detached' });
   await page.screenshot({ path: shot('bed') });
   await page.keyboard.down('ArrowUp');
-  await isAt(page, '^dream:6,16:', 'lies down');
-  check(/^running:dream:\d+:clock:/.test(await heard(page)), `sound: the dreamt house has its own music, not ${await heard(page)}`);
+  await isAt(page, '^upstairs:27,9:', 'lies down');
+  await page.waitForTimeout(900);
+  check((await at(page)).startsWith('upstairs:'), 'the house takes a while to sink');
   await page.keyboard.up('ArrowUp');
+  await page.waitForTimeout(100);
+  await page.keyboard.press('ArrowLeft', { delay: 60 });
+  await isAt(page, '^dream:6,16:', 'a new key goes straight on');
+  check(/^running:dream:\d+:clock:/.test(await heard(page)), `sound: the dreamt house has its own music, not ${await heard(page)}`);
   await page.waitForTimeout(500);
   await page.screenshot({ path: shot('dream-arrive') });
   await page.keyboard.down('ArrowLeft');

@@ -95,7 +95,7 @@
       "then": "He was writing down the fantasies that went into the Red Book.",
       "body": [
         {
-          "text": "He was 38, without Freud, and in April 1914 he gave up lecturing at the university too. He had begun to call up fantasies on purpose. He put them in a journal, and later, worked up and painted, in the Red Book. Hardly anybody knew. What he published in the same years, on the collective unconscious and the mask, comes out of it.",
+          "text": "He was 38, without Freud, and in April 1914 he gave up lecturing at the university too. He had begun to call up fantasies on purpose. He put them in a journal, and later, worked up and painted, in the Red Book. Outside his own circle hardly anybody knew. The one who went through it with him was Toni Wolff. In 1910 she had come to him as a patient, after her father’s death. Then she helped him with his book of 1912, and she became his lover, while he stayed married to Emma. What he published in these years, on the collective unconscious and the mask, comes out of it all.",
           "cites": [
             {
               "s": "incekara2024",
@@ -108,6 +108,18 @@
             {
               "s": "iaap",
               "at": "the page on Jung"
+            },
+            {
+              "s": "perussolo2025",
+              "at": "pp. 1 and 4–5"
+            },
+            {
+              "s": "stephens2018",
+              "at": "abstract"
+            },
+            {
+              "s": "saban2019",
+              "at": "pp. 135–136"
             }
           ]
         }
@@ -145,11 +157,11 @@
     {
       "id": "germany",
       "from": 1933,
-      "title": "The years of Hitler",
-      "then": "He had taken over a society of psychotherapists with a German majority.",
+      "title": "The thirties and the war",
+      "then": "He was lecturing in Zurich and presided over a society of psychotherapists with a German majority.",
       "body": [
         {
-          "text": "In 1933 Jung took over the presidency of a society of psychotherapists that had most of its members in Germany. He gave it up step by step, and was only out of it in July 1940. It is the part of his life that has been argued about most. In the same years he lectured at the technical university in Zurich, from 1933 to 1941. He was given the title of professor there in 1934 or 1935; our sources differ. In 1938 three Indian universities made him an honorary doctor: Calcutta, Benares and Allahabad.",
+          "text": "From 1933 to 1941 he lectured at the technical university in Zurich. He was given the title of professor there in 1934 or 1935; our sources differ. In 1938 three Indian universities made him an honorary doctor, Calcutta, Benares and Allahabad, and that summer Oxford did too. In 1933 he had also taken over the presidency of a society of psychotherapists that had most of its members in Germany. He gave it up step by step, and was only out of it in July 1940. It is the part of his life that has been argued about most, and the papers are on the desk in Küsnacht. William Schoenl, who went through what he said during the war, finds him strongly against Nazi Germany.",
           "cites": [
             {
               "s": "sorge2016",
@@ -158,6 +170,14 @@
             {
               "s": "grafnold2005",
               "at": "fourth and fifth paragraphs"
+            },
+            {
+              "s": "shamdasani2006",
+              "at": "p. 3"
+            },
+            {
+              "s": "schoenl2014",
+              "at": "abstract"
             }
           ]
         }
@@ -170,7 +190,7 @@
       "then": "He was living in Küsnacht and at Bollingen.",
       "body": [
         {
-          "text": "In 1944 he had a heart attack, and visions with it. After that came the late books: on alchemy, on the Book of Job, on chance that means something, on flying saucers. In 1948 an institute with his name opened in Zurich. Toni Wolff died in 1953 and Emma Jung in 1955. Jung died at home in Küsnacht on 6 June 1961.",
+          "text": "In 1944 he had a heart attack, and visions with it. After that came the late books: on alchemy, on the Book of Job, on chance that means something, on flying saucers. In 1948 an institute with his name opened in Zurich. Toni Wolff, whom he had known for more than forty years, died in 1953, and Emma, his wife for more than fifty, in 1955. Jung died at home in Küsnacht on 6 June 1961.",
           "cites": [
             {
               "s": "martinovic2018",

@@ -43,6 +43,25 @@ The pages on the shadow, the anima and the archetypes came later and were read a
 - two things run together because they share a word (the shadow in the dream is Jung’s second personality, not yet the shadow of his theory)
 - a study’s average reported without the cases that went the other way
 
+Then some thirty pages were rewritten for balance (see For and against) and four were added. Those paragraphs were read next to their sources before they went in. Two more kinds of slip:
+
+- an anecdote told better than the source tells it (McDougall was given wine until he was a little drunk; that another man came out then was ours)
+- a source that is kinder in our summary than in itself (Toni Wolff was said to have been at his side for forty years; the source says about thirty, and that he drew back)
+
+## For and against
+
+Readers who tested the game found it carefully balanced, but only for someone who takes a strictly materialist view, and unkind to Jung in places. They were right, and counting showed why. Of the 20 pages on an idea of his, one ended with something in his favour. One Jungian critic, Mark Saban, was cited on 15 of the 80 pages and had the last word on nine. One review, Roesler 2012, closed five pages with the same objection. Rule 2 asks how an idea has fared, and we had gone looking for objections. Critics are also easier to read for free than Jung is. So:
+
+- Look for what has held up as actively as for what has been refuted. If the search finds nothing, that is a result too; say so once.
+- An objection is made in full on one page. Other pages point there.
+- A critic has to earn a place like any other source. Say who it is, and don't let one of them close page after page. Someone we know only by an abstract doesn't get the last word if there is a source we have read.
+- The same goes for praise. A small study, a study without a control group or a study by someone with a stake in the outcome is reported with that said.
+- What can be counted is measured by counting. What can't, such as what a dream or a coincidence means to someone, isn't dismissed for want of a number. Say what people have done with it.
+- In our own voice we don't mock, wink or catch anyone out. If a date in the memoir is wrong, the page gives the right one and moves on.
+- Taking something out can be as unfair as putting it in. When a hard page is rewritten, check that what was hard about it is still there. The pages on 1933 and 1934, on page 434 and on Sabina Spielrein were not softened. In one of them something in his favour was missing, that he was strongly against Nazi Germany during the war (Schoenl 2014), and that was added.
+
+By our own count, eleven of the 21 pages on an idea now end with something that held up or that people still use. The others end on an open question or an objection.
+
 ## Religion
 
 The Bible and the Quran are holy to many of the people who will read this. So, in our own voice:
@@ -79,7 +98,7 @@ Read on 24 December 2026. This is our own reading, not legal advice.
 What that comes to here:
 
 - Every quotation stands in a paragraph that discusses it, in quotation marks, with author, title and place one click away.
-- None is longer than 40 words. Together they are 1692 of the 15,960 words on the pages, about one in nine. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
+- None is longer than 40 words. Together they are 1719 of the 17,956 words on the pages, about one in ten. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
 - *Psychology and Religion* (1938) and *The Integration of the Personality* (1939) are quoted from scans that libraries put on the Internet Archive. The first is marked there as in the public domain, the second carries no such mark. We treat both as protected.
 - Only published texts are quoted. The *Red Book* is quoted only by way of articles that quote it.
 

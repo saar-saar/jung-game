@@ -17,21 +17,20 @@
   {
     "id": "tower",
     "title": "A house without a telephone",
-    "grade": "disputed",
-    "when": [1923],
+    "grade": "account",
+    "when": [1923, 1955],
     "body": [
-      { "text": "Jung began to build here in 1923, on the shore of Lake Zurich, some way up from his house in Küsnacht. He left out the telephone and the plumbing on purpose. He chopped wood for the stove, used an outhouse a short way off, carved stone, and wrote.", "cites": [{ "s": "sherry2010", "at": "abstract" }] },
-      { "text": "His memoir gives the tower a chapter of its own. A round house in 1923, a middle part with a small tower in 1927, more of that tower in 1931, a courtyard and a loggia in 1935: four parts, each time four years apart, and together a whole. A last floor came in 1955, after Emma Jung’s death.", "cites": [{ "s": "mdr1963", "at": "pp. 267–269" }] },
-      { "text": "Martin Gledhill, who wrote his doctoral thesis about the building, calls that chapter incomplete and inaccurate. The order was tidied up afterwards, he argues, until it fitted a theory. You can trip over it without him. In the memoir the round house gets its two floors while it is being built; by Andreas Jung’s account the upper one came later. And for the room of 1931 Jung had in mind, he says, what he had seen in Indian houses. His journey to India was in 1937–38.", "cites": [{ "s": "gledhill2024", "at": "abstract" }, { "s": "gledhill2025", "at": "abstract of the chapter Constructing the Tower" }, { "s": "mdr1963", "at": "pp. 267–268" }, { "s": "zervas2019", "at": "p. 91 n. 51" }, { "s": "sengupta2025", "at": "abstract" }] },
-      { "text": "Nor did one man think it up alone in the rain. An uncle, a cousin, a son and a son-in-law of Jung’s were architects. In the design Gledhill sees the influence of Emma Jung, of Franz Jung, of Toni Wolff and of Marie-Louise von Franz.", "cites": [{ "s": "gledhill2025", "at": "abstracts of the chapter Constructing the Tower and of the last chapter" }, { "s": "gledhill2024", "at": "abstract" }] }
+      { "text": "Words on paper didn’t feel real enough to him. What he had found out about himself had to be there in stone as well, and he called the tower “a confession of faith in stone”. In 1922 he bought a piece of land by the upper lake that had once belonged to a monastery. The year after, he began to build.", "cites": [{ "s": "mdr1963", "at": "p. 267" }] },
+      { "text": "He left out the telephone, the plumbing and the electricity on purpose. He pumped his water, chopped wood for the stove, cooked, and lit the old lamps when it got dark. “These simple acts make man simple”, he says, and being simple is harder than it sounds. He carved stone here, and wrote. Ideas came up by themselves, and work was not far from play.", "cites": [{ "s": "sherry2010", "at": "abstract" }, { "s": "mdr1963", "at": "p. 270" }] },
+      { "text": "It grew along with him. The round house came first, in 1923, just after his mother had died. To him it was a place to be born again in. In 1927 a middle part was added, in 1931 a room for himself alone, and in 1935 a courtyard open to the sky. After Emma Jung’s death, in 1955, he put an upper floor on the low part in the middle. That was him, he realised, and he had been crouching there between two towers. He had only ever built what was needed at the time. Afterwards he saw that it was all one thing.", "cites": [{ "s": "mdr1963", "at": "pp. 267–269" }] },
+      { "text": "He didn’t do it alone. An uncle, a cousin, a son and a son-in-law of his were architects, and in the design Martin Gledhill, who wrote the first full study of the building, sees the influence of Emma Jung, Franz Jung, Toni Wolff and Marie-Louise von Franz. In his view the memoir leaves some of this out, and tells it more neatly than it went.", "cites": [{ "s": "gledhill2025", "at": "abstracts of the chapter Constructing the Tower and of the last chapter" }, { "s": "gledhill2024", "at": "abstract" }] }
     ],
-    "unknown": "which of these years are right. They are the memoir’s, and of Gledhill’s work we have only read summaries.",
-    "question": "Which story about your own life have you told so often that the order has become better than it was?",
+    "question": "Where are you most yourself? What did you leave out there?",
     "further": [
-      { "s": "gledhill2024", "note": "Free, but the page asks whether you are human, so we have only read the abstract. You can do better." },
-      { "s": "gledhill2025", "note": "The same research as a book." },
-      { "s": "sherry2010", "note": "On the boy in Basel who dreamt up a castle in a lake on his way to school." },
-      { "s": "mdr1963", "note": "The chapter called The Tower, in his own telling." }
+      { "s": "mdr1963", "note": "The chapter called The Tower, in his own telling." },
+      { "s": "gledhill2025", "note": "An architect on the tower, and on what it means to belong somewhere." },
+      { "s": "gledhill2024", "note": "The thesis behind that book. Free, but the page asks whether you are human, so we have only read the abstract. You can do better." },
+      { "s": "sherry2010", "note": "On the boy in Basel who dreamt up a castle in a lake on his way to school." }
     ]
   },
   {
@@ -77,7 +76,7 @@
     "body": [
       { "text": "Emma Jung died in November 1955. For her memorial here Jung designed a cup, and on its rim a sphere with a cross through it. Diane Finiello Zervas reads the cup as the Grail, as Emma, and as her life’s work.", "cites": [{ "s": "miranda2019", "at": "p. 132 n. 34" }, { "s": "zervas2019", "at": "pp. 91–92" }] },
       { "text": "The sphere was his own sign. He had been drawing it since the years of the Red Book. In 1957 he put it on the four corners of the family’s gravestone in Küsnacht as well, which was set up when he died himself.", "cites": [{ "s": "zervas2019", "at": "pp. 60, 63–65 and 91–92" }] },
-      { "text": "Stone was more generous than paper. In the memoir she is hardly more than a shadow; Mark Saban counts two remarks about her. Sonu Shamdasani says that the interviews behind the book have more to say, and that it was left out.", "cites": [{ "s": "saban2019", "at": "p. 112" }] }
+      { "text": "In the memoir there is little about her. Jung had said more than that. In the interviews behind the book, according to Sonu Shamdasani, there are significant remarks about his wife, and they were left out. What did get in is that in his hardest years his family “always remained a joyful reality”, and kept him in an ordinary life.", "cites": [{ "s": "saban2019", "at": "p. 112" }] }
     ],
     "question": "Who has been carrying part of your work? Where is that written down?",
     "further": [
@@ -92,8 +91,8 @@
     "when": [1953],
     "body": [
       { "text": "Toni Wolff died in 1953. Jung carved a memorial stone for her, and he did it in Chinese. Nobody knows why. One of the characters can’t be looked up, because he made it up.", "cites": [{ "s": "turner2021", "at": "abstract" }] },
-      { "text": "Kevin Turner and Chia-Wei Yang find that earlier attempts to read the stone settled nothing. Their own reading goes by way of Chinese linguistics, kundalini yoga, Tibetan mysticism, synchronicity, Goethe, alchemy and the philosophers’ stone. That is a long road to one inscription.", "cites": [{ "s": "turner2021", "at": "abstract" }] },
-      { "text": "In plain German it had been easier to say nothing. The interviews for the memoir yielded a chapter about her part in his life. According to Alan Elms, as Mark Saban reports, it was cut.", "cites": [{ "s": "saban2019", "at": "p. 135" }] }
+      { "text": "Kevin Turner and Chia-Wei Yang find that earlier attempts to read the stone settled nothing. Their own reading goes by way of Chinese linguistics, kundalini yoga, Tibetan mysticism, synchronicity, Goethe, alchemy and the philosophers’ stone. All of that he may have put into one stone for her.", "cites": [{ "s": "turner2021", "at": "abstract" }] },
+      { "text": "He didn’t keep quiet about her in plain German either. The interviews for the memoir yielded a chapter on her part in his life. According to Alan Elms, as Mark Saban reports, it was cut before the book came out. The family has tried to draw attention away from her, Saban writes, and he finds that perhaps understandable.", "cites": [{ "s": "saban2019", "at": "p. 135" }] }
     ],
     "unknown": "where this stone stands. We put it in the garden.",
     "question": "What would you rather say in a script that hardly anybody around you can read?",
@@ -142,9 +141,10 @@
     "when": [1928],
     "body": [
       { "text": "The round tower had a floor of bare earth at first. When Jung paved it he laid in a circle with a cross through it. One arm runs from the door to the window opposite, the other from the hearth to a second window. On his bedroom wall upstairs there’s another, painted in 1928, which grows into a star with sixteen points. A large painting of Philemon is up there too. In 2019 it was still unpublished.", "cites": [{ "s": "zervas2019", "at": "p. 64 n. 6; pp. 90–91 with notes 51 and 52" }] },
-      { "text": "He called such circles mandalas. He painted them, had his patients paint them, and in 1929 printed three of his own without saying whose they were. They stood for a process he had given a name: individuation, “the development of the psychological individual as a differentiated being”. In plainer words, becoming one particular person. It should lead, he wrote, to more solidarity with others, “and not to mere isolation”.", "cites": [{ "s": "zervas2019", "at": "pp. 61 and 91" }, { "s": "types1923", "at": "definition 29, pp. 561–562" }] }
+      { "text": "He called such circles mandalas. He painted them and had his patients paint them. If he could, he got every picture twice, one for the patient and one for himself, and almost four thousand of them are still kept at the institute in Zurich. In 1929 he printed three of his own without saying whose they were.", "cites": [{ "s": "zervas2019", "at": "pp. 61 and 91" }, { "s": "demoura2006", "at": "p. 20" }] },
+      { "text": "The circle stood for a process he had given a name: individuation, “the development of the psychological individual as a differentiated being”. In plainer words, becoming one particular person. It should lead, he wrote, to more solidarity with others, “and not to mere isolation”.", "cites": [{ "s": "types1923", "at": "definition 29, pp. 561–562" }] }
     ],
-    "since": { "text": "Mark Saban, a Jungian, criticises the idea from the inside. In Jung’s hands it turned into something one person does within himself, although his own path ran through other people. In his account of it they became figures in his own mind, and in his cases he often kept quiet about the analyst’s part.", "cites": [{ "s": "saban2019", "at": "pp. 131, 141 and 220" }] },
+    "since": { "text": "Colouring one seems to calm people, and so does drawing whatever you like: eight studies, with 578 people, found no real difference. Jung saw more in it: a centre that is there before you know yourself. Mark Saban, a Jungian, thinks that he made too much of it something you do on your own, while his own path ran through other people. Support came in 2017 from another side, from three researchers among whom was Jaak Panksepp, who studied emotions in the brain. A feeling of self, they argue, begins in old parts of the brain that we share with other animals, long before anyone can think about who they are. They see Jung’s view confirmed in that, though they also go a long way beyond what can be measured.", "cites": [{ "s": "jakobsson2022", "at": "abstract" }, { "s": "saban2019", "at": "pp. 131, 141 and 220" }, { "s": "alcaro2017", "at": "abstract and conclusions" }] },
     "question": "Take something to draw with and make a circle. What did you put in the middle?",
     "further": [
       { "s": "types1923", "note": "Definition 29, two pages. Drier than you’d expect, and clearer." },
@@ -160,8 +160,8 @@
     "body": [
       { "text": "In 1928 the sinologist Richard Wilhelm sent Jung his translation of a Daoist text about meditation, The Secret of the Golden Flower. Jung had been at work on the Red Book for years. Now he stopped. The contents, he wrote at the end of it in 1959, “found their way into actuality and I could no longer continue working on it”.", "cites": [{ "s": "zhou2025", "at": "p. 2" }] },
       { "text": "An old book from China seemed to describe what he and his patients had been through. He took that as confirmation of the collective unconscious, and in 1929 wrote a commentary to it. From Wilhelm, he said, he had learnt more “than from any other man”.", "cites": [{ "s": "zhou2025", "at": "pp. 2 and 11" }] },
-      { "text": "Caifang Jeremy Zhu read the text again with the Daoist teachings beside it. What it calls enlightenment is a higher state of consciousness, he writes, and Jung was wrong to equate that with what the West calls the unconscious. On one point Zhu gives him credit: whether consciousness is the right word for it at all.", "cites": [{ "s": "zhu2009", "at": "abstract" }] },
-      { "text": "The translation is contested as well. Thomas Cleary thought it so poor that he made one of his own. Dangwei Zhou objects that Cleary doesn’t say which of at least six Chinese editions he used.", "cites": [{ "s": "zhou2025", "at": "pp. 2–3" }] }
+      { "text": "Caifang Jeremy Zhu read the text again with the Daoist teachings beside it. What it calls enlightenment is a higher state of consciousness, he writes, and that isn’t what the West calls the unconscious, as Jung thought. He does agree with Jung that you may well ask whether consciousness is the right word for it at all.", "cites": [{ "s": "zhu2009", "at": "abstract" }] },
+      { "text": "The translation has been argued about too. Thomas Cleary thought it so poor that he made one of his own. Dangwei Zhou objects that Cleary doesn’t say which of at least six Chinese editions he used, while Wilhelm had lived in China for twenty-five years. What Wilhelm and Jung did together has meant a great deal for the conversation between East and West, Zhou concludes. It gave people in the West a way into this kind of meditation that was their own.", "cites": [{ "s": "zhou2025", "at": "pp. 2–3 and 14" }] }
     ],
     "question": "When a book seems to have been written about you, what do you do with the pages that don’t fit?",
     "further": [
@@ -225,8 +225,8 @@
     "when": [1959],
     "body": [
       { "text": "In October 1959 the BBC broadcast an interview with Jung, filmed at his home. Does he believe in God, John Freeman asks. He hesitates. “It’s difficult to answer”, he says. “I know. I don’t need to believe. I know.”", "cites": [{ "s": "ajaface2016", "at": "text above the film" }] },
-      { "text": "He regretted the answer at once, he said later, and put it down to the interviewer’s clever technique. Steve Myers doesn’t believe him. Four years earlier Jung had told a newspaper almost the same: “I only believe in what I know. And that eliminates believing.”", "cites": [{ "s": "myers2017", "at": "p. 108" }] },
-      { "text": "What did he mean, then? That whatever anybody perceives, inside or out, is an image, and that no image of God is good enough, his own included. That doesn’t fit into two sentences on television. In Myers’s view the failure was Jung’s, not the viewers’.", "cites": [{ "s": "myers2017", "at": "pp. 107–108" }] }
+      { "text": "He regretted it at once, he said later, and put it down to the interviewer’s clever technique. Steve Myers thinks that it was simply an honest answer. Four years earlier Jung had told a newspaper almost the same: “I only believe in what I know. And that eliminates believing.”", "cites": [{ "s": "myers2017", "at": "p. 108" }] },
+      { "text": "What did he mean? That whatever anybody perceives, inside or out, is an image, and that no image of God is good enough, his own included. That doesn’t fit into two sentences on television. He tried again in letters, and Myers finds that he didn’t quite manage it there either.", "cites": [{ "s": "myers2017", "at": "pp. 107–108" }] }
     ],
     "question": "What do you know without being able to say how you know it?",
     "further": [
@@ -244,7 +244,7 @@
       { "text": "He wasn’t after chemistry. In the furnaces and metals of the old books he saw a picture of what goes on in us, when what belongs together has been split and has to be joined again. That is how the subtitle of his last great work describes it: “An Inquiry into the Separation and Synthesis of Psychic Opposites in Alchemy”.", "cites": [{ "s": "saban2019", "at": "p. 43" }] },
       { "text": "It is usually said that he came to alchemy in 1928, through the Golden Flower. Fabiana Lopes da Silveira finds it much earlier. The visions of Zosimos, an alchemist of antiquity, already turn up in his book of 1912, and seem to have left their mark on the Red Book.", "cites": [{ "s": "lopes2025", "at": "abstract" }] }
     ],
-    "since": { "text": "Historians of science have objected. William Newman and Lawrence Principe read the strange pictures as descriptions of work in the laboratory, put in riddles, and trace the spiritual reading back to the occultism of the nineteenth century. Florin George Călian thinks they overdo it in turn: alchemy wasn’t merely early chemistry either.", "cites": [{ "s": "calian2010", "at": "abstract" }] },
+    "since": { "text": "Was that in the old books, or did he put it there? William Newman and Lawrence Principe, historians of science, read the strange pictures as descriptions of work in the laboratory, put in riddles, and trace the spiritual reading back to the occultism of the nineteenth century. Florin George Călian thinks that they go too far the other way: alchemy wasn’t merely early chemistry either.", "cites": [{ "s": "calian2010", "at": "abstract" }] },
     "question": "What do you describe in the language of your trade that has nothing to do with your trade?",
     "further": [
       { "s": "calian2010", "note": "Weighs both sides and finds each of them too sure of itself." },
@@ -260,8 +260,8 @@
     "body": [
       { "text": "In 1932 the physicist Wolfgang Pauli came to Jung for treatment, a man in his early thirties at the end of his tether. Jung found him “chock-full of archaic material” and saw his chance. To have it “absolutely pure, without any influence myself”, he sent him to Erna Rosenbaum, who was a beginner.", "cites": [{ "s": "saban2019", "at": "p. 216" }, { "s": "lindorff1995", "at": "abstract" }] },
       { "text": "Pauli wrote down some thirteen hundred dreams, and the first four hundred became the basis for Psychology and Alchemy. He wasn’t allowed to say whose they were. He shows how, dream by dream, circles and centres begin to appear in them, and takes that for a natural process nobody had steered.", "cites": [{ "s": "zabriskie1995", "at": "abstract" }, { "s": "lindorff1995", "at": "abstract" }] },
-      { "text": "Mark Saban takes the experiment apart. Of Rosenbaum’s part in it Jung says only that she offered no interpretations worth mentioning. For discretion’s sake he removed whatever was personal from the dreams, and then he interpreted them as though he’d had them himself. So the conclusions are, in Saban’s words, “not only distorted but fatally undermined”.", "cites": [{ "s": "saban2019", "at": "pp. 216–219" }] },
-      { "text": "It did the dreamer good, or so David Lindorff concludes. He came out of it with another attitude to life, and stayed interested for good in the question of how mind and matter hang together.", "cites": [{ "s": "lindorff1995", "at": "abstract" }] }
+      { "text": "Was it as pure as he hoped? Mark Saban thinks not. Of Rosenbaum’s part in it Jung says only that she offered no interpretations worth mentioning. For discretion’s sake he had to take out whatever was personal, and so he came to read the dreams as though he’d had them himself.", "cites": [{ "s": "saban2019", "at": "pp. 216–219" }] },
+      { "text": "It did the dreamer good, David Lindorff concludes. Pauli came out of it with another attitude to life, and stayed interested for good in the question of how mind and matter hang together. So did Jung. Twenty years later, in 1952, the two of them brought out a book together.", "cites": [{ "s": "lindorff1995", "at": "abstract" }, { "s": "schellinger2021", "at": "p. 6" }] }
     ],
     "question": "Who would have to leave the room before you could tell a dream exactly as it was?",
     "further": [
@@ -278,7 +278,7 @@
     "body": [
       { "text": "A woman was telling Jung a dream in which she had been given a golden scarab. Behind him something knocked on the window. He opened it and caught the insect as it flew in: a rose chafer, green and gold. “Here is your scarab”, he said, and gave it to her. By his account that broke the ice. She had been too sensible for her own good, and now the treatment could go on.", "cites": [{ "s": "saban2019", "at": "pp. 208–209" }] },
       { "text": "Vicente de Moura found out who she was. Maggy Reichstein was born in Indonesia in 1894, brought her sister to Zurich for treatment in 1919, and later went to Jung herself. In 1951 he presented her case in an article, and wrote that it had remained the only one of its kind he had met with. Jingchao Zeng puts the hour with the beetle in the late 1940s.", "cites": [{ "s": "demoura2014", "at": "abstract" }, { "s": "zeng2024", "at": "p. 183" }] },
-      { "text": "It wasn’t just any insect to him. A scarab had appeared in the vision of 1913 with which the Red Book years began. Roderick Main, and Mark Saban after him, conclude that the beetle came for the doctor as well as for the patient. Jung tells it as something that happened, above all, in her.", "cites": [{ "s": "saban2019", "at": "pp. 209 and 211" }] }
+      { "text": "It wasn’t just any insect to him either. A scarab had appeared in the vision of 1913 with which the Red Book years began. Roderick Main, and Mark Saban after him, think that the beetle came for the doctor as much as for the patient.", "cites": [{ "s": "saban2019", "at": "pp. 209 and 211" }] }
     ],
     "unknown": "whether that date is right. The other articles here don’t give one.",
     "question": "How often has an insect knocked at your window while nobody was telling a dream?",
@@ -296,10 +296,10 @@
     "action": "finds",
     "body": [
       { "text": "Sometimes two things happen together, neither causes the other, and yet it means something. Jung wanted to give that its own place in science. In May 1930, in a speech in memory of Richard Wilhelm, he spoke of a synchronistic principle, apparently for the first time. The long essay came out in 1952, in one volume with one by the physicist Wolfgang Pauli.", "cites": [{ "s": "schellinger2021", "at": "p. 6" }, { "s": "jung1958", "at": "editor’s note, p. 81" }] },
-      { "text": "He was thinking of the things people tell after a death: “die Uhr steht still, ein Bild fällt von der Wand, ein Glas zerspringt”. The clock stops, a picture falls off the wall, a glass cracks. To call such things telepathy, he wrote, explains nothing, and neither does comparing them with radar. He had never heard of a radar wave that could take a bearing on the future.", "cites": [{ "s": "jung1958", "at": "letter to the editor, p. 83" }] },
+      { "text": "He was thinking of the things people tell after a death: the clock stops, a picture falls off the wall, a glass cracks. To call such things telepathy, he wrote, explains nothing, and neither does comparing them with radar. He had never heard of a radar wave that could take a bearing on the future.", "cites": [{ "s": "jung1958", "at": "letter to the editor, p. 83" }] },
       { "text": "Behind it lies a bold idea, in which Pauli had his share. Mind and matter would be two sides of one reality that is neither. And what ties a coincidence together isn’t a force. It’s the meaning that somebody finds in it.", "cites": [{ "s": "atmanspacher2020", "at": "pp. 527 and 533–534" }] }
     ],
-    "since": { "text": "Gunnar Immo Reefschläger collects such moments from therapies and thinks they can help. He regrets, all the same, that there is no empirical evidence for synchronicity so far.", "cites": [{ "s": "reefschlaeger2024", "at": "abstract" }] },
+    "since": { "text": "There is no empirical evidence for it so far, writes Gunnar Immo Reefschläger, and he regrets that. All the same he collects such moments from therapies, because he thinks they can help. He isn’t alone in it. In a British survey, published in 2016, 226 counsellors, psychologists and psychotherapists answered. A hundred of them had known such a moment in their work, and two in three thought that it could be useful there.", "cites": [{ "s": "reefschlaeger2024", "at": "abstract" }, { "s": "roxburgh2016", "at": "abstract" }] },
     "question": "What was the last coincidence you told somebody about? What did you leave out, to make it better?",
     "further": [
       { "s": "main2020", "note": "Whether a beetle can bring myth back into the world. Free, and good to read." },
@@ -315,8 +315,8 @@
     "action": "chance",
     "body": [
       { "text": "Is there anything in astrology? To have something he could count, Jung collected the birth dates of married couples, sent to him from Zurich, London, Rome and Vienna. For every couple Liliane Frey-Rohn worked out fifty combinations: his sun with her moon, her moon with his, and so on. Jung couldn’t wait for all of them. So it was done in three packets, as the post had brought them: 180 couples, 220, and 83.", "cites": [{ "s": "jung1958", "at": "p. 86" }] },
-      { "text": "Each time a combination with the moon came out on top, and each time another one: in 10, then 10.9, then 9.6 per cent of the marriages. A mathematician told him that this was well within chance. Jung agreed. There was “kein Grund zur Annahme, daß unsere Häufigkeitsmaxima mehr seien als bloß zufällige Streuungen”: no reason to think the peaks more than random scatter.", "cites": [{ "s": "jung1958", "at": "pp. 86–87" }] },
-      { "text": "But he doesn’t let go of it. That chance should pick out just the three that tradition connects with marriage looked to him like “die schönste absichtliche Fälschung zugunsten der Astrologie”, the finest deliberate forgery in astrology’s favour. That, he says, is synchronicity. And he reports, with some pleasure, that every slip in the calculations had leaned the same way, the mathematician’s too.", "cites": [{ "s": "jung1958", "at": "pp. 87 and 89–90" }] },
+      { "text": "Each time a combination with the moon came out on top, and each time another one: in 10, then 10.9, then 9.6 per cent of the marriages. A mathematician told him that this was well within chance. Jung agreed. There was no reason, he wrote, to take the peaks for anything but random scatter.", "cites": [{ "s": "jung1958", "at": "pp. 86–87" }] },
+      { "text": "But he doesn’t let go of it. That chance should pick out just the three that tradition connects with marriage looked to him like a forgery in favour of astrology, as fine as if someone had meant it. That, he says, is synchronicity. And he reports, with some pleasure, that every slip in the calculations had leaned the same way, the mathematician’s too. We know all this because he printed it himself: the figures, the verdict and the slips.", "cites": [{ "s": "jung1958", "at": "pp. 87 and 89–90" }] },
       { "text": "In the same issue Arno Müller reports on 600 couples, half of them divorced, picked by a rule laid down beforehand. Jung’s peaks weren’t there. That doesn’t touch synchronicity, Müller adds, because his way of collecting was meant to leave it no room. Two other things stood out, neither known to tradition, and Müller explains why that doesn’t mean much. The more you look at that shows nothing, the less the few exceptions count.", "cites": [{ "s": "mueller1958", "at": "pp. 94 and 98–100" }] },
       { "text": "Jingchao Zeng, writing in 2024 with some sympathy for the idea, says that Jung was “considerably wrong about statistics”. Even a clear result could not have shown what he wanted it to show.", "cites": [{ "s": "zeng2024", "at": "p. 188" }] }
     ],
@@ -335,8 +335,8 @@
     "when": [1961],
     "body": [
       { "text": "Jung died in 1961. Memories, Dreams, Reflections came out after that, and reads like an autobiography. A good deal of it was made by Aniela Jaffé, from talks with him, seminars and older writings. So it can’t properly be called a text by Jung, Mark Saban writes, though nobody he knows of doubts that he wrote the first three chapters himself.", "cites": [{ "s": "saban2019", "at": "p. 13" }, { "s": "miranda2019", "at": "p. 134 n. 36" }] },
-      { "text": "Then it was tidied. Alan Elms called his study of that The Auntification of C. G. Jung, and the word has stuck. A chapter about Toni Wolff was left out. Of his wife he says next to nothing. Small things shifted as well: in the interview Jung dated his visit to Ravenna to 1932, but anyone who reads the book will put it in 1933 or 1934.", "cites": [{ "s": "elms1994", "at": "abstract" }, { "s": "saban2019", "at": "pp. 13, 112 and 135" }, { "s": "huggins2020", "at": "p. 109" }] },
-      { "text": "Much of what people know about his childhood, his visions and this tower comes from that one book. In this game it never counts as a second witness.", "cites": [{ "s": "saban2019", "at": "p. 13" }, { "s": "gledhill2024", "at": "abstract" }] }
+      { "text": "Then it was tidied. Alan Elms called his study of that The Auntification of C. G. Jung, and the word has stuck. A chapter about Toni Wolff was left out, and so were things that Jung had said about his wife. If they hardly appear in it, that isn’t his silence. Small things shifted as well: in the interview Jung dated his visit to Ravenna to 1932, but anyone who reads the book will put it in 1933 or 1934.", "cites": [{ "s": "elms1994", "at": "abstract" }, { "s": "saban2019", "at": "pp. 13, 112 and 135" }, { "s": "huggins2020", "at": "p. 109" }] },
+      { "text": "Much of what people know about his childhood, his visions and this tower comes from that one book. Often there was nobody else there who could have told it. That doesn’t make it untrue, but in this game it never counts as a second witness.", "cites": [{ "s": "saban2019", "at": "p. 13" }] }
     ],
     "question": "Who would you let write your memoirs? What would they leave out, to be kind?",
     "further": [
@@ -352,32 +352,16 @@
     "grade": "idea",
     "when": [1938],
     "body": [
-      {
-        "text": "In a dream from his youth Jung was toiling through wind and fog at night, his hands around a small light. Something huge and black came after him. When he woke he knew what it had been: himself, cast on the mist by the very light he was trying to save. So he tells it in his memoirs. The light, he says there, was his everyday self, and what came after it was the other one he felt he was.",
-        "cites": [{ "s": "saban2019", "at": "pp. 37–38" }]
-      },
-      {
-        "text": "Later he used the word for something else, which everyone has. The shadow is “the inferior and less commendable part of a person”, whatever doesn’t suit the picture you have of yourself. “Everyone carries a shadow, and the less it is embodied in the individual’s conscious life, the blacker and denser it is.” Very moral people who know nothing of theirs can be hard to live with, he says.",
-        "cites": [{ "s": "integration1939", "at": "ch. I, p. 20" }, { "s": "psychologyreligion1938", "at": "pp. 91–93" }]
-      },
-      {
-        "text": "What you don’t see in yourself you find in others. We like to read about crimes, he thinks, because then we know again where the evil is. If you take back what you have hung on other people, you can no longer say that it’s all their doing, and life gets harder. But if you learn to deal with it, you have “done something real” for the world. To Victor White he wrote in 1949: “The future of mankind very much depends upon the recognition of the shadow.”",
-        "cites": [{ "s": "integration1939", "at": "ch. III, p. 70" }, { "s": "psychologyreligion1938", "at": "pp. 101–102" }, { "s": "miranda2019", "at": "p. 112" }]
-      },
-      {
-        "text": "And it isn’t simply bad. It is “primitive, unadapted, and awkward; not wholly bad”, and there are things in it that would make life livelier, if only one did such things. To suppress it is like curing a headache by cutting off the head. The two of you have to find a way of living together.",
-        "cites": [{ "s": "psychologyreligion1938", "at": "pp. 93–95" }]
-      }
+      { "text": "In a dream from his youth Jung was toiling through wind and fog at night, his hands around a small light. Something huge and black came after him. When he woke he knew what it had been: himself, cast on the mist by the very light he was trying to save. So he tells it in his memoirs. The light, he says there, was his everyday self, and what came after it was the other one he felt he was.", "cites": [{ "s": "saban2019", "at": "pp. 37–38" }] },
+      { "text": "Later he used the word for something else, which everyone has. The shadow is “the inferior and less commendable part of a person”, whatever doesn’t suit the picture you have of yourself. “Everyone carries a shadow, and the less it is embodied in the individual’s conscious life, the blacker and denser it is.” Very moral people who know nothing of theirs can be hard to live with, he says.", "cites": [{ "s": "integration1939", "at": "ch. I, p. 20" }, { "s": "psychologyreligion1938", "at": "pp. 91–93" }] },
+      { "text": "What you don’t see in yourself you find in others. We like to read about crimes, he thinks, because then we know again where the evil is. If you take back what you have hung on other people, you can no longer say that it’s all their doing, and life gets harder. But if you learn to deal with it, you have “done something real” for the world. To Victor White he wrote in 1949: “The future of mankind very much depends upon the recognition of the shadow.”", "cites": [{ "s": "integration1939", "at": "ch. III, p. 70" }, { "s": "psychologyreligion1938", "at": "pp. 101–102" }, { "s": "miranda2019", "at": "p. 112" }] },
+      { "text": "And it isn’t simply bad. It is “primitive, unadapted, and awkward; not wholly bad”, and there are things in it that would make life livelier, if only one did such things. To suppress it is like curing a headache by cutting off the head. The two of you have to find a way of living together.", "cites": [{ "s": "psychologyreligion1938", "at": "pp. 93–95" }] }
     ],
-    "since": {
-      "text": "Fanny Brewster has turned the word on Jung himself. As she reads his memoirs, he likens Africans to animals, and that is racism of the worst kind. The weight of his shadow, she says, still lies on people of African descent, and on Jungians in America. Another part of the idea can be tested. For a long time there was little proof that people see in others what they deny in themselves. Then Leonard Newman and his colleagues told people that they had some unpleasant trait. Those who tried not to think of it went on to see it in somebody else, and groups did the same to other groups. Their explanation: a thought you push away stays close at hand, and so you use it to judge other people.",
-      "cites": [{ "s": "brewster2017", "at": "abstract" }, { "s": "newman1997", "at": "abstract" }, { "s": "newman2005", "at": "abstract" }]
-    },
+    "since": { "text": "Do people really see in others what they deny in themselves? For a long time there was little proof. Then Leonard Newman and his colleagues told people that they had some unpleasant trait. Those who tried not to think of it went on to see it in somebody else, and groups did the same to other groups. Their explanation: a thought you push away stays close at hand, and so you use it to judge other people.", "cites": [{ "s": "newman1997", "at": "abstract" }, { "s": "newman2005", "at": "abstract" }] },
     "question": "What annoys you in other people, far more than it deserves?",
     "further": [
       { "s": "psychologyreligion1938", "note": "Pages 91 to 102. Jung in English, for an audience at Yale, and as plain as he gets." },
-      { "s": "integration1939", "note": "Chapter III, from page 69: the mirror in the water, the narrow door, and what is behind it." },
-      { "s": "brewster2017", "note": "What the word looks like from the side it was cast on." }
+      { "s": "integration1939", "note": "Chapter III, from page 69: the mirror in the water, the narrow door, and what is behind it." }
     ]
   }
 ]

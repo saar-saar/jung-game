@@ -183,6 +183,8 @@ export const TILES: Record<string, Tile> = {
     return p.rect(0, 1, 16, 1, 0).rect(1, 0, 2, 16, 0).rect(13, 0, 2, 16, 0).dots('5,2 10,2', 3).dots('5,12 8,12 11,12', 0);
   }),
   '⊞': on(floor, (p) => table(p).rect(2, 0, 12, 8, 0).rect(3, 1, 5, 6, 3).rect(8, 1, 5, 6, 3).stamp(['..x..', '.xxx.', '.xxx.', 'xxxxx', '.o.o.', '..o..'], { x: 0, o: 1 }, 3, 1).rect(9, 2, 3, 1, 2).rect(9, 4, 3, 1, 2)),
+  '♟': on(floor, (p) => table(p).rect(3, 0, 10, 9, 0).rect(4, 1, 8, 7, 3).stamp(['..xx..', '.xxxx.', '..xx..', '.xxxx.', 'xxxxxx', 'xxxxxx'], { x: 0 }, 5, 2)),
+  '☉': solid(() => grass().stamp(['.........oo.....', '........oxo.....', '.......oxxo.....', '..ooooooxxxooo..', '.oyyyoooooooyyo.', 'oyyoyyyyyyyyoyyo', '.oyyyyoyyoyyyyo.', '..oooooooooooo..', '.....oyyyzo.....', '.....oyyyzo.....', '.....oyyyzo.....', '.....oyyyzo.....', '...oooooooooo...', '...oyyyyyyzzo...', '...oooooooooo...'], { o: 0, x: 1, y: 3, z: 2 }, 0, 0)),
   '◎': solid(() => wallFace().oval(8, 6, 6, 6, 0).oval(8, 6, 5, 5, 3).oval(8, 6, 3.5, 3.5, 1).oval(8, 6, 2.5, 2.5, 3).rect(7, 2, 2, 8, 0).rect(4, 5, 8, 2, 0).dots('4,2 11,2 4,9 11,9', 0)),
   '▭': solid(() => wallFace().rect(2, 1, 12, 10, 0).rect(3, 2, 10, 8, 3).rect(4, 3, 8, 6, 2)),
   '⊓': on(stone, chair),

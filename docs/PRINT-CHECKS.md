@@ -1,9 +1,9 @@
 # Still to check
 
-Ten pages say in the game itself what we don’t know: “What we don’t know: …”, the field `unknown` in the entry. Whoever closes one of the gaps below should look whether that line can go.
+Eleven pages say in the game itself what we don’t know: “What we don’t know: …”, the field `unknown` in the entry. Whoever closes one of the gaps below should look whether that line can go.
 
 ## Read only as an abstract
-Of the 80 entries, two rest on abstracts alone: Emma Jung’s desk, and in the dreamt house Upside down. The others below use an abstract for part of what they say, and only for what it says itself. That is not always safe. Launer’s abstract finds “little evidence” for a long affair between Jung and Spielrein; the article behind it describes an affair of five months and its aftermath.
+Of the 84 entries, one rests on abstracts alone: Emma Jung’s desk. The others below use an abstract for part of what they say, and only for what it says itself. That is not always safe. Launer’s abstract finds “little evidence” for a long affair between Jung and Spielrein; the article behind it describes an affair of five months and its aftermath.
 
 ### Burghölzli
 
@@ -22,17 +22,20 @@ Of the 80 entries, two rest on abstracts alone: Emma Jung’s desk, and in the d
 | Source | Used in | What to look for |
 |---|---|---|
 | Anthony 2017, Emma Jung 2024 | Emma Jung’s desk | Emma Jung’s practice and publications from her own papers. The animus claim comes from the publisher’s description. |
-| Schepers 2025 (in Dutch) | The walk in the garden | Which garden Van Renterghem writes about, and when; the letter of 1 August 1918 to Fanny Bowditch in its own language. Saban 2019, p. 131, says that Moltzer had been a nurse at the Burghölzli. Schepers 2018 has her at Bircher-Benner’s sanatorium in Zurich from 1905. The game follows Schepers. |
-| Shamdasani 1998, on two papers by Moltzer | A footnote on page 569, The walk in the garden | The two talks of 1916 themselves. We know them through Saban and Schepers. |
+| Schepers 2025 (in Dutch) | Maria Moltzer | The letter of 1 August 1918 to Fanny Bowditch in its own language. Anything from Jung’s side about the parting. Saban 2019, p. 131, says that Moltzer had been a nurse at the Burghölzli. Schepers 2018 has her at Bircher-Benner’s sanatorium in Zurich from 1905. The game follows Schepers. |
+| Shamdasani 1998, on two papers by Moltzer | A footnote on page 569, Maria Moltzer | The two talks of 1916 themselves. We know them through Saban and Schepers. |
 | Schoenl and Peck 2012, Schoenl 2014, 2016; Lammers 2012; Burston 2025; Moriarty 2021 | What the letters say | What exactly is worse than assumed. Burston’s evidence. When Léon made his accusation; the abstract gives no date. |
 | Dalal 1988; Samuels 2019, 2025; Sorge 2024 (free) | Page 434 | Dalal’s passages. Whether Sorge changed anything between the lecture we cite and the printed article. |
 | Stephens 2018, Adams 2003, Roberts 2020 | The third chair | Healy’s biography itself. The diary, in the original: we paraphrase a Portuguese translation of it. Who came up with the name “complex psychology”: Perússolo reports Bernardini (Wolff) and quotes Shamdasani (Jung). The game gives both. |
 | Shamdasani and Beebe 2010, Owens 2011, Saban 2026 | The book he kept back, The hero has to go | The 1957 statement in its original context |
 | Zervas 2025, Odajnyk 2010, L. Hill 2022 | October 1913, Munich, Out through the monster | The visions in the wording of the journals |
 | Boechat 2017, Boccassini 2025, Lopes da Silveira 2024, G. Hill 2025 | The figures in the descent | How the figures look in the journals |
+| Mosavat 2017, Slattery 2023 | The dark doctor | Wolff’s essay on the four forms itself (1956) |
+| Kim 2025 (free) | Did it help? | How good the 77 studies were, and whether they had control groups. An average as large as this one is unusual. |
+| Wegner 2004 | What are dreams for? | How large the difference was |
 | Swanson 1977, McCrae and Costa 1989, Bess 2002 | Nothing but energy, Psychological Types | |
 | Becker and Neuberg 2019 | The witch in the picture book | What exactly they mean by something like an archetype, and how much of Jung’s is left in it |
-| Roesler 2012, 2018, 2019 (the last one free); Loscalzo 2025; Stein 2026 | The ideas in the descent | Whether a controlled trial has appeared since 2018 |
+| Roesler 2012, 2018, 2019 (the last one free); Loscalzo 2025; Stein 2026 | The ideas in the descent | Whether a controlled trial has appeared since 2018. Roesler 2013 and 2025 were read for Did it help?; neither has a control group. |
 
 ### Bollingen
 
@@ -47,7 +50,8 @@ Of the 80 entries, two rest on abstracts alone: Emma Jung’s desk, and in the d
 | Călian 2010 (free, PhilPapers) | Fifteen years, and not a word | The passages on Newman and Principe |
 | Lindorff 1995, Zabriskie 1995 | The physicist’s dreams | How Pauli himself looked back on it |
 | de Moura 2014 | A beetle at the window | The date of the hour with the beetle. Zeng 2024, p. 183, says the late 1940s, citing de Moura 2019, which we haven’t opened. |
-| Reefschläger 2024 | Connected, but not by a cause | |
+| Reefschläger 2024, Roxburgh 2016 | Connected, but not by a cause | How many were asked to fill in Roxburgh’s survey. Of those who bother to answer, more will have something to tell. |
+| Jakobsson Støre 2022 | The circle in the floor | |
 | Bluhm 2006, McDonnell 2024 | Spirit against spirit | The letters of 1926. How the second letter from Wilson was dated. |
 | Fike 2022 (free, asks for a check that you are human), Geppert 2012 | Things seen in the sky | Fike believes that a cover-up went on. We use him only for the dates of the letter and the visit. |
 | Knox 2026 | What he saw in 1944 | |
@@ -71,7 +75,7 @@ Of the 80 entries, two rest on abstracts alone: Emma Jung’s desk, and in the d
 | Jones 2007 | Three paintings of one house and five others | We read the working paper. Whether the printed article says the same, and on which pages. |
 | The 1925 seminar (*Analytical Psychology*, pp. 22–23) and Bennet, *Meetings with Jung* | Three paintings of one house, The house was already there | The two older tellings at first hand. We have them through Jones. |
 | Myers 2009 | Three paintings of one house, Under the cellar, The house was already there | Whether he claims that Jung had read Breuer’s passage, or only that he may have. What Freud believed about inheritance, in Freud’s words. |
-| Huskinson 2012 | Upside down | Jung’s passage of 1934 and Bachelard’s version of it, next to each other |
+| Huskinson 2012 | Upside down | Jung’s passage of 1934 in his own words, and how the rooms came to be swapped |
 | Domino 1976 | What are dreams for? | How strong the connections were |
 | Roesler 2020 | What are dreams for? (further reading) | |
 | Breuer 1895, p. 199 | The house was already there | The words were read; the page number is illegible in the text of the scan and was counted from the pages around it. |
@@ -97,7 +101,8 @@ The sums under “What lay on your path” are ours too. What chance would have 
 ## Left out because it could not be confirmed
 - **Bleuler and eugenics.** Swissinfo describes him as a supporter of the eugenics movement and of sterilisation. The entry on Bleuler is one-sided until this is sourced and added.
 - **The house in Küsnacht.** Its own museum's site could not be opened. The game says that the family moved in in the spring of 1909 (Huggins 2021). It doesn't say when the house was built, does not quote the inscription over the door and does not say that you can visit it. The rooms, the garden and the boathouse are ours.
-- **When which part of the tower was built.** Only the beginning, 1923, has a source outside the memoir. The years 1927, 1931, 1935 and 1955 come from the chapter that Gledhill calls inaccurate, and the page says so.
+- **When which part of the tower was built.** Only the beginning, 1923, has a source outside the memoir. The years 1927, 1931, 1935 and 1955 come from the memoir. The page carries the mark for his own account, and says that by Gledhill’s findings it went less neatly than that. Two details that don’t fit were on the page until December 2026: Andreas Jung puts the upper floor of the round house later than the memoir does, and Jung says he had Indian houses in mind for the room of 1931, while his journey to India was in 1937–38.
+- **Jung and the American secret service.** Popular books and websites say that he advised Allen Dulles during the war, as “Agent 488”. We found no source we could open that shows where this comes from. The files at the CIA and Dulles’s own letters would be the place to look.
 - **What the third side of the stone says.** It is on page 272 of the memoir, which we haven’t read.
 - **Where Toni Wolff’s stone stands.** In the game it’s in the garden at Bollingen. The abstract doesn’t say, and the page doesn’t either.
 
@@ -121,7 +126,10 @@ We did not open the book itself, only the article that quotes it. The game names
 | Jung to White, 1949, and on the writing of *Answer to Job*; White’s review of 1955 | Miranda 2019, pp. 112, 114 and 121 |
 | Jung to a correspondent and to Kristine Mann, on 1944; the memoir on the doctor | Martinovic 2018, p. 92 |
 | The *Red Book*, epilogue of 1959; Jung on Wilhelm | Zhou 2025, p. 2 |
-| Albert van Renterghem on Jung and his pupils | Eaton 2026, who has it from Schepers’s biography |
+| Jung’s answers in Oxford, 1938, as printed in *The Lancet* | Shamdasani 2006, pp. 3–4 |
+| Tina Keller’s memoirs and interviews | Swan 2006, pp. 12–15; Shamdasani 2017 |
+| Liliane Frey-Rohn on Toni Wolff | Saban 2019, p. 136 |
+| *Memories, Dreams, Reflections* (his family as “a joyful reality”) | Saban 2019, p. 112 |
 | Shamdasani on Moltzer and the intuitive type | Saban 2019, p. 133 |
 | The *Daily Mail* interview of 1955 | Myers 2017, p. 108 |
 | Toni Wolff, as told by E. A. Bennet | Huggins 2020, p. 80 |
@@ -146,4 +154,4 @@ On 24 December 2026 all 118 links were tried again. 106 answered: the page itsel
 - Historical Dictionary of Switzerland: Graf-Nold 2005 (the address was copied from the page)
 - the record of Maud Oakes’s book at the Internet Archive (it replaces a link to Wikipedia; the record exists, the page wasn’t opened)
 
-Added later: De Groene Amsterdammer (Eaton 2026) turns programs away and was read in a copy made by hand. The page of the publisher Querido (Schepers 2025) wasn’t opened. The Huygens Institute (Schepers 2018) works.
+Added later: De Groene Amsterdammer (Eaton 2026) turns programs away and was read in a copy made by hand. The page of the publisher Querido (Schepers 2025) wasn’t opened. The Huygens Institute (Schepers 2018) works. Of the eighteen sources that came with the rewriting for balance, thirteen have a DOI that is in the register. The Jung Page and Princeton answered. UCL (Shamdasani 2017) turns programs away on the page itself, though not on the PDF.

@@ -18,6 +18,35 @@
     "further": [{ "s": "cp1920", "note": "The preface to chapter XIV. Two pages, from the middle of the war." }]
   },
   {
+    "id": "halves",
+    "title": "The second half",
+    "grade": "idea",
+    "when": [1938],
+    "body": [
+      {
+        "text": "Oxford, the summer of 1938. After a congress Jung answered questions that people had written down, and a medical journal, The Lancet, reported it. Someone wanted to know about the two halves of life. Up to about thirty-six, he said, we expand into life “like an exploding celestial body”. Then, in the second half, something in us asks: “What next? Where are you going now?”",
+        "cites": [{ "s": "shamdasani2006", "at": "pp. 3–4, quoting The Lancet" }]
+      },
+      {
+        "text": "The disagreeable answer, he said, was death. People have always known that, and in his view the great religions prepare them for it. You can fall ill from shirking love or work in the first half, and from shirking what comes after in the second. To him it was one and the same: “Those who in the first half refused to live, in the second half refused to die.”",
+        "cites": [{ "s": "shamdasani2006", "at": "p. 4, quoting The Lancet" }]
+      },
+      {
+        "text": "“Where were the schools for adults to teach them about the second half of life?” Nobody talked about it, he said. Most of the people who came to him by then were in it themselves.",
+        "cites": [{ "s": "shamdasani2006", "at": "p. 4, quoting The Lancet" }, { "s": "demoura2006", "at": "p. 21" }]
+      }
+    ],
+    "since": {
+      "text": "After the war psychologists began to study how adults go on changing, and everybody learnt the words midlife crisis. That way of looking at it had been laid out earlier, the historian Mark Jackson writes, by G. Stanley Hall, Jung and Erik Erikson. He himself puts more weight on how people lived in those years: longer, and by a timetable that said at what age you should be doing what.",
+      "cites": [{ "s": "jackson2020", "at": "introduction and section on demographic change" }]
+    },
+    "question": "What did you put off in the first half? And if you’re still in it: what are you putting off now?",
+    "further": [
+      { "s": "shamdasani2006", "note": "What the papers wrote about Jung in Oxford, where he was also given an honorary degree." },
+      { "s": "jackson2020", "note": "Where the midlife crisis came from." }
+    ]
+  },
+  {
     "id": "knife",
     "title": "New hilt, new blade",
     "grade": "disputed",
@@ -78,6 +107,68 @@
     ]
   },
   {
+    "id": "hour",
+    "title": "An hour with Dr. Jung",
+    "grade": "documented",
+    "when": [1915, 1924],
+    "body": [
+      {
+        "text": "Tina Keller had been an anxious child, and after her wedding it all came back. When she came to him in 1915, he told her straight out that he couldn’t take that away. He didn’t think she was ill. She was growing, and the fear would get less as she did. It could take a very long time, he said. She came until 1924, on and off.",
+        "cites": [{ "s": "shamdasani2017", "at": "p. 10 of the free copy" }, { "s": "swan2006", "at": "pp. 11–12" }]
+      },
+      {
+        "text": "The Red Book sometimes stood open on an easel. He would show her what he was painting, and he talked about what he was going through himself. Some people had their hour on a walk in the hills. Fowler McCormick remembered that Jung often sat and carved wood while they talked. When you were on your way down the stairs and still had questions, you were to put them in a letter to him, and not post it. If you weren’t afraid of the answer, he told her, it was there, deep down in you.",
+        "cites": [{ "s": "shamdasani2017", "at": "pp. 7, 11, 12 and 16 of the free copy" }]
+      },
+      {
+        "text": "What did it give them? Keller became a doctor and a psychotherapist. The most valuable thing she’d got from him, she said, was “a technique that allows me to connect unconscious elements with my thinking and my actions in a continuous way”. In 1915 Harold McCormick wrote to John D. Rockefeller that he was amazed how little he had known himself. Christiana Morgan thanked Jung in 1931: something like this could change a life.",
+        "cites": [{ "s": "swan2006", "at": "p. 12" }, { "s": "shamdasani2017", "at": "pp. 14, 16 and 21 of the free copy" }]
+      },
+      {
+        "text": "It didn’t work for everybody. William McDougall wrote that he had gone out by the same door he came in. And Keller could be put off by him: he “made fun of people in an unfeeling way”. At ninety-four she looked back once more. He had stood before her “as a great rock”. She had been blind, she wrote, first in her admiration and later in her hostility.",
+        "cites": [{ "s": "shamdasani2017", "at": "p. 22 of the free copy" }, { "s": "swan2006", "at": "pp. 14–15" }]
+      }
+    ],
+    "question": "What have you been wanting to ask someone? Write it down as a letter. You don’t have to post it.",
+    "further": [
+      { "s": "swan2006", "note": "Tina Keller’s analysis, from her own papers." },
+      { "s": "shamdasani2017", "note": "What Jung’s patients wrote home. In French." },
+      { "s": "demoura2006", "note": "The keeper of the patients’ pictures on what we know, and don’t know, about how Jung worked." }
+    ]
+  },
+  {
+    "id": "helped",
+    "title": "Did it help?",
+    "grade": "documented",
+    "when": [1948],
+    "body": [
+      {
+        "text": "In 1948 an institute opened in Zurich where people could learn to do what Jung did. Does it help? For a long time Jungians were blamed for not finding out. In the 1990s they began to, and in 2013 Christian Roesler put the studies side by side. People came out with fewer symptoms and got on better with others, and up to six years later that still held. Some went on getting better after they had stopped. On average it took ninety sessions.",
+        "cites": [{ "s": "iaap", "at": "the page on Jung" }, { "s": "roesler2013", "at": "abstract, introduction and conclusions" }]
+      },
+      {
+        "text": "In one of them, from Germany, three in five had felt very bad before they began. Years after the end 87 in a hundred of those called themselves at least moderately well. They were off sick less, and in hospital less, than the average German with health insurance.",
+        "cites": [{ "s": "roesler2013", "at": "section on the Berlin study" }]
+      },
+      {
+        "text": "There are limits, and he names them. Nobody had drawn lots to decide who would be treated, not in 2013 and not by 2018 either, so none of this proves that it was the therapy that did it. One or two in ten weren’t helped, as happens with other kinds of therapy too. A study of 2025 looked at 104 people who were treated by trainees. Depression, anxiety and compulsions got clearly less. Eating disorders did not.",
+        "cites": [{ "s": "roesler2013", "at": "conclusions" }, { "s": "roesler2018", "at": "abstract" }, { "s": "roesler2025", "at": "results and discussion" }]
+      },
+      {
+        "text": "And then there is the sand. Dora Kalff worked with children. Jung encouraged her, and suggested his wife for her own analysis. She had the children build a world in a tray of sand, with little figures. In South Korea alone 77 studies of that have been added up. On average the effect was large, and largest in young children.",
+        "cites": [{ "s": "loscalzo2024", "at": "introduction and conclusions" }, { "s": "kim2025", "at": "abstract" }]
+      }
+    ],
+    "unknown": "how good those 77 studies were. We could only read the summary of the article.",
+    "question": "When you were at your worst, what helped: what someone did, or who it was?",
+    "further": [
+      { "s": "roesler2013", "note": "All the studies up to then, with their weak spots." },
+      { "s": "roesler2025", "note": "The trainees and their 104 patients." },
+      { "s": "kim2025", "note": "Sandplay, 77 times." },
+      { "s": "loscalzo2024", "note": "What sandplay owes to Jung, and what it doesn’t." }
+    ]
+  },
+  {
     "id": "libido",
     "title": "Nothing but energy",
     "grade": "idea",
@@ -125,11 +216,8 @@
       }
     ],
     "since": {
-      "text": "The Myers-Briggs questionnaire was built on this theory, and the types have not come out of it well. McCrae and Costa found no separate kinds of people, only four scales on which people differ by degrees. They concluded that Jung’s theory is wrong or that the questionnaire doesn’t capture it. When Tammy Bess and colleagues rescored about 12,000 people, most landed near the middle.",
-      "cites": [
-        { "s": "mccrae1989", "at": "abstract" },
-        { "s": "bess2002", "at": "abstract" }
-      ]
+      "text": "Two words from this book are in everyday use: introvert and extravert. The types themselves have had a harder time. The Myers-Briggs questionnaire was built on them, and when Robert McCrae and Paul Costa went over it they found no separate kinds of people, only four scales on which people differ by degrees. Either Jung’s theory is wrong, they concluded, or the questionnaire doesn’t capture it. Of the 12,000 or so people whom Tammy Bess and her colleagues scored again, most landed near the middle. That’s less of a blow if you’ve read his warning that everyone has both. And something real was being measured: the four scales caught aspects of four of the five major dimensions of personality. Extraversion turns up in virtually every system psychologists have made since.",
+      "cites": [{ "s": "mccrae1989", "at": "abstract" }, { "s": "bess2002", "at": "abstract" }, { "s": "depue2013", "at": "introduction" }]
     },
     "question": "Introvert or extravert? Now think of the last time the other one was true.",
     "further": [
@@ -149,17 +237,11 @@
       },
       {
         "text": "Mary Moltzer was his assistant. He thanks her for helping to translate the New York lectures. The analysis of an eleven-year-old girl that fills the end of that book was her work, as he says. When he came to define libido in his Munich paper, the footnote that explains it is a quotation signed with her name.",
-        "cites": [
-          { "s": "fordham1915", "at": "Introduction, p. 3; pp. 112–113" },
-          { "s": "cp1920", "at": "ch. XI, p. 288 and note" }
-        ]
+        "cites": [{ "s": "fordham1915", "at": "Introduction, p. 3; pp. 112–113" }, { "s": "cp1920", "at": "ch. XI, p. 288 and note" }]
       },
       {
-        "text": "Her own idea of it was not his. According to Sonu Shamdasani, as Mark Saban quotes him, Jung seems to have arrived at the type by “extensively reworking Moltzer’s concept”. At home in Amsterdam her name was Maria. What became of her stands in the garden.",
-        "cites": [
-          { "s": "saban2019", "at": "p. 133" },
-          { "s": "schepers2018", "at": "opening lines" }
-        ]
+        "text": "Her own idea of it was not his. According to Sonu Shamdasani, as Mark Saban quotes him, Jung seems to have arrived at the type by “extensively reworking Moltzer’s concept”. At home in Amsterdam her name was Maria. The rest of her story is in the garden.",
+        "cites": [{ "s": "saban2019", "at": "p. 133" }, { "s": "schepers2018", "at": "opening lines" }]
       }
     ],
     "question": "Whose name belongs in the footnote to your best idea?",
@@ -169,28 +251,34 @@
     ]
   },
   {
-    "id": "walk",
-    "title": "The walk in the garden",
-    "grade": "disputed",
-    "when": [1916, 1918],
+    "id": "maria",
+    "title": "Maria Moltzer",
+    "grade": "documented",
+    "when": [1910, 1918],
     "body": [
       {
-        "text": "The Dutch doctor Albert van Renterghem saw it and was annoyed. It smacked of comedy, he wrote: “de wandeling in de tuin van de apostel Jung, omstuwd door zijn leerlingen, die aan de lippen hingen en geen woord wilden missen van de begenadigde”. The apostle walks, the pupils throng around him, hang on his lips and don’t want to miss a word from the blessed one. Which garden it was, the article we have this from doesn’t say.",
-        "cites": [{ "s": "eaton2026", "at": "fifth paragraph" }]
+        "text": "Maria Moltzer was born in Amsterdam in 1874. Her father owned the Bols distillery. She became a nurse, and an editor of a magazine that stood up for nurses. In 1905 she went to Zurich as head nurse of a new sanatorium. There she took a special interest in children who had trouble with eating.",
+        "cites": [{ "s": "schepers2018", "at": "opening section and section on the intuitive type" }]
       },
       {
-        "text": "Maria Moltzer from Amsterdam belonged to that circle and talked back. She had been head nurse in a sanatorium in Zurich, met Jung in 1910, and took over patients of his. They presumably analysed each other. In 1916 she told the club of his followers that you can think and feel until you drop, and that only intuition gets you out. In 1918 came the break. She found that his psychology left no room for real criticism, and that he gave her too little credit. That August she wrote to a friend that she always worked alone and in the dark.",
-        "cites": [{ "s": "schepers2018", "at": "section on the intuitive type" }]
+        "text": "She met Jung in 1910, and before long she was his assistant. She took over his patients when he was away with the army, and put his New York lectures into English. After the break with Freud, when he was in a bad way, she was there. From about 1911 she had a practice of her own, where many artists came, and in 1915 Jung wrote to a colleague that she now worked quite independently, and well.",
+        "cites": [{ "s": "schepers2018", "at": "section on the intuitive type" }, { "s": "shamdasani2017", "at": "p. 8 of the free copy" }]
       },
       {
-        "text": "Maya Schepers, who wrote her biography, is her great-niece and takes her side. Arthur Eaton, who reviewed it, thinks that is too easy. The faith in his own vision that made Jung so full of himself also made him the thinker he was, and it is what drew Moltzer to him. To Eaton it is just as much a story about the dangers of admiration: a movement meant for becoming yourself starts to turn around one man.",
-        "cites": [{ "s": "eaton2026", "at": "fourth paragraph and last three paragraphs" }]
+        "text": "One of her patients was Fanny Bowditch Katz, an American, whose diary tells us a little of how it went. Moltzer had a book in which she wrote and painted, as Jung did. She called it her Bible, and told Katz that everybody ought to make one. In 1956 Katz let Jung know that she owed her good health to those years in Zurich, and the originality of the silver jewellery she made as well.",
+        "cites": [{ "s": "shamdasani2017", "at": "p. 9 of the free copy" }]
+      },
+      {
+        "text": "In 1916 Moltzer gave a talk about art to the club of his followers. You can think and feel until you drop, she told them, and it won’t get you anywhere without intuition. Jung went on with that idea, and thanks her for it in his book on types. In 1918 they parted. She found that there was no room for other people’s criticism, and that she got too little credit. She always worked alone and in the dark, she wrote to Katz. She moved to a village outside Zurich and wrote a book about the way down into the unconscious and up again. It came out in 1948, four years after her death.",
+        "cites": [{ "s": "schepers2018", "at": "section on the intuitive type" }, { "s": "types1923", "at": "ch. XI, definition 35, p. 569 n. 1" }]
       }
     ],
-    "question": "Who do you agree with a little too easily?",
+    "unknown": "how Jung saw the parting. We only have her side of it.",
+    "question": "If you made a book like hers, for nobody else, what would be on the first page?",
     "further": [
       { "s": "schepers2018", "note": "Her life on one page, by her biographer. In Dutch." },
       { "s": "schepers2025", "note": "The whole biography. In Dutch. We know it only through the review." },
+      { "s": "eaton2026", "note": "That review. It is as much about the dangers of admiring someone. In Dutch." },
       { "s": "saban2019", "note": "Pages 131 to 134, on what Moltzer and Jung may have owed each other." }
     ]
   },
@@ -230,11 +318,11 @@
     "body": [
       {
         "text": "Toni Wolff (1888–1953) came to Jung for analysis after her father’s death. He wrote to Freud about her intelligence and her feeling for philosophy and religion, and had her work on the book that came out in 1912. She became an analyst herself, and his lover.",
-        "cites": [
-          { "s": "perussolo2025", "at": "pp. 4–5" },
-          { "s": "stephens2018", "at": "abstract" },
-          { "s": "adams2003", "at": "abstract" }
-        ]
+        "cites": [{ "s": "perussolo2025", "at": "pp. 4–5" }, { "s": "stephens2018", "at": "abstract" }, { "s": "adams2003", "at": "abstract" }]
+      },
+      {
+        "text": "In the years of the Red Book she was the one who kept him on the ground. She knew how close he felt to madness, says Tina Keller, who was in analysis with both of them, and she could go with him into those dangers. “Without Toni Wolff he couldn’t have made it”, said her friend Liliane Frey-Rohn.",
+        "cites": [{ "s": "saban2019", "at": "pp. 135–136" }]
       },
       {
         "text": "Her diary has her side of it. What he has reached now, she writes, rests on her. He told her that she was his mirror, and all her feeling and thinking went to work for him. She has an effect but no substance. She gave him his life. Now he should give her hers, and be a mirror to her.",
@@ -242,22 +330,49 @@
       },
       {
         "text": "She presided over the Psychological Club in Zurich for more than twenty years. According to Gerhard Wehr it was she who gave Jung the idea for it. Riccardo Bernardini credits her with the second name of the whole theory as well, complex psychology. Sonu Shamdasani tells that differently: Jung brought it in, in the 1930s, and she remarked on it. When the book of 1912 came out again, almost forty years later, Jung thanked his wife for her support in those days. Pedro Perússolo asks why he didn’t mention Toni Wolff.",
-        "cites": [
-          { "s": "perussolo2025", "at": "pp. 3, 5 and 6" },
-          { "s": "adams2003", "at": "abstract" }
-        ]
+        "cites": [{ "s": "perussolo2025", "at": "pp. 3, 5 and 6" }, { "s": "adams2003", "at": "abstract" }]
       },
       {
-        "text": "Susan Roberts puts her in a line with Helene Preiswerk and Sabina Spielrein: women who guided Jung into the unconscious and whom he then left behind.",
-        "cites": [{ "s": "roberts2020", "at": "abstract" }]
+        "text": "Jung didn’t hide it from everyone. Once he showed Keller a painting in the Red Book, of three snakes twisted together. That was how the three of them were wrestling with this, he said. Keller thought it mattered a great deal that three people could take on a fate that asked for more than their own happiness. The work they did together lasted for about thirty years. Then, as his name went round the world and alchemy took hold of him, he gradually drew back from it.",
+        "cites": [{ "s": "shamdasani2017", "at": "p. 11 of the free copy, quoting an interview of 1969" }, { "s": "perussolo2025", "at": "p. 5" }]
       }
     ],
     "unknown": "how she put it herself. We have only a few lines of her diary, in a Portuguese translation.",
     "question": "Three people knew this arrangement from the inside. Whose account would you want to read first, and what do you expect it to leave out?",
     "further": [
-      { "s": "perussolo2025", "note": "About what she wrote and not about the affair. In Portuguese, with an English summary." },
-      { "s": "stephens2018", "note": "A review of Nan Savage Healy’s biography. A good way to decide whether to read the book." },
-      { "s": "roberts2020", "note": "The case against him, argued with some anger." }
+      { "s": "perussolo2025", "note": "Puts her back in. Free to read, in Portuguese with an English abstract." },
+      { "s": "stephens2018", "note": "A review of the first full biography of her." },
+      { "s": "roberts2020", "note": "Puts her in a line with Helene Preiswerk and Sabina Spielrein: women who guided Jung into the unconscious." }
+    ]
+  },
+  {
+    "id": "wolff",
+    "title": "The dark doctor",
+    "grade": "documented",
+    "when": [1924, 1935],
+    "body": [
+      {
+        "text": "In 1924 Tina Keller wanted to go on with her analysis, but Jung was leaving for New Mexico. He sent her to Toni Wolff. Keller thought she might learn some theory from her until he was back. After the first hour she knew that this was her analyst, and she stayed until 1928.",
+        "cites": [{ "s": "swan2006", "at": "pp. 12–14" }]
+      },
+      {
+        "text": "With Jung, she said, she had learnt to hold her own when something broke through. With Wolff she went to meet it. There was a figure who kept turning up in her waking fantasies and frightened her badly, “the dark doctor”. With Wolff’s help she wrote, painted and moved her way towards him, until the two of them could get along.",
+        "cites": [{ "s": "swan2006", "at": "p. 14" }]
+      },
+      {
+        "text": "Wolff could do something else that Jung had little patience for: put things in order. For his sixtieth birthday, in 1935, she set out the foundations of his psychology in a long essay. Pedro Perússolo thinks that she gave his thinking its method there, and calls her a great thinker. She was a good deal more than someone Jung loved, he adds.",
+        "cites": [{ "s": "perussolo2025", "at": "pp. 1 and 9" }]
+      },
+      {
+        "text": "Best known is what she wrote about four forms in the life of a woman. There is the mother, and the hetaira, the companion. There is the amazon. And there is the medial woman, who is in touch with what others don’t see. Each goes her own way, and a whole person keeps them in balance. It came out in English in 1956, three years after her death. People still write books about the last of the four.",
+        "cites": [{ "s": "mosavat2017", "at": "abstract" }, { "s": "slattery2023", "at": "abstract" }, { "s": "perussolo2025", "at": "p. 1" }]
+      }
+    ],
+    "question": "Which of the four do you recognise in someone you know, woman or man?",
+    "further": [
+      { "s": "swan2006", "note": "Thirteen years of analysis, seen from the patient’s side of the room. With three of the paintings." },
+      { "s": "perussolo2025", "note": "On the essay of 1935. In Portuguese, with an English abstract." },
+      { "s": "slattery2023", "note": "A review of a recent book about the medial woman." }
     ]
   },
   {
@@ -331,22 +446,12 @@
         "cites": [{ "s": "sorge2016", "at": "pp. 97–99" }]
       },
       {
-        "text": "In February 1934 Gustav Bally attacked him in the Neue Zürcher Zeitung. By 1935 at the latest Jung had stopped discussing race and psychotherapy in public. Sorge notes that his reasons were not moral ones: the subject was being politicised. In London, in October 1936, he said worse things about Nazi Germany than ever before.",
-        "cites": [
-          { "s": "sorge2016", "at": "pp. 84 and 92" },
-          { "s": "schoenl2016", "at": "abstract" },
-          { "s": "schoenl2014", "at": "abstract" }
-        ]
+        "text": "In February 1934 Gustav Bally attacked him in the Neue Zürcher Zeitung. By 1935 at the latest Jung had stopped discussing race and psychotherapy in public. Sorge notes that his reasons were not moral ones: the subject was being politicised. In London, in October 1936, he said worse things about Nazi Germany than ever before, and in the years that followed he said more of them. William Schoenl went through what he said about the invasion of Poland, the fall of France and the bombing of Britain, and finds him strongly against the Nazis, until the end of the war.",
+        "cites": [{ "s": "sorge2016", "at": "pp. 84 and 92" }, { "s": "schoenl2016", "at": "abstract" }, { "s": "schoenl2014", "at": "abstract" }]
       },
       {
-        "text": "And the verdict? William Schoenl and Danielle Peck hold that nobody can maintain he was a Nazi sympathiser after May 1934. For January 1933 to February 1934, they say, one can still argue it either way. Daniel Burston finds that his writings bear out what Freud had said in 1914 about his “race-prejudices”, and next to it a warmth that he kept for Jewish mystics. Ann Lammers, with unpublished letters in hand, thinks the record is in some places worse than people assume and in others better. Maurice Léon, of a Wall Street law firm, wanted him tried at Nuremberg.",
-        "cites": [
-          { "s": "schoenl2012", "at": "abstract" },
-          { "s": "burston2025", "at": "abstract" },
-          { "s": "freud1914", "at": "p. 35" },
-          { "s": "lammers2012", "at": "abstract" },
-          { "s": "moriarty2021", "at": "abstract" }
-        ]
+        "text": "And the verdict? Maurice Léon, of a Wall Street law firm, wanted him tried at Nuremberg. William Schoenl and Danielle Peck hold that nobody can maintain he was a Nazi sympathiser after May 1934. For January 1933 to February 1934, they say, one can still argue it either way. Daniel Burston finds that his writings bear out what Freud had said in 1914 about his “race-prejudices”, and next to it a warmth that he kept for Jewish mystics. Ann Lammers, with unpublished letters in hand, thinks the record is in some places worse than people assume and in others better.",
+        "cites": [{ "s": "moriarty2021", "at": "abstract" }, { "s": "schoenl2012", "at": "abstract" }, { "s": "burston2025", "at": "abstract" }, { "s": "freud1914", "at": "p. 35" }, { "s": "lammers2012", "at": "abstract" }]
       }
     ],
     "unknown": "where exactly the record is worse than people assume, and where better. We could only read the summary of Lammers’s article.",
@@ -376,19 +481,19 @@
         "cites": [{ "s": "sorge2019", "at": "pp. 9, 11 and 17" }]
       },
       {
+        "text": "Fanny Brewster has turned one of his own words on him. As she reads his memoirs he likens Africans to animals, and that is racism of the worst kind. The weight of his shadow, she says, still lies on people of African descent, and on Jungians in America.",
+        "cites": [{ "s": "brewster2017", "at": "abstract" }]
+      },
+      {
         "text": "Farhad Dalal argued in 1988 that such views are built into the foundations of two main ideas: the collective unconscious and individuation. Thirty years later thirty-five people from the field signed an open letter, most of them Jungian analysts. They regretted having taken so long, and called on their field “to accept responsibility for correcting and changing theories that harm people of colour”. One of them, Andrew Samuels, has no patience with the defence that Jung was only a man of his time.",
-        "cites": [
-          { "s": "dalal1988", "at": "abstract" },
-          { "s": "openletter2019", "at": "the letter" },
-          { "s": "samuels2019", "at": "abstract" },
-          { "s": "samuels2025", "at": "abstract" }
-        ]
+        "cites": [{ "s": "dalal1988", "at": "abstract" }, { "s": "openletter2019", "at": "the letter" }, { "s": "samuels2019", "at": "abstract" }, { "s": "samuels2025", "at": "abstract" }]
       }
     ],
     "question": "The idea many people love and the sentence nobody would defend are in the same chapter. What do you do with the chapter?",
     "further": [
       { "s": "openletter2019", "note": "The whole letter, with the names. Two pages." },
       { "s": "sorge2024", "note": "Uses the unpublished African manuscript. Takes Jung seriously and doesn’t acquit him." },
+      { "s": "brewster2017", "note": "What the word shadow looks like from the side it was cast on." },
       { "s": "dalal1988", "note": "The paper the letter answers, thirty years late." },
       { "s": "contributions1928", "note": "“Mind and the Earth”, from page 99. Judge the tone for yourself." }
     ]
@@ -475,26 +580,16 @@
     "body": [
       {
         "text": "On 12 December 1913 Jung tried something out on himself. “I devised such a boring method by fantasizing that I was digging a hole”, he told a seminar later. Then he fell, past grey rock, into a black cave. That is how he went on in the years that followed. He would let himself drop into a fantasy, watch what came, and if a figure in it spoke, he answered. Later he called it active imagination.",
-        "cites": [
-          { "s": "shamdasani2021", "at": "p. 169" },
-          { "s": "lopes2024", "at": "abstract" }
-        ]
+        "cites": [{ "s": "shamdasani2021", "at": "p. 169" }, { "s": "lopes2024", "at": "abstract" }]
       },
       {
         "text": "In public he gave the theory and kept the diary to himself. Fantasy, he told his Zurich colleagues in 1916, has a bad name because people take it literally. Yet it is “the creative soil for everything that has ever brought development to humanity”.",
-        "cites": [
-          { "s": "cp1920", "at": "ch. XV, p. 468" },
-          { "s": "mcniff2011", "at": "text of the review" }
-        ]
+        "cites": [{ "s": "cp1920", "at": "ch. XV, p. 468" }, { "s": "mcniff2011", "at": "text of the review" }]
       }
     ],
     "since": {
-      "text": "By 1927 his students were using it, not all of them convinced, and later it went out of fashion. Murray Stein still counts it among the pillars of Jungian work and insists that it is a conversation you are answerable for, not a daydream. We found no controlled test of the method. As of 2018 there had been no randomised trial of Jungian therapy as a whole either, though the simpler studies that exist do show people getting better.",
-      "cites": [
-        { "s": "loscalzo2025", "at": "abstract" },
-        { "s": "stein2026", "at": "abstract" },
-        { "s": "roesler2018", "at": "abstract" }
-      ]
+      "text": "By 1927 his students were using it, not all of them convinced, and later it went out of fashion. Murray Stein still counts it among the pillars of Jungian work and insists that it is a conversation you are answerable for, not a daydream. Outside that work it lives on under other names. Joan Chodorow has suggested that every therapy in which people paint, dance or act goes back to it, and from Jung’s own circle came sandplay, where you build a world in a tray of sand. We found no controlled test of active imagination by itself. What is known about the treatment as a whole is on a page in the house.",
+      "cites": [{ "s": "loscalzo2025", "at": "abstract" }, { "s": "stein2026", "at": "abstract" }, { "s": "loscalzo2024", "at": "introduction and conclusions" }]
     },
     "question": "What you are walking through is a drawing, made from what others have written about his journals. What would yours look like?",
     "further": [
@@ -515,14 +610,15 @@
       {
         "text": "Look behind it and you don’t find a truer you. You find what everybody has. The persona “was only the mask of the collective psyche”.",
         "cites": [{ "s": "cp1920", "at": "ch. XV, pp. 457–458" }]
+      },
+      {
+        "text": "He could be practical about it. In 1919 the psychologist William McDougall came to him, a man so well hidden behind his mask, Jung and his assistant thought, that there was no getting at him. So they asked him to an evening by the lake and poured him wine until he was a little drunk. That is how a student of Jung’s told it later. Today it would be called unprofessional. Sonu Shamdasani thinks that this misses how Jung saw it: he drew no strict line between analysis and life.",
+        "cites": [{ "s": "shamdasani2017", "at": "pp. 21–22 of the free copy, quoting Amy Allenby" }]
       }
     ],
     "since": {
-      "text": "By 1921 it had become something more everyday: a role that has “come into existence for reasons of adaptation or necessary convenience”. That part is easy to recognise. What he put behind the mask, a layer of images shared by all of us, is what later researchers have found hardest to support.",
-      "cites": [
-        { "s": "types1923", "at": "ch. XI, definition 48, p. 591" },
-        { "s": "roesler2012", "at": "abstract" }
-      ]
+      "text": "By 1921 the word had come to mean something more everyday: a role that has “come into existence for reasons of adaptation or necessary convenience”. That part is easy to recognise. What he put behind the mask, images that all of us share, is what people argue about. The page about what lies below the personal goes into that.",
+      "cites": [{ "s": "types1923", "at": "ch. XI, definition 48, p. 591" }, { "s": "roesler2012", "at": "abstract" }]
     },
     "question": "Which of your roles would you keep up if nobody were watching?",
     "further": [
@@ -546,11 +642,8 @@
       }
     ],
     "since": {
-      "text": "Christian Roesler, himself a Jungian, reviewed the debate and found no firm scientific foundation for the claim that complex patterns such as the hero myth reach every human being. At a conference in Basel in 2018 most speakers on the subject doubted the biological version and looked elsewhere, to culture for example. For an unconscious mind as such, and for complexes, they saw solid evidence.",
-      "cites": [
-        { "s": "roesler2012", "at": "abstract" },
-        { "s": "roesler2019", "at": "abstract" }
-      ]
+      "text": "It’s the second layer that people argue about, not the unconscious as such. When most speakers at a conference in Basel in 2018 had their doubts about archetypes that come with our biology, they did see solid evidence for an unconscious mind, and for complexes. Many of them looked for the shared images in culture. Christian Roesler, himself a Jungian, found no firm scientific foundation for the claim that patterns as complex as the hero myth reach every human being. So a good deal hangs on the thing that gets lost: not images, but the possibility of them. A page in the house, about a witch, goes on from there.",
+      "cites": [{ "s": "roesler2019", "at": "abstract" }, { "s": "roesler2012", "at": "abstract" }, { "s": "cp1920", "at": "ch. XIV, p. 410" }]
     },
     "question": "Think of an image that has always frightened you and that you never met in real life. Where could you have got it?",
     "further": [
@@ -705,20 +798,12 @@
       },
       {
         "text": "The monster stands for the unconscious, and the myth, “the dream of a people”, for what one of his patients was going through. That he had been making such a journey himself was something his readers were not told.",
-        "cites": [
-          { "s": "cp1920", "at": "ch. XIV, p. 436" },
-          { "s": "lopes2024", "at": "abstract" },
-          { "s": "mcniff2011", "at": "text of the review" }
-        ]
+        "cites": [{ "s": "cp1920", "at": "ch. XIV, p. 436" }, { "s": "lopes2024", "at": "abstract" }, { "s": "mcniff2011", "at": "text of the review" }]
       }
     ],
     "since": {
-      "text": "Lucinda Hill finds that he understood his own worst years by the old Greek word for such a journey, nekyia: down to the underworld and back. Around 1910 a friend had read that part of the Odyssey aloud to him, on a sailing boat. Whether the story really is the same everywhere is another matter. The hero myth is exactly the example Christian Roesler picks when he says the evidence isn’t there.",
-      "cites": [
-        { "s": "lhill2022", "at": "abstract" },
-        { "s": "shamdasani2021", "at": "p. 168" },
-        { "s": "roesler2012", "at": "abstract" }
-      ]
+      "text": "Lucinda Hill finds that he understood his own worst years by the old Greek word for such a journey, nekyia: down to the underworld and back. Around 1910 a friend had read that part of the Odyssey aloud to him, on a sailing boat. Whether the story really is the same everywhere is still being argued about, and this one, about the hero, is the example people use.",
+      "cites": [{ "s": "lhill2022", "at": "abstract" }, { "s": "shamdasani2021", "at": "p. 168" }, { "s": "roesler2012", "at": "abstract" }]
     },
     "question": "What did you bring back up with you last time?",
     "further": [

@@ -6,6 +6,7 @@ import type { Grade } from '../content-types.ts';
 import { toss } from '../strays.ts';
 import { type Ahead, intoLevel, isWay, type Place, type Thing, type WorldMap } from '../world/types.ts';
 import { around, arrival, isSolid, partAt, STEP, thingAt, tileAt } from '../world/world.ts';
+import { DIM, drawHole, falling, GOING, type How, rowAt } from './going.ts';
 import { bobAt, drawTag } from './marks.ts';
 
 const T = 16;
@@ -34,9 +35,9 @@ interface Hooks {
   /** Sets foot on a square, or goes through a door on it. The tile says what that sounds like. */
   onStep(tile: string): void;
   onWay(tile: string): void;
-  /** Stepped onto the way down. The screen is dark at that moment. */
+  /** Went all the way down. The screen is dark at that moment. */
   onDescent(to: string): void;
-  /** Your eyes begin to close, or are open again. */
+  /** Your eyes begin to close or the floor gives way, and when that is over. */
   onDrowsy(on: boolean): void;
   /** The evidence mark to float over an entry, or null once it has been read. "life" is for the boards. */
   markFor(entryId: string): Grade | 'life' | null;
@@ -64,6 +65,8 @@ export class TopDown {
   private fade = 0;
   private pending: (() => void) | null = null;
   private clock = 0;
+  /** On your way down, and for how long. "fresh" once no key is held any more from walking there. */
+  private going: { to: string; how: How; t: number; fresh: boolean } | null = null;
   /** How long you've been standing still before something that sends you to sleep. */
   private still = 0;
   /** The length of the shadow you throw, away from the fire. Without a fire beside you there is none. */
@@ -100,7 +103,7 @@ export class TopDown {
   /** Starts dark and fades in, for coming back up. */
   wake() { this.fade = 1; }
 
-  get busy() { return this.progress < 1 || this.pending !== null || this.fade > 0; }
+  get busy() { return this.progress < 1 || this.pending !== null || this.fade > 0 || this.going !== null; }
 
   /** "idle" is false while something else has your attention: a page, a conversation, the title. */
   update(dt: number, held: Facing | null, idle = true) {
@@ -113,12 +116,13 @@ export class TopDown {
       return;
     }
     if (this.fade > 0) { this.fade = Math.max(0, this.fade - dt / 180); return; }
+    if (this.going) { if (idle) this.go(dt, held !== null); return; }
     if (this.progress < 1) {
       this.progress = Math.min(1, this.progress + dt / STEP_MS);
       if (this.progress < 1) return;
       const thing = thingAt(this.map, this.x, this.y);
       if (thing?.kind === 'door') { this.hooks.onWay(tileAt(this.map, this.x, this.y)); this.pending = () => this.arrive(thing); return; }
-      if (thing?.kind === 'descent') { this.pending = () => this.hooks.onDescent(thing.to); return; }
+      if (thing?.kind === 'descent') { this.going = { to: thing.to, how: thing.how, t: 0, fresh: false }; this.hooks.onDrowsy(true); return; }
     }
     if (!held) return;
     this.facing = held;
@@ -132,6 +136,20 @@ export class TopDown {
     this.hooks.onStep(tileAt(this.map, this.x, this.y));
   }
 
+  /** Down you go. A new key press takes you there at once. */
+  private go(dt: number, held: boolean) {
+    const { going } = this;
+    if (!going) return;
+    going.t += dt;
+    if (!held) going.fresh = true;
+    if ((held && going.fresh) || going.t >= (this.hooks.reducedMotion ? DIM : GOING[going.how])) this.land(going.to);
+  }
+  private land(to: string) {
+    this.going = null;
+    this.fade = 1;
+    this.pending = () => { this.hooks.onDrowsy(false); this.hooks.onDescent(to); };
+  }
+
   /** Doing nothing, in the right spot, sends you to sleep. Anything else wakes you with a start. */
   private doze(dt: number, idle: boolean) {
     const [dx, dy] = STEP[this.facing];
@@ -140,7 +158,7 @@ export class TopDown {
     const was = this.still;
     this.still = to ? was + dt : 0;
     if (was > DROWSY !== this.still > DROWSY) this.hooks.onDrowsy(this.still > DROWSY);
-    if (to && this.still >= DROWSY + NOD) { this.still = 0; this.fade = 1; this.pending = () => { this.hooks.onDrowsy(false); this.hooks.onDescent(to); }; }
+    if (to && this.still >= DROWSY + NOD) { this.still = 0; this.land(to); }
   }
 
   /** The one thing in the room that moves, and it gets longer while you stay. */
@@ -162,6 +180,7 @@ export class TopDown {
   }
 
   act() {
+    if (this.going) return this.land(this.going.to);
     if (this.busy) return;
     const thing = this.ahead();
     if (!thing) return;
@@ -193,6 +212,18 @@ export class TopDown {
     }
   }
 
+  /** You, on your way down: the last to go when the house sinks, and turning round when you drop. */
+  private drawGoing(ctx: CanvasRenderingContext2D, w: number, h: number, x: number, y: number, { how, t }: { how: How; t: number }) {
+    if (how === 'drop') drawHole(ctx, w, h, x + T / 2, y + T / 2, t, this.place.palette);
+    const { facing, size } = how === 'drop' ? falling(t) : { facing: 'down' as const, size: 1 };
+    const [wide, high] = [Math.round(T * size), Math.round(T * size)];
+    const left = Math.max(0, Math.min(1, (t - GOING.sink + 450) / 400)); // only for the one who stays behind
+    ctx.globalAlpha = how === 'sink' ? 1 - left : 1;
+    ctx.imageSmoothingEnabled = false;
+    if (wide > 1) ctx.drawImage(this.person('visitor', VISITOR, facing, 0), x + Math.round((T - wide) / 2), y - 3 + Math.round((T - high) / 2), wide, high);
+    ctx.globalAlpha = 1;
+  }
+
   draw(ctx: CanvasRenderingContext2D, w: number, h: number) {
     const [dx, dy] = STEP[this.facing];
     const px = (this.x - dx * (1 - this.progress)) * T;
@@ -209,7 +240,15 @@ export class TopDown {
     ctx.fillStyle = this.place.palette[0];
     ctx.fillRect(0, 0, w, h);
     const floats: [HTMLCanvasElement, number, number][] = [];
-    for (let y = Math.max(0, Math.floor(cy / T)); y <= Math.min(this.map.rows.length - 1, (cy + h) / T); y++) {
+    const moving = this.hooks.reducedMotion ? null : this.going;
+    const lowest = Math.min(this.map.rows.length - 1, Math.floor((cy + h) / T));
+    const highest = Math.max(0, Math.floor(cy / T));
+    for (let y = highest; y <= lowest; y++) {
+      const last = lowest - highest + 1;
+      const row = moving?.how === 'sink' ? rowAt(moving.t, y === this.y ? last : lowest - y, last) : null;
+      if (row?.gone) continue;
+      ctx.save();
+      if (row) { ctx.translate(row.dx, Math.round(row.dy * h)); ctx.globalAlpha = row.light; }
       for (let x = Math.max(0, Math.floor(cx / T)); x <= Math.min(this.map.rows[0].length - 1, (cx + w) / T); x++) {
         const tile = tileAt(this.map, x, y);
         ctx.drawImage(this.sprite(tile, () => TILES[tile].draw()), x * T - cx, y * T - cy);
@@ -227,8 +266,10 @@ export class TopDown {
         const grade = thing?.kind === 'entry' ? this.hooks.markFor(thing.id) : thing?.kind === 'life' ? this.hooks.markFor('life') : null;
         if (grade) floats.push([this.sprite(`mark/${grade}`, () => gradeMark(grade)), x, y]);
       }
+      ctx.restore();
     }
     if (this.shadow > 0) this.drawShadow(ctx, Math.round(px - cx) + T / 2, Math.round(py - cy) + 10);
+    if (moving) return this.drawGoing(ctx, w, h, Math.round(px - cx), Math.round(py - cy), moving);
     const frame = this.progress < 1 && this.progress > 0.2 && this.progress < 0.8 ? this.foot : 0;
     ctx.drawImage(this.person('visitor', VISITOR, this.facing, frame), Math.round(px - cx), Math.round(py - cy) - 3);
     for (const [img, x, y] of floats) {
@@ -254,8 +295,9 @@ export class TopDown {
         }
       }
     }
-    if (this.fade > 0) {
-      ctx.globalAlpha = this.fade;
+    const dim = Math.max(this.fade, this.going ? Math.min(1, this.going.t / DIM) : 0);
+    if (dim > 0) {
+      ctx.globalAlpha = dim;
       ctx.fillStyle = this.place.palette[0];
       ctx.fillRect(0, 0, w, h);
       ctx.globalAlpha = 1;
