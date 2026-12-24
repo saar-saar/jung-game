@@ -21,15 +21,13 @@ export function lids(t: number) {
   const s = (t - a) / (b - a);
   return from + (to - from) * s * s * (3 - 2 * s);
 }
-/** How long your shadow is before the fire, in pixels: when you come up to it, and once your eyes begin to close. */
-const SHADOW = [13, 44];
+/** How far your shadow reaches before the fire, in pixels: at first, and once your eyes begin to close. */
+const SHADOW = [20, 46];
+/** Its shape, from the feet to the crown: half as wide as it is there. Below zero there is floor between the legs. */
+const SHAPE = [-3, -3, -3, 3, 4, 4, 4, 4, 4, 3, 2, 3, 4, 5, 5, 5, 4, 3];
+/** So long it lies still, for you to see what it is. Then it begins to move and to grow. */
+export const SETTLED = 1800;
 const VISITOR: Look = { hair: 1, coat: 2, legs: 0 };
-/** How wide the visitor is at every height, from the feet up. That is what a shadow is made of. */
-const outline = () => {
-  const { data, w } = person(VISITOR, 'up', 0);
-  return Array.from({ length: data.length / w }, (_, y) => [...data.slice(y * w, (y + 1) * w)].filter((c) => c >= 0).length).filter(Boolean).reverse();
-};
-
 interface Hooks {
   onThing(thing: Ahead): void;
   onArrive(map: WorldMap, place: Place): void;
@@ -71,7 +69,6 @@ export class TopDown {
   /** The length of the shadow you throw, away from the fire. Without a fire beside you there is none. */
   shadow = 0;
   private away: 1 | -1 = 1;
-  private readonly outline = outline();
   /** True when the player stands in the lower half of the view, so speech can go above. */
   low = false;
   private readonly sprites = new Map<string, HTMLCanvasElement>();
@@ -150,7 +147,7 @@ export class TopDown {
   private throwShadow(dt: number) {
     const fire = this.progress < 1 ? undefined : ([-1, 1] as const).find((dx) => { const t = thingAt(this.map, this.x + dx, this.y); return t?.kind === 'say' && t.doze; });
     if (fire) this.away = fire === 1 ? -1 : 1;
-    const want = fire ? SHADOW[0] + (SHADOW[1] - SHADOW[0]) * Math.min(1, this.still / DROWSY) : 0;
+    const want = fire ? SHADOW[0] + (SHADOW[1] - SHADOW[0]) * Math.max(0, Math.min(1, (this.still - SETTLED) / (DROWSY - SETTLED))) : 0;
     this.shadow = Math.abs(want - this.shadow) < 0.5 ? want : this.shadow + (want - this.shadow) * Math.min(1, dt / 220);
   }
 
@@ -184,14 +181,15 @@ export class TopDown {
 
   private drawShadow(ctx: CanvasRenderingContext2D, x: number, y: number) {
     const t = this.hooks.reducedMotion ? 0 : this.clock;
-    const flicker = Math.sin(t / 210) * 1.4 + Math.sin(t / 87) * 0.8;
-    const long = Math.round(this.shadow + flicker * Math.min(1, this.shadow / SHADOW[0]));
+    const restless = Math.max(0, Math.min(1, (this.still - SETTLED) / 900));
+    const reach = Math.round(this.shadow + (Math.sin(t / 210) * 1.6 + Math.sin(t / 87) * 0.9) * restless);
     ctx.fillStyle = this.place.palette[2];
-    for (let i = 3; i < long; i++) {
-      const u = i / long;
-      const half = Math.round((this.outline[Math.floor(u * this.outline.length)] - 4) * (0.42 + u * 0.08));
-      const sway = Math.round(Math.sin(t / 330) * u * 1.6);
-      ctx.fillRect(x + this.away * i, y + sway - half, 1, half * 2);
+    for (let i = 0; i < reach; i++) {
+      const u = i / reach;
+      const wide = SHAPE[Math.floor(u * SHAPE.length)];
+      const at = this.away > 0 ? x + 4 + i : x - 5 - i;
+      const mid = y - Math.round(u * 3 + Math.sin(t / 330) * u * 1.4 * restless); // it falls a little up the floor
+      if (wide < 0) { ctx.fillRect(at, mid + wide, 1, -wide - 1); ctx.fillRect(at, mid + 1, 1, -wide - 1); } else ctx.fillRect(at, mid - wide, 1, wide * 2);
     }
   }
 
@@ -216,7 +214,7 @@ export class TopDown {
         const tile = tileAt(this.map, x, y);
         ctx.drawImage(this.sprite(tile, () => TILES[tile].draw()), x * T - cx, y * T - cy);
         const thing = thingAt(this.map, x, y);
-        if (this.shadow > 0 && !this.hooks.reducedMotion && thing?.kind === 'say' && thing.doze) {
+        if (this.still > SETTLED && !this.hooks.reducedMotion && thing?.kind === 'say' && thing.doze) {
           const n = Math.floor(this.clock / 170) % FLAMES.length;
           ctx.drawImage(this.sprite(`flames/${n}`, () => hearth(n)), x * T - cx, y * T - cy);
         }
@@ -230,7 +228,7 @@ export class TopDown {
         if (grade) floats.push([this.sprite(`mark/${grade}`, () => gradeMark(grade)), x, y]);
       }
     }
-    if (this.shadow > 0) this.drawShadow(ctx, Math.round(px - cx) + T / 2, Math.round(py - cy) + 11);
+    if (this.shadow > 0) this.drawShadow(ctx, Math.round(px - cx) + T / 2, Math.round(py - cy) + 10);
     const frame = this.progress < 1 && this.progress > 0.2 && this.progress < 0.8 ? this.foot : 0;
     ctx.drawImage(this.person('visitor', VISITOR, this.facing, frame), Math.round(px - cx), Math.round(py - cy) - 3);
     for (const [img, x, y] of floats) {

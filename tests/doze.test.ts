@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Facing } from '../src/art/people.ts';
-import { DROWSY, lids, NOD, TopDown } from '../src/modes/topdown.ts';
+import { DROWSY, lids, NOD, SETTLED, TopDown } from '../src/modes/topdown.ts';
 import { PLACES } from '../src/world/places.ts';
 
 const FRAME = 16;
@@ -41,10 +41,12 @@ describe('the fire at Bollingen', () => {
   });
   it('gives you a shadow that gets longer while you stay, and only there', () => {
     const { world, wait } = byTheFire();
-    wait(1000);
+    wait(SETTLED - 200);
     const early = world.shadow;
+    expect(early, 'whole, before it does anything').toBeGreaterThan(15);
+    wait(160);
+    expect(world.shadow, 'lies still at first').toBe(early);
     wait(DROWSY);
-    expect(early).toBeGreaterThan(0);
     expect(world.shadow).toBeGreaterThan(early * 1.5);
     wait(FRAME, 'right');
     wait(3000);
