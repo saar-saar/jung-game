@@ -78,7 +78,7 @@ Of the 84 entries, one rests on abstracts alone: Emma Jung’s desk. The others 
 | Huskinson 2012 | Upside down | Jung’s passage of 1934 in his own words, and how the rooms came to be swapped |
 | Domino 1976 | What are dreams for? | How strong the connections were |
 | Roesler 2020 | What are dreams for? (further reading) | |
-| *Memories, Dreams, Reflections*, pp. 158–161 | Whose skulls? | The scene in full. We have it only in the pieces that Saban, Jones and Lu quote. Why those two women, whether he says more about his marriage there, and how Freud took the answer. |
+| *Memories, Dreams, Reflections*, pp. 190–194 in the Collins edition of 2019 that we use (pp. 158–161 in the edition that Saban cites) | Whose skulls? | The scene in full. We have it only in the pieces that Saban, Jones and Lu quote. Why those two women, whether he says more about his marriage there, and how Freud took the answer. |
 | Schellinski 2019 | Whose skulls? | What she bases the two dead children on |
 | Breuer 1895, p. 199 | The house was already there | The words were read; the page number is illegible in the text of the scan and was counted from the pages around it. |
 
