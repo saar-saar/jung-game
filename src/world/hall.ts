@@ -12,7 +12,7 @@ export const hall = new Level({
   about: 'A house and a high hall you are dreaming, seen from the side',
   tune: 'hall',
   start: { x: 33, y: 47 },
-  wake: { kind: 'door', map: 'loft', mark: 'z', facing: 'down' },
+  wake: { kind: 'door', map: 'hearth', mark: 'k', facing: 'right' },
   layers: [
     { name: 'The council hall', from: 0, look: 'divan', air: [], sink: 0 },
     { name: 'A narrow stair', from: 30, look: 'hall', air: ['cave'], sink: 5 },
@@ -71,8 +71,8 @@ export const hall = new Level({
     '########################################',
   ],
   marks: {
-    x: { figure: 'bed', thing: { kind: 'door', map: 'loft', mark: 'z', facing: 'down' } },
-    y: { figure: 'littledoor', thing: { kind: 'door', map: 'loft', mark: 'z', facing: 'down' } },
+    x: { figure: 'bed', thing: { kind: 'door', map: 'hearth', mark: 'k', facing: 'right' } },
+    y: { figure: 'littledoor', thing: { kind: 'door', map: 'hearth', mark: 'k', facing: 'right' } },
     1: { figure: 'bible', thing: { kind: 'entry', id: 'fishskin' } },
     2: { figure: 'frame', thing: { kind: 'entry', id: 'father' } },
     3: { figure: 'mirror', thing: { kind: 'entry', id: 'comesback' } },

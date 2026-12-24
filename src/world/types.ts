@@ -6,8 +6,8 @@ import type { Air } from '../sound/synth.ts';
 export type Thing =
   /** Opens a sourced entry from /content. */
   | { kind: 'entry'; id: string }
-  /** A plain remark by the narrator. Atmosphere and questions only, never a fact about Jung. */
-  | { kind: 'say'; lines: string[] }
+  /** A plain remark by the narrator. Atmosphere and questions only, never a fact about Jung. Stand still before one with "doze" and you fall asleep, into that level. */
+  | { kind: 'say'; lines: string[]; doze?: string }
   /** Fictional and unnamed. They may talk freely but make no factual claims (docs/SOURCING.md, rule 4). */
   | { kind: 'person'; name: string; look: Look; facing: Facing; lines: string[] }
   /** Leads to the matching mark on another map, in any place; you arrive one step beyond it. */
@@ -22,6 +22,9 @@ export const isSight = (t: Thing | undefined): t is Sight => t?.kind === 'entry'
 /** Whatever else can be in front of you: a board, or something chance has put there (src/strays.ts). */
 export type Ahead = Exclude<Thing, { kind: 'door' | 'descent' }> | { kind: 'stray'; id: string };
 export const isWay = (t: Thing | undefined) => t?.kind === 'door' || t?.kind === 'descent';
+
+/** The level this leads into, if it leads into one at all. */
+export const intoLevel = (t: Thing | undefined) => (t?.kind === 'descent' ? t.to : t?.kind === 'say' ? t.doze : undefined);
 
 export interface Mark { tile: string; thing: Thing }
 export interface WorldMap {

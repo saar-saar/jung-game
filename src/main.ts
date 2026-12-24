@@ -73,6 +73,7 @@ const world = new TopDown(PLACES, {
   onStep: (tile) => sound.step(groundOf(tile)),
   onWay: (tile) => sound.effect(wayOf(tile)),
   onDescent: (to) => goBelow(levelById(to)!),
+  onDrowsy: (on) => { if (!sheetOpen()) sound.hush(on ? 0.35 : 1); },
   markFor: (id) => markFor(id),
   get reducedMotion() { return calm(); },
 }, save.at);
@@ -362,7 +363,7 @@ function tick(now: number) {
     const still = !below.busy && Math.abs(body.vx) < 1 && (body.ground || body.climbing);
     at.at = `${below.level.id}:${cellOf(body).join()}:${body.facing > 0 ? 'right' : 'left'}:${still ? 'still' : 'moving'}`;
   } else {
-    world.update(dt, free() ? input.direction : null);
+    world.update(dt, free() ? input.direction : null, free());
     world.draw(ctx, canvas.width, canvas.height);
     at.at = `${world.map.id}:${world.x},${world.y}:${world.facing}:${world.busy ? 'moving' : 'still'}`;
   }

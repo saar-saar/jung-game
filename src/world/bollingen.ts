@@ -90,7 +90,7 @@ export const bollingen: Place = {
         ' W:::::::::::W ',
         ' W:::::::::3:W ',
         ' W::::①②③::::W ',
-        ' ◐::::④1⑥::::◑ ',
+        ' k::::④1⑥::::◑ ',
         ' W::::⑦⑧⑨::::W ',
         ' W:⊓2⊓:::::::W ',
         ' WW::::::::jWW ',
@@ -100,6 +100,7 @@ export const bollingen: Place = {
       marks: {
         d: { tile: 'O', thing: { kind: 'door', map: 'tower', mark: 'd', facing: 'down' } },
         u: { tile: 'U', thing: { kind: 'door', map: 'loft', mark: 'x', facing: 'down' } },
+        k: { tile: '◐', thing: { kind: 'say', lines: ['The fire is warm. There’s nothing here you have to do.'], doze: 'above' } },
         1: { tile: '⑤', thing: { kind: 'entry', id: 'circle' } },
         2: { tile: '⚏', thing: { kind: 'entry', id: 'job' } },
         3: { tile: '✿', thing: { kind: 'entry', id: 'goldenflower' } },
@@ -122,7 +123,7 @@ export const bollingen: Place = {
         ' WWMv___2MWW ',
         ' WM_______MW ',
         ' W_________W ',
-        ' W_1_____xzW ',
+        ' W_1_____x_W ',
         ' W_________W ',
         ' W_____rrr_W ',
         ' WWs___rrrWW ',
@@ -131,8 +132,6 @@ export const bollingen: Place = {
       ],
       marks: {
         x: { tile: 'X', thing: { kind: 'door', map: 'hearth', mark: 'u', facing: 'down' } },
-        // There is no floor above this one.
-        z: { tile: 'U', thing: { kind: 'descent', to: 'above' } },
         1: { tile: 'b', thing: { kind: 'entry', id: 'visions' } },
         2: { tile: '▭', thing: { kind: 'entry', id: 'ravenna' } },
         h: { tile: '◎', thing: { kind: 'say', lines: ['Somebody has painted on the plaster, up here, where hardly anybody comes.', 'Who do you make things for that nobody sees?'] } },

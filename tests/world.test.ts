@@ -3,6 +3,7 @@ import { BODY, HEAD, LEGS } from '../src/art/people.ts';
 import { TILES } from '../src/art/tiles.ts';
 import { PLACES } from '../src/world/places.ts';
 import { LEVELS } from '../src/world/levels.ts';
+import { intoLevel } from '../src/world/types.ts';
 import { arrival, charAt, explore, isSolid, STEP } from '../src/world/world.ts';
 import { entries } from '../scripts/load-content.ts';
 
@@ -54,6 +55,13 @@ describe('maps', () => {
       if (!thing || thing.kind === 'door') continue; // the way down has to be reachable too
       expect(Object.values(STEP).some(([dx, dy]) => canStand(m.id, x + dx, y + dy)), `${m.id}: "${ch}"`).toBe(true);
     }
+  });
+  it('lead into every dream, each in one spot', () => {
+    const into = maps.flatMap((m) => Object.values(m.marks)).flatMap((k) => intoLevel(k.thing) ?? []);
+    expect(into.sort()).toEqual(LEVELS.map((l) => l.id).sort());
+  });
+  it('put you down on free ground when you wake', () => {
+    for (const l of LEVELS) { const a = arrival(maps, l.plan.wake); expect(canStand(a.map.id, a.x, a.y), l.id).toBe(true); }
   });
   it('contain every written entry exactly once', () => {
     const placed = [...maps.flatMap((m) => Object.values(m.marks)), ...LEVELS.flatMap((l) => l.placed)].flatMap((k) => (k.thing.kind === 'entry' ? [k.thing.id] : []));

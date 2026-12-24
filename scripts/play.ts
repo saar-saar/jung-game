@@ -11,6 +11,7 @@ import type { Facing } from '../src/art/people.ts';
 import type { Level, Placed } from '../src/world/level.ts';
 import { LEVELS } from '../src/world/levels.ts';
 import { PLACES } from '../src/world/places.ts';
+import { NOD } from '../src/modes/topdown.ts';
 import { STRAYS } from '../src/strays.ts';
 import { isSight, type Sight, type WorldMap } from '../src/world/types.ts';
 import { around, explore, STEP } from '../src/world/world.ts';
@@ -325,16 +326,23 @@ async function lieDown() {
   await down.context().close();
 }
 
-/** Up the second stair at Bollingen, out of bed again, kneeling beside his father, and out by the little door. */
+/** Falls asleep by the fire at Bollingen, gets out of bed again, kneeling beside his father, and out by the little door. */
 async function goUp() {
-  const page = await open(wide, { read: [], notebook: '', at: { map: 'loft', x: 10, y: 6, facing: 'down' } });
+  const page = await open(wide, { read: [], notebook: '', at: { map: 'hearth', x: 2, y: 8, facing: 'left' } });
   await page.click('#start');
-  await page.waitForTimeout(400);
-  await page.screenshot({ path: shot('loft') });
-  await page.keyboard.down('ArrowUp');
-  await isAt(page, '^above:33,47:', 'takes the stair that goes up');
+  // The game runs slower than the clock when many windows are open, so this waits for what happens and not for how long.
+  const sounds = (loud: string, what: string) => page.waitForFunction((l: string) => document.documentElement.dataset.sound!.endsWith(`:${l}`), loud, { polling: 'raf', timeout: 30_000 })
+    .catch(async () => { throw new Error(`${what}: still ${await heard(page)}`); });
+  await sounds('0.35', 'the sound drops when your eyes begin to close');
+  await page.waitForTimeout(NOD / 2);
+  await page.screenshot({ path: shot('drowsy') });
+  await page.keyboard.down('ArrowLeft');
+  await sounds('1', 'the first key wakes you');
+  await page.keyboard.up('ArrowLeft');
+  check((await at(page)).startsWith('hearth:2,8:'), 'waking up leaves you by the fire');
+  await sounds('0.35', 'and then it starts again');
+  await isAt(page, '^above:33,47:', 'falls asleep by the fire', 30_000);
   check(/^running:hall:\d+:clock:/.test(await heard(page)), `sound: his father’s house has its own music, not ${await heard(page)}`);
-  await page.keyboard.up('ArrowUp');
   await page.waitForTimeout(500);
   await page.screenshot({ path: shot('above-arrive') });
   await page.keyboard.press('m');
@@ -343,7 +351,7 @@ async function goUp() {
   await page.keyboard.press('Escape');
   await page.waitForSelector('dialog', { state: 'detached' });
   await page.keyboard.down('ArrowRight');
-  await isAt(page, '^loft:10,6:', 'gets out of bed beside the stair');
+  await isAt(page, '^hearth:2,8:right', 'gets out of bed and stands with their back to the fire');
   await page.keyboard.up('ArrowRight');
   await page.context().close();
 
@@ -367,7 +375,7 @@ async function goUp() {
   const door = await open(wide, { read: [], notebook: '', at: { map: 'above', x: 31, y: 5, facing: 'down' } });
   await door.click('#start');
   await door.keyboard.down('ArrowRight');
-  await isAt(door, '^loft:10,6:', 'the little door leads back to the tower');
+  await isAt(door, '^hearth:2,8:right', 'the little door leads back to the fire');
   await door.keyboard.up('ArrowRight');
   await door.context().close();
 }

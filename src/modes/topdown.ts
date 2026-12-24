@@ -4,12 +4,23 @@ import { drawStray } from '../art/strays.ts';
 import { TILES } from '../art/tiles.ts';
 import type { Grade } from '../content-types.ts';
 import { toss } from '../strays.ts';
-import { type Ahead, isWay, type Place, type Thing, type WorldMap } from '../world/types.ts';
+import { type Ahead, intoLevel, isWay, type Place, type Thing, type WorldMap } from '../world/types.ts';
 import { around, arrival, isSolid, STEP, thingAt, tileAt } from '../world/world.ts';
 import { bobAt, drawTag } from './marks.ts';
 
 const T = 16;
 const STEP_MS = 190;
+/** How long you stand there before your eyes begin to close, and how long they take. */
+export const DROWSY = 5000;
+export const NOD = 8000;
+/** How far your eyes are shut: they sag, spring open and sag again, twice, and then stay shut. */
+const LIDS = [[0, 0], [0.25, 0.4], [0.31, 0.12], [0.58, 0.65], [0.64, 0.35], [1, 1]] as const;
+export function lids(t: number) {
+  const i = Math.max(1, LIDS.findIndex(([at]) => at >= t));
+  const [[a, from], [b, to]] = [LIDS[i - 1], LIDS[i]];
+  const s = (t - a) / (b - a);
+  return from + (to - from) * s * s * (3 - 2 * s);
+}
 const VISITOR: Look = { hair: 1, coat: 2, legs: 0 };
 
 interface Hooks {
@@ -20,6 +31,8 @@ interface Hooks {
   onWay(tile: string): void;
   /** Stepped onto the way down. The screen is dark at that moment. */
   onDescent(to: string): void;
+  /** Your eyes begin to close, or are open again. */
+  onDrowsy(on: boolean): void;
   /** The evidence mark to float over an entry, or null once it has been read. "life" is for the boards. */
   markFor(entryId: string): Grade | 'life' | null;
   readonly reducedMotion: boolean;
@@ -46,6 +59,8 @@ export class TopDown {
   private fade = 0;
   private pending: (() => void) | null = null;
   private clock = 0;
+  /** How long you've been standing still before something that sends you to sleep. */
+  private still = 0;
   /** True when the player stands in the lower half of the view, so speech can go above. */
   low = false;
   private readonly sprites = new Map<string, HTMLCanvasElement>();
@@ -79,8 +94,10 @@ export class TopDown {
 
   get busy() { return this.progress < 1 || this.pending !== null || this.fade > 0; }
 
-  update(dt: number, held: Facing | null) {
+  /** "idle" is false while something else has your attention: a page, a conversation, the title. */
+  update(dt: number, held: Facing | null, idle = true) {
     this.clock += dt;
+    this.doze(dt, idle && !held && !this.busy);
     if (this.pending) {
       this.fade = Math.min(1, this.fade + dt / 180);
       if (this.fade === 1) { this.pending(); this.pending = null; }
@@ -104,6 +121,17 @@ export class TopDown {
     this.progress = 0;
     this.foot = this.foot === 1 ? 2 : 1;
     this.hooks.onStep(tileAt(this.map, this.x, this.y));
+  }
+
+  /** Doing nothing, in the right spot, sends you to sleep. Anything else wakes you with a start. */
+  private doze(dt: number, idle: boolean) {
+    const [dx, dy] = STEP[this.facing];
+    const before = thingAt(this.map, this.x + dx, this.y + dy);
+    const to = idle && before?.kind === 'say' ? intoLevel(before) : undefined;
+    const was = this.still;
+    this.still = to ? was + dt : 0;
+    if (was > DROWSY !== this.still > DROWSY) this.hooks.onDrowsy(this.still > DROWSY);
+    if (to && this.still >= DROWSY + NOD) { this.still = 0; this.fade = 1; this.pending = () => { this.hooks.onDrowsy(false); this.hooks.onDescent(to); }; }
   }
 
   private strayAt(x: number, y: number) { return this.stray?.x === x && this.stray.y === y; }
@@ -169,6 +197,26 @@ export class TopDown {
     ctx.drawImage(this.person('visitor', VISITOR, this.facing, frame), Math.round(px - cx), Math.round(py - cy) - 3);
     for (const [img, x, y] of floats) {
       drawTag(ctx, img, x * T - cx + T / 2, y * T - cy, bobAt(this.clock, x, this.hooks.reducedMotion), this.place.palette[0], this.place.palette[3]);
+    }
+    if (this.still > DROWSY) {
+      const t = Math.min(1, (this.still - DROWSY) / NOD);
+      ctx.fillStyle = this.place.palette[0];
+      if (this.hooks.reducedMotion) {
+        ctx.globalAlpha = t;
+        ctx.fillRect(0, 0, w, h);
+        ctx.globalAlpha = 1;
+      } else {
+        // The lids meet at what you're looking at, so that's the last you see of the room.
+        const [ex, ey] = [(this.x + dx) * T - cx + T / 2, (this.y + dy) * T - cy + T / 2];
+        const shut = lids(t);
+        for (let x = 0; x < w; x += 4) {
+          const corner = ((x - ex) / Math.max(ex, w - ex)) ** 2 * 0.55 * (1 - shut);
+          const share = shut + corner * Math.min(1, shut * 4);
+          const [top, foot] = [Math.round((ey * share) / 2) * 2, Math.round(((h - ey) * share) / 2) * 2];
+          ctx.fillRect(x, 0, 4, top);
+          ctx.fillRect(x, h - foot, 4, foot);
+        }
+      }
     }
     if (this.fade > 0) {
       ctx.globalAlpha = this.fade;
