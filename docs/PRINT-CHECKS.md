@@ -24,7 +24,7 @@ Of the 66 entries, three rest on abstracts alone: Emma Jung’s desk, in Bolling
 | Shamdasani 1998, on two papers by Moltzer | A footnote on page 569, The walk in the garden | The two talks of 1916 themselves. We know them through Saban and Schepers. |
 | Schoenl and Peck 2012, Schoenl 2014, 2016; Lammers 2012; Burston 2025; Moriarty 2021 | What the letters say | What exactly is worse than assumed. Burston’s evidence. When Léon made his accusation; the abstract gives no date. |
 | Dalal 1988; Samuels 2019, 2025; Sorge 2024 (free) | Page 434 | Dalal’s passages. Whether Sorge changed anything between the lecture we cite and the printed article. |
-| Stephens 2018, Adams 2003, Roberts 2020 | The third chair | Healy’s biography itself. The diary, in the original: we paraphrase a Portuguese translation of it. |
+| Stephens 2018, Adams 2003, Roberts 2020 | The third chair | Healy’s biography itself. The diary, in the original: we paraphrase a Portuguese translation of it. Who came up with the name “complex psychology”: Perússolo reports Bernardini (Wolff) and quotes Shamdasani (Jung). The game gives both. |
 | Shamdasani and Beebe 2010, Owens 2011, Saban 2026 | The book he kept back, The hero has to go | The 1957 statement in its original context |
 | Zervas 2025, Odajnyk 2010, L. Hill 2022 | October 1913, Munich, Out through the monster | The visions in the wording of the journals |
 | Boechat 2017, Boccassini 2025, Lopes da Silveira 2024, G. Hill 2025 | The figures in the descent | How the figures look in the journals |
@@ -125,6 +125,6 @@ On 24 December 2026 all 118 links were tried again. 106 answered: the page itsel
 - Library of Congress: the Red Book exhibition
 - Consensus: Walker 2005, L. Hill 2022
 - Historical Dictionary of Switzerland: Graf-Nold 2005 (the address was copied from the page)
-- Wikipedia, on Maud Oakes (too many requests at the time)
+- the record of Maud Oakes’s book at the Internet Archive (it replaces a link to Wikipedia; the record exists, the page wasn’t opened)
 
 Added later: De Groene Amsterdammer (Eaton 2026) turns programs away and was read in a copy made by hand. The page of the publisher Querido (Schepers 2025) wasn’t opened. The Huygens Institute (Schepers 2018) works.

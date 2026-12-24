@@ -23,6 +23,17 @@
 10. ● Every page says when it was: one year, or a first and a last. Each of those years must stand in the title, the text or the place cited, or be the year of a source the page cites. That way no date gets in on its own. The year is that of what the page is about. For a dream or a memory that is the year it belongs to, not the year in which Jung told it.
 11. ● `content/life.json` follows the same rules. It holds the chapters of his life and a line on each place, and every one of them names its source. Its dates come from research first. Where only the page of the International Association for Analytical Psychology has them, that page is named; it carries no date and no author.
 
+## The second reading
+
+On 24 December 2026 all 240 cited paragraphs were read again next to their sources: 226 on the pages and 14 in `content/life.json`. The notes under further reading, the questions, the lines in the game and the page about the game were read as well. Where a source is known only by its abstract, the paragraph was read next to the abstract, so that check goes no deeper than the abstract does. Of the 226 paragraphs, 40 rest on abstracts alone. Every source with a DOI was compared with OpenAlex: authors, title, year, volume, pages, and whether it had been retracted. None had been.
+
+Some twenty places said more than their source, or something slightly different. The kinds of slip to look for next time:
+
+- a word that makes the claim stronger (“most analysts” for one panel, “that is how” for one way among several)
+- one author's view told as a fact, or one side of a disagreement left out
+- a date or a silence rounded off (White went on writing; it was Jung who stopped)
+- a page number that stops one page too early
+
 ## Chance
 
 Outdoors something sometimes lies on the visitor's path (`src/strays.ts`). A coin decides whether, and lots decide what and where. The draw never looks at what has been read, and the lines never hint at a page. If either changes, the sums the game shows afterwards are untrue. The twelve things and their lines are ours. What Jung and his critics say about coincidence stands on the pages, with sources.
@@ -44,7 +55,7 @@ Read on 24 December 2026. This is our own reading, not legal advice.
 What that comes to here:
 
 - Every quotation stands in a paragraph that discusses it, in quotation marks, with author, title and place one click away.
-- None is longer than 40 words. Together they are 1348 of the 12,167 words on the pages, about one in nine. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
+- None is longer than 40 words. Together they are 1357 of the 12,310 words on the pages, about one in nine. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
 - Only published texts are quoted. The *Red Book* is quoted only by way of articles that quote it.
 
 Where the rules leave room for argument:
