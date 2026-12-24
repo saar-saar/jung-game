@@ -48,24 +48,6 @@ export function visitor(pose: Pose): Pixels {
   return p.stamp(HEAD, HEX, 0, 1).stamp(coat, HEX, 0, 10).stamp(legs, HEX, 0, 18);
 }
 
-/**
- * Kneeling, sitting back on the heels, leaning forward, and as far down as it goes. However long you wait, one line of pixels
- * stays between your forehead and the floor. This screen has nothing smaller.
- */
-export type Kneeling = 'heels' | 'lean' | 'low';
-export function kneeling(how: Kneeling): Pixels {
-  const legs = (p: Pixels, y: number) => p.rect(0, y, 15, 5, 0).rect(1, y + 1, 13, 3, 7).rect(0, y + 2, 3, 3, 0).rect(1, y + 2, 2, 2, 4);
-  if (how === 'heels') return P(24, 21).rect(1, 17, 15, 4, 0).rect(2, 18, 13, 2, 7).rect(1, 18, 3, 2, 4).rect(7, 14, 14, 5, 0).rect(8, 15, 12, 3, 7).stamp(HEAD, HEX, 4, 0).stamp(COAT.still.slice(0, 7), HEX, 4, 9);
-  if (how === 'lean') {
-    const p = legs(P(30, 20), 15).oval(8, 12, 7, 6, 0).oval(8, 12, 6, 5, 9).oval(15, 9, 9, 6, 0).oval(15, 9, 8, 5, 9);
-    return p.rect(18, 11, 4, 9, 0).rect(19, 11, 2, 7, 9).rect(19, 18, 3, 1, 6).oval(23.5, 7.5, 5, 5.5, 0).oval(23.5, 7.5, 4, 4.5, 6).oval(22, 5, 4, 3, 8);
-  }
-  const p = legs(P(32, 17), 12).oval(8, 9, 7.5, 7, 0).oval(8, 9, 6.5, 6, 9).oval(15, 9, 10, 6, 0).oval(15, 9, 9, 5, 9).rect(12, 9, 11, 4, 9);
-  p.oval(26, 10.5, 5.5, 5, 0).oval(26, 10.5, 4.5, 4, 6).oval(25, 8.4, 4.4, 2.6, 8).rect(14, 13, 10, 3, 0).rect(15, 13, 9, 2, 9).rect(23, 14, 3, 2, 6);
-  // the line of light
-  return p.rect(21, 15, 11, 1, -1).rect(23, 14, 6, 2, 6).rect(20, 16, 12, 1, 15);
-}
-
 /* ---------- figures, standing on their bottom edge ---------- */
 /** A seat on the gallery, with a sheet of paper over it. */
 const cushion = (dark: number, light: number) => P(28, 30).oval(14, 24, 13, 6, 0).oval(14, 23, 12, 5, dark).oval(14, 21, 10, 3, light).rect(6, 0, 16, 12, 0).rect(7, 1, 14, 10, 15).rect(9, 3, 10, 1, 8).rect(9, 5, 8, 1, 8).rect(9, 7, 9, 1, 8);

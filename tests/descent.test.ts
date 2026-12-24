@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { FIGURE_NAMES, figure, kneeling, SCENERY_CHARS, VISITOR_PARTS, visitor } from '../src/art/below.ts';
+import { FIGURE_NAMES, figure, SCENERY_CHARS, VISITOR_PARTS, visitor } from '../src/art/below.ts';
 import { BODY_H, bodyAt, CELL, cellOf, holds, step, type Cells, type Held } from '../src/modes/body.ts';
 import { LEVELS } from '../src/world/levels.ts';
 import { PLACES } from '../src/world/places.ts';
@@ -61,15 +61,11 @@ describe('moving in the descent', () => {
   });
 });
 
-describe('kneeling in the council hall', () => {
-  const SKIN = 6;
-  const lowest = (p: ReturnType<typeof visitor>) => Math.max(...[...p.data].flatMap((c, i) => (c === SKIN ? [Math.floor(i / p.w)] : [])));
-  it('brings his father’s head to the floor, and yours to one line of pixels above it', () => {
-    const [father, you] = [figure('bowed'), kneeling('low')];
-    expect(lowest(father)).toBe(father.h - 1);
-    expect(lowest(you)).toBe(you.h - 2);
-    const head = [...you.data.slice((you.h - 2) * you.w, (you.h - 1) * you.w)].flatMap((c, x) => (c === SKIN ? [x] : []));
-    for (const x of head) expect(you.data[(you.h - 1) * you.w + x], 'light under the forehead').toBe(15);
+describe('the council hall', () => {
+  it('brings his father’s forehead to the floor', () => {
+    const SKIN = 6;
+    const father = figure('bowed');
+    expect([...father.data.slice((father.h - 1) * father.w)]).toContain(SKIN);
   });
 });
 

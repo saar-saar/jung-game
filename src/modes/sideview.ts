@@ -1,4 +1,4 @@
-import { figure, kneeling, placeOf, scene, visitor, type Kneeling, type Pose } from '../art/below.ts';
+import { figure, placeOf, scene, visitor, type Pose } from '../art/below.ts';
 import { EGA, EGA_SHADES } from '../art/ega.ts';
 import { gradeMark } from '../art/marks.ts';
 import type { Pixels } from '../art/pixels.ts';
@@ -6,15 +6,13 @@ import type { Grade } from '../content-types.ts';
 import type { Door, Layer, Level, Look, Placed } from '../world/level.ts';
 import type { Effect, Ground } from '../sound/synth.ts';
 import type { Sight } from '../world/types.ts';
-import { BODY_H, BODY_W, bodyAt, CELL, cellOf, centre, holds, step, type Body, type Held } from './body.ts';
+import { BODY_H, bodyAt, CELL, cellOf, centre, holds, step, type Body, type Held } from './body.ts';
 import { bobAt, drawTag } from './marks.ts';
 import { Dark } from './dark.ts';
 
 const STEP_S = 1 / 120;
 const REACH = 22;
 const UNDERFOOT: Record<Look, Ground> = { stage: 'wood', cellar: 'wood', deep: 'stone', attic: 'wood', salon: 'wood', hall: 'stone', vault: 'stone', cave: 'path', divan: 'stone' };
-/** How long it takes to get all the way down, in milliseconds. Further than that it doesn't go. */
-const DOWN = 1300;
 
 interface Hooks {
   onThing(thing: Sight): void;
@@ -40,8 +38,6 @@ export class SideView {
   private clock = 0;
   private spare = 0;
   private walked = 0;
-  /** How far into kneeling, from 0 to DOWN. */
-  private bent = 0;
   private view = { x: 0, y: 0, set: false };
   private readonly pictures = new Map<string, HTMLCanvasElement>();
   private readonly dark = new Dark();
@@ -66,7 +62,6 @@ export class SideView {
     this.body = known ? bodyAt(at.x, at.y) : this.beginning();
     this.fade = 1;
     this.leaving = null;
-    this.bent = 0;
     this.view.set = false;
     this.layer = level.layerAt(cellOf(this.body)[1]);
     this.dark.set(this.layer.light);
@@ -92,7 +87,6 @@ export class SideView {
     const before = this.body.x + this.body.y;
     const { ground, climbing, vy } = this.body;
     const paces = Math.floor(this.walked / 18);
-    this.kneel(dt, held);
     for (this.spare += dt / 1000; this.spare >= STEP_S; this.spare -= STEP_S) step(this.body, held, this.level.cellAt, STEP_S);
     this.walked += Math.abs(this.body.x + this.body.y - before);
     if (Math.floor(this.walked / 18) > paces) {
@@ -106,20 +100,6 @@ export class SideView {
     if (here?.kind === 'door') this.leave(here);
     const layer = this.level.layerAt(y);
     if (layer !== this.layer && this.body.ground) { this.layer = layer; this.hooks.onLayer(layer); }
-  }
-
-  /** Down, beside a figure that kneels, is kneeling with it. Letting go is getting up, and walking off is always possible. */
-  private kneel(dt: number, held: Held) {
-    const b = this.body;
-    const beside = held.down && b.ground && !held.left && !held.right && !held.jump ? this.beside() : undefined;
-    if (!beside?.kneel) {
-      this.bent = held.left || held.right || held.jump || this.hooks.reducedMotion ? 0 : Math.max(0, this.bent - dt * 3);
-      return;
-    }
-    const aside = beside.x * CELL + (CELL - BODY_W) / 2 - b.x;
-    b.x += Math.sign(aside) * Math.min(Math.abs(aside), dt * 0.06);
-    b.facing = (beside.aside ?? 0) < 0 ? -1 : 1;
-    this.bent = this.hooks.reducedMotion ? DOWN : Math.min(DOWN, this.bent + dt);
   }
 
   /** The nearest thing within arm's reach. */
@@ -148,9 +128,8 @@ export class SideView {
     if (!c) this.pictures.set(name, (c = make().toCanvas(palette)));
     return c;
   }
-  private pose(): Pose | Kneeling {
+  private pose(): Pose {
     const b = this.body;
-    if (this.bent > 0) return this.bent < 450 ? 'heels' : this.bent < DOWN ? 'lean' : 'low';
     if (b.climbing) return Math.floor(this.walked / 10) % 2 ? 'climbA' : 'climbB';
     if (!b.ground) return 'jump';
     return Math.abs(b.vx) < 12 ? 'stand' : (['strideA', 'stand', 'strideB', 'stand'] as const)[Math.floor(this.walked / 9) % 4];
@@ -182,10 +161,10 @@ export class SideView {
     this.level.placed.forEach(paint);
 
     const pose = this.pose();
-    const img = this.picture(`visitor/${pose}`, () => (pose === 'heels' || pose === 'lean' || pose === 'low' ? kneeling(pose) : visitor(pose)));
-    const [px, py] = [Math.round(this.body.x) - ((img.width - BODY_W) >> 1) - cx, Math.round(this.body.y) - (img.height - BODY_H) - cy];
+    const img = this.picture(`visitor/${pose}`, () => visitor(pose));
+    const [px, py] = [Math.round(this.body.x) - 3 - cx, Math.round(this.body.y) - (24 - BODY_H) - cy];
     ctx.save();
-    if (this.body.facing < 0 && !this.body.climbing) { ctx.translate(px * 2 + img.width, 0); ctx.scale(-1, 1); }
+    if (this.body.facing < 0 && !this.body.climbing) { ctx.translate(px * 2 + 16, 0); ctx.scale(-1, 1); }
     ctx.drawImage(img, px, py);
     ctx.restore();
     this.dark.draw(ctx, w, h, { cx, cy, x: bx, y: by }, this.level.lights);

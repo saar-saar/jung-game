@@ -326,7 +326,7 @@ async function lieDown() {
   await down.context().close();
 }
 
-/** Falls asleep by the fire at Bollingen, gets out of bed again, kneeling beside his father, and out by the little door. */
+/** Falls asleep by the fire at Bollingen, gets out of bed again, and leaves by the little door. */
 async function goUp() {
   const page = await open(wide, { read: [], notebook: '', at: { map: 'hearth', x: 2, y: 8, facing: 'left' } });
   await page.click('#start');
@@ -354,23 +354,6 @@ async function goUp() {
   await isAt(page, '^hearth:2,8:right', 'gets out of bed and stands with their back to the fire');
   await page.keyboard.up('ArrowRight');
   await page.context().close();
-
-  const kneel = await open(wide, { read: ['millimetre'], notebook: '', at: { map: 'above', x: 16, y: 17, facing: 'down' } });
-  await kneel.click('#start');
-  await kneel.waitForTimeout(400);
-  await kneel.keyboard.down('ArrowDown');
-  await kneel.waitForTimeout(250);
-  await kneel.screenshot({ path: shot('above-kneel-1') });
-  await kneel.waitForTimeout(600);
-  await kneel.screenshot({ path: shot('above-kneel-2') });
-  await kneel.waitForTimeout(900);
-  await kneel.screenshot({ path: shot('above-kneel-3') });
-  check((await at(kneel)).startsWith('above:17,17:'), `kneels beside him, not at ${await at(kneel)}`);
-  await kneel.keyboard.up('ArrowDown');
-  await kneel.keyboard.down('ArrowLeft');
-  await isAt(kneel, '^above:1[0-4],17:', 'gets up and walks off');
-  await kneel.keyboard.up('ArrowLeft');
-  await kneel.context().close();
 
   const door = await open(wide, { read: [], notebook: '', at: { map: 'above', x: 31, y: 5, facing: 'down' } });
   await door.click('#start');

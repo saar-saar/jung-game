@@ -14,8 +14,8 @@ De twee droomwerelden die er zijn, gaan naar beneden en worden donkerder. Deze g
   - Drie aanwijzingen. De jongen met de mand heeft het over lang in het vuur kijken. Wie naar het vuur kijkt, leest “There’s nothing here you have to do.” En op de kaart staat bij de ronde toren, net als bij de andere twee kamers, dat iets daar ergens heen leidt.
   - De drie ingangen zijn nu elk anders: je klimt naar beneden, je gaat liggen, of je doet niets.
   - Dat je hier bij het vuur in slaap valt, hebben wij bedacht. Waar Jung de droom had, zegt hij niet.
-- **De buiging:** naast de vader kun je buigen, met omlaag. Hoe lang je dat ook inhoudt, er blijft één beeldpunt licht tussen je hoofd en de vloer. Kleiner kan op dit scherm niet.
-- **Je hoeft niet te buigen, en het levert niets op.** Het gaat hier over vrijheid, en een gebedshouding is geen sleutel.
+- **Alleen de vader knielt.** Naast hem is een lege plek. Je kunt er gaan staan, en meer gebeurt er niet. De millimeter staat in de tekst, als die van Jung.
+- **De speler knielt niet.** In een eerdere versie kon dat wel: je hield omlaag ingedrukt en kwam één beeldpunt te kort. Dat is er op 24 december 2026 uitgehaald, om drie redenen. Je kon het doen zonder iets gelezen te hebben, zelfs per ongeluk. De speler is een bezoeker en niet Jung, maar moest wel in zijn plaats tekortschieten, ook wie zelf dagelijks zo bidt. En op een schermafbeelding gaat de uitleg niet mee.
 - **De trap** loopt steil van het midden naar een deurtje hoog in de muur. In het echte gebouw bestaat hij niet. Hij is er vanaf het begin.
 - **Het deurtje gaat niet open.** Wie het probeert, wordt bij het vuur wakker. Jung vertelt niet dat hij naar binnen ging. Hij wist alleen opeens wie er woonde.
 - **De andere uitgang** is het bed onderaan.
@@ -164,4 +164,4 @@ Gespeeld met de echte natuurkunde van het spel: alles is vanaf het begin bereikb
 ########################################
 ```
 
-Nieuw in de code: een vader en een speler die buigen, muren van rode zandsteen, en een gezang dat per laag hoger klinkt in plaats van lager.
+Nieuw in de code: een vader die buigt, muren van rode zandsteen, en een gezang dat per laag hoger klinkt in plaats van lager.

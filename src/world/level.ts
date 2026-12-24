@@ -7,7 +7,7 @@ import type { Thing } from './types.ts';
 
 export type Door = Extract<Thing, { kind: 'door' }>;
 export type BelowThing = Extract<Thing, { kind: 'entry' | 'say' | 'door' }>;
-export interface BelowMark { thing: BelowThing; figure?: FigureName; /** Squares between the mark and its figure. */ aside?: number; ladder?: boolean; /** Stopping here opens the slab in the floor ("S"). */ lifts?: true; /** How far it shines in the dark, in pixels. */ glow?: number; /** Hold down here to kneel beside the figure. */ kneel?: true }
+export interface BelowMark { thing: BelowThing; figure?: FigureName; /** Squares between the mark and its figure. */ aside?: number; ladder?: boolean; /** Stopping here opens the slab in the floor ("S"). */ lifts?: true; /** How far it shines in the dark, in pixels. */ glow?: number }
 export type Look = 'stage' | 'cellar' | 'deep' | 'attic' | 'salon' | 'hall' | 'vault' | 'cave' | 'divan';
 export interface Layer {
   name: string;

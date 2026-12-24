@@ -4,7 +4,8 @@ import { Level } from './level.ts';
  * After the dream in which Jung’s dead father takes him to a sultan’s council hall and kneels. The other two dreams go down
  * and get darker; this one goes up. The hall follows Havell's description of the real one at Fatehpur Sikri. The house, the
  * narrow stair, the steep stair and the little door are in the dream; the fish and the letter come from the Quran and the Bible.
- * Nobody goes through the door, because Jung doesn't say he did. Kneeling gets you nothing, and nobody asks for it.
+ * Nobody goes through the door, because Jung doesn't say he did. You can stand beside his father, but you can't kneel: the
+ * millimetre was Jung's, and a visitor who tried would be made to fall short in his place.
  */
 export const hall = new Level({
   id: 'above',
@@ -77,7 +78,7 @@ export const hall = new Level({
     2: { figure: 'frame', thing: { kind: 'entry', id: 'father' } },
     3: { figure: 'mirror', thing: { kind: 'entry', id: 'comesback' } },
     5: { figure: 'plate', thing: { kind: 'entry', id: 'divan' } },
-    k: { figure: 'bowed', aside: 2, kneel: true, thing: { kind: 'entry', id: 'millimetre' } },
+    k: { figure: 'bowed', aside: 2, thing: { kind: 'entry', id: 'millimetre' } },
     6: { figure: 'cushionA', thing: { kind: 'entry', id: 'dumbfish' } },
     7: { figure: 'cushionB', thing: { kind: 'entry', id: 'refusal' } },
     8: { figure: 'cushionC', thing: { kind: 'entry', id: 'pretence' } },
