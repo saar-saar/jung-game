@@ -1,7 +1,7 @@
 import { gradeMark } from '../art/marks.ts';
 import { person, type Facing, type Look } from '../art/people.ts';
 import { drawStray } from '../art/strays.ts';
-import { TILES } from '../art/tiles.ts';
+import { FLAMES, hearth, TILES } from '../art/tiles.ts';
 import type { Grade } from '../content-types.ts';
 import { toss } from '../strays.ts';
 import { type Ahead, intoLevel, isWay, type Place, type Thing, type WorldMap } from '../world/types.ts';
@@ -21,7 +21,14 @@ export function lids(t: number) {
   const s = (t - a) / (b - a);
   return from + (to - from) * s * s * (3 - 2 * s);
 }
+/** How long your shadow is before the fire, in pixels: when you come up to it, and once your eyes begin to close. */
+const SHADOW = [13, 44];
 const VISITOR: Look = { hair: 1, coat: 2, legs: 0 };
+/** How wide the visitor is at every height, from the feet up. That is what a shadow is made of. */
+const outline = () => {
+  const { data, w } = person(VISITOR, 'up', 0);
+  return Array.from({ length: data.length / w }, (_, y) => [...data.slice(y * w, (y + 1) * w)].filter((c) => c >= 0).length).filter(Boolean).reverse();
+};
 
 interface Hooks {
   onThing(thing: Ahead): void;
@@ -61,6 +68,10 @@ export class TopDown {
   private clock = 0;
   /** How long you've been standing still before something that sends you to sleep. */
   private still = 0;
+  /** The length of the shadow you throw, away from the fire. Without a fire beside you there is none. */
+  shadow = 0;
+  private away: 1 | -1 = 1;
+  private readonly outline = outline();
   /** True when the player stands in the lower half of the view, so speech can go above. */
   low = false;
   private readonly sprites = new Map<string, HTMLCanvasElement>();
@@ -98,6 +109,7 @@ export class TopDown {
   update(dt: number, held: Facing | null, idle = true) {
     this.clock += dt;
     this.doze(dt, idle && !held && !this.busy);
+    this.throwShadow(dt);
     if (this.pending) {
       this.fade = Math.min(1, this.fade + dt / 180);
       if (this.fade === 1) { this.pending(); this.pending = null; }
@@ -134,6 +146,14 @@ export class TopDown {
     if (to && this.still >= DROWSY + NOD) { this.still = 0; this.fade = 1; this.pending = () => { this.hooks.onDrowsy(false); this.hooks.onDescent(to); }; }
   }
 
+  /** The one thing in the room that moves, and it gets longer while you stay. */
+  private throwShadow(dt: number) {
+    const fire = this.progress < 1 ? undefined : ([-1, 1] as const).find((dx) => { const t = thingAt(this.map, this.x + dx, this.y); return t?.kind === 'say' && t.doze; });
+    if (fire) this.away = fire === 1 ? -1 : 1;
+    const want = fire ? SHADOW[0] + (SHADOW[1] - SHADOW[0]) * Math.min(1, this.still / DROWSY) : 0;
+    this.shadow = Math.abs(want - this.shadow) < 0.5 ? want : this.shadow + (want - this.shadow) * Math.min(1, dt / 220);
+  }
+
   private strayAt(x: number, y: number) { return this.stray?.x === x && this.stray.y === y; }
 
   /** What the player is facing, if it is something to look at. */
@@ -162,6 +182,19 @@ export class TopDown {
     return this.sprite(`${name}/${facing}/${frame}`, () => person(look, facing, frame));
   }
 
+  private drawShadow(ctx: CanvasRenderingContext2D, x: number, y: number) {
+    const t = this.hooks.reducedMotion ? 0 : this.clock;
+    const flicker = Math.sin(t / 210) * 1.4 + Math.sin(t / 87) * 0.8;
+    const long = Math.round(this.shadow + flicker * Math.min(1, this.shadow / SHADOW[0]));
+    ctx.fillStyle = this.place.palette[2];
+    for (let i = 3; i < long; i++) {
+      const u = i / long;
+      const half = Math.round((this.outline[Math.floor(u * this.outline.length)] - 4) * (0.42 + u * 0.08));
+      const sway = Math.round(Math.sin(t / 330) * u * 1.6);
+      ctx.fillRect(x + this.away * i, y + sway - half, 1, half * 2);
+    }
+  }
+
   draw(ctx: CanvasRenderingContext2D, w: number, h: number) {
     const [dx, dy] = STEP[this.facing];
     const px = (this.x - dx * (1 - this.progress)) * T;
@@ -183,6 +216,10 @@ export class TopDown {
         const tile = tileAt(this.map, x, y);
         ctx.drawImage(this.sprite(tile, () => TILES[tile].draw()), x * T - cx, y * T - cy);
         const thing = thingAt(this.map, x, y);
+        if (this.shadow > 0 && !this.hooks.reducedMotion && thing?.kind === 'say' && thing.doze) {
+          const n = Math.floor(this.clock / 170) % FLAMES.length;
+          ctx.drawImage(this.sprite(`flames/${n}`, () => hearth(n)), x * T - cx, y * T - cy);
+        }
         if (thing?.kind === 'person') ctx.drawImage(this.person(thing.name, thing.look, this.turned.get(thing) ?? thing.facing, 0), x * T - cx, y * T - cy - 3);
         if (this.strayAt(x, y)) {
           ctx.drawImage(this.sprite(`stray/${this.stray!.id}`, () => drawStray(this.stray!.id)), x * T - cx, y * T - cy);
@@ -193,6 +230,7 @@ export class TopDown {
         if (grade) floats.push([this.sprite(`mark/${grade}`, () => gradeMark(grade)), x, y]);
       }
     }
+    if (this.shadow > 0) this.drawShadow(ctx, Math.round(px - cx) + T / 2, Math.round(py - cy) + 11);
     const frame = this.progress < 1 && this.progress > 0.2 && this.progress < 0.8 ? this.foot : 0;
     ctx.drawImage(this.person('visitor', VISITOR, this.facing, frame), Math.round(px - cx), Math.round(py - cy) - 3);
     for (const [img, x, y] of floats) {

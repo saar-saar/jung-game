@@ -11,6 +11,7 @@ Het level staat in `src/world/hall.ts`, de pagina’s in `content/entries/hall.j
 De twee droomwerelden die er zijn, gaan naar beneden en worden donkerder. Deze gaat omhoog. Hij volgt de droom waarin Jungs overleden vader hem meeneemt naar de raadszaal van Akbar en daar knielt. Jung knielt mee, maar komt met zijn voorhoofd een millimeter te kort.
 
 - **Ingang:** het vuur in de ronde toren van Bollingen (`hearth`). Wie ervoor blijft staan en niets doet, valt in slaap. Na vijf seconden zakken je ogen dicht, ze schieten nog twee keer open, en na dertien seconden slaap je. Elke toets maakt je wakker, en dan begint het opnieuw. Eerst was het een tweede trap op zolder, maar daar liep je vanzelf op.
+  - Zodra je voor het vuur staat, bewegen de vlammen en werp je een schaduw. Die wordt langzaam langer tot je ogen dichtzakken, zodat er een reden is om te blijven staan. Een stap opzij en hij is weg. Wie “minder beweging” heeft ingesteld, ziet hem wel groeien, maar niet flakkeren.
   - Drie aanwijzingen. De jongen met de mand heeft het over lang in het vuur kijken. Wie naar het vuur kijkt, leest “There’s nothing here you have to do.” En op de kaart staat bij de ronde toren, net als bij de andere twee kamers, dat iets daar ergens heen leidt.
   - De drie ingangen zijn nu elk anders: je klimt naar beneden, je gaat liggen, of je doet niets.
   - Dat je hier bij het vuur in slaap valt, hebben wij bedacht. Waar Jung de droom had, zegt hij niet.

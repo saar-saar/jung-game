@@ -55,6 +55,14 @@ const solid = (draw: () => Pixels): Tile => ({ solid: true, draw });
 /** Furniture is drawn on top of the floor it stands on. */
 const on = (base: () => Pixels, paint: (p: Pixels) => Pixels): Tile => solid(() => base().over(paint(P())));
 
+/** The fire in the round tower. It only moves while you stand before it. */
+export const FLAMES = [
+  ['...x....', '.x.xx...', '.xxyx.x.', 'xxyyyxx.', '.xyyyyx.', 'xyyyyyxx', '.oooooo.'],
+  ['....x...', '...xx.x.', '.x.xyxx.', '.xxyyxx.', 'xxyyyyx.', 'xyyyyyxx', '.oooooo.'],
+  ['..x.....', '..xx....', 'x.xyx...', 'xxyyxxx.', '.xyyyyxx', 'xxyyyyx.', '.oooooo.'],
+];
+export const hearth = (frame: number) => P(0).rect(0, 0, 16, 1, 1).rect(3, 1, 13, 14, 2).rect(5, 3, 11, 10, 0).stamp(FLAMES[frame], { x: 2, y: 3, o: 1 }, 6, 5);
+
 export const TILES: Record<string, Tile> = {
   // outdoors
   '.': open(grass),
@@ -164,7 +172,7 @@ export const TILES: Record<string, Tile> = {
   '⛵': solid(() => lake().stamp(['.......oo.......', '......oxo.......', '.....oxxoo......', '....oxxxoyo.....', '...oxxxxoyyo....', '..oxxxxxoyyyo...', '..oooooooooooo..', '........o.......', '.oooooooooooooo.', '..oxxxxxxxxxxo..', '...oooooooooo...'], { o: 0, x: 3, y: 2 }, 0, 2)),
   // inside
   ...Object.fromEntries([...'①②③④⑤⑥⑦⑧⑨'].map((ch, i) => [ch, open(() => paved(i % 3, Math.floor(i / 3)))])),
-  '◐': solid(() => P(0).rect(0, 0, 16, 1, 1).rect(3, 1, 13, 14, 2).rect(5, 3, 11, 10, 0).stamp(['...x....', '.x.xx...', '.xxyx.x.', 'xxyyyxx.', '.xyyyyx.', 'xyyyyyxx', '.oooooo.'], { x: 2, y: 3, o: 1 }, 6, 5)),
+  '◐': solid(() => hearth(0)),
   '◑': solid(() => P(0).rect(0, 0, 16, 1, 1).rect(0, 3, 7, 10, 2).rect(0, 4, 5, 8, 3).rect(0, 7, 5, 1, 0)),
   '◫': solid(() => wallFace().rect(3, 2, 10, 9, 0).rect(4, 3, 8, 7, 3).rect(7, 3, 1, 7, 1).stamp(['x.x', 'xxx', 'xxx', 'x.x'], { x: 0 }, 9, 5)),
   '◎': solid(() => wallFace().oval(8, 6, 6, 6, 0).oval(8, 6, 5, 5, 3).oval(8, 6, 3.5, 3.5, 1).oval(8, 6, 2.5, 2.5, 3).rect(7, 2, 2, 8, 0).rect(4, 5, 8, 2, 0).dots('4,2 11,2 4,9 11,9', 0)),

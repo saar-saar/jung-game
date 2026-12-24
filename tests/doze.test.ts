@@ -39,6 +39,18 @@ describe('the fire at Bollingen', () => {
       expect(log).toEqual([]);
     }
   });
+  it('gives you a shadow that gets longer while you stay, and only there', () => {
+    const { world, wait } = byTheFire();
+    wait(1000);
+    const early = world.shadow;
+    wait(DROWSY);
+    expect(early).toBeGreaterThan(0);
+    expect(world.shadow).toBeGreaterThan(early * 1.5);
+    wait(FRAME, 'right');
+    wait(3000);
+    expect(world.x).toBe(3);
+    expect(world.shadow).toBe(0);
+  });
   it('closes your eyes all the way, but not in one go', () => {
     expect(lids(0)).toBe(0);
     expect(lids(1)).toBe(1);
