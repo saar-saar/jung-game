@@ -46,6 +46,12 @@ Jung died in 1961. Swiss protection runs for 70 years after the author's death, 
 
 The Foundation of the Works of C.G. Jung states that it holds all copyright in his works. The literary agency Paul & Peter Fritz AG in Zurich handles requests.
 
+*Memories, Dreams, Reflections* is a case of its own, and 2031 is not the date for it. Aniela Jaffé put the book together and died in 1991; if she counts as an author, protection runs longer. The English translation has rights of its own as well. The 2019 paperback names Random House, Inc. (1961, 1962, 1963) as the owner. For this book we keep to stricter limits:
+
+- We tell what happened in our own words and in our own order. No run of five words or more is the same as in the book, unless it stands in quotation marks. We compared the pages that cite it with the text on 24 December 2026.
+- Reading the book itself instead of an article about it changes nothing in what we may use. It only makes us less likely to get it wrong.
+- The photographs of the pages and the text read from them are not in this repository.
+
 ### The right to quote
 
 Read on 24 December 2026. This is our own reading, not legal advice.
@@ -57,11 +63,12 @@ Read on 24 December 2026. This is our own reading, not legal advice.
 What that comes to here:
 
 - Every quotation stands in a paragraph that discusses it, in quotation marks, with author, title and place one click away.
-- None is longer than 40 words. Together they are 1402 of the 12,616 words on the pages, about one in nine. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
+- None is longer than 40 words. Together they are 1402 of the 12,621 words on the pages, about one in nine. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
 - Only published texts are quoted. The *Red Book* is quoted only by way of articles that quote it.
 
 Where the rules leave room for argument:
 
 - “March 1917” is almost half quotation, 47 words of 99. It is short and it does discuss them, but it is the page to shorten first if anyone objects.
 - The word test uses 24 of the 100 words on Jung's list. The visitor answers them, so this is use and not quotation, and article 25 doesn't cover it. Single words are nobody's property; the choice and the order of a list may be. We think a quarter of a list, for a test like his, is a small risk, and it is one.
+- The dreams are more than quotation: the visitor walks through them. What someone reports as having happened is free to retell, and a dream told as fact should come under that. But nobody else saw it, and the telling is his. We know of no European ruling on a dream. The nearest case we found is Dutch: Amsterdam Court of Appeal, 24 January 2017, ECLI:NL:GHAMS:2017:207, on a television series and a lawyer’s book about his own life. The claim failed, because composition, storyline, way of telling, language and order of events differed. We read summaries of it, not the ruling. We think the risk is small, and it is one.
 - Elsewhere other rules apply. In the United States that is fair use, which we didn’t look into.

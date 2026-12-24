@@ -70,7 +70,12 @@ Dit wordt een regel “What we don’t know” op pagina 5, bijvoorbeeld: *in wh
 
 ## Grenzen
 
-- **Auteursrecht.** *Memories, Dreams, Reflections* is beschermd. We vertellen in eigen woorden wat er gebeurt, met hooguit twee korte citaten in een tekst die ze bespreekt. We spelen niet na wat alleen in het boek staat: de twee psychiaters, de grafkelder en de spookschuur krijgen geen plek in het level, hooguit een zin op een pagina. De zaal komt van het echte gebouw en de brief uit de Bijbel. Het blijft een inschatting en geen juridisch advies.
+- **Auteursrecht.** *Memories, Dreams, Reflections* is beschermd. We vertellen in eigen woorden wat er gebeurt, met hooguit twee korte citaten, uit de uitleg en niet uit de droom zelf, in een tekst die ze bespreekt. Hier stond dat we niets naspelen wat alleen in het boek staat. Dat klopte niet: de Bijbel in vissenhuid, het deurtje, de trap en de millimeter kennen we alleen daaruit. Citaatrecht dekt dat niet, want naspelen is geen citeren. Wat het wel draagt: Jung vertelt de droom als iets wat hem is overkomen, en gebeurtenissen zijn vrij. Over een droom kennen we geen Europese uitspraak. Het dichtst in de buurt komt Hof Amsterdam 24 januari 2017 (ECLI:NL:GHAMS:2017:207), over de serie *De Maatschap* en het boek *De Straatvechter*: geen inbreuk, omdat compositie, verhaallijn, manier van vertellen, taal en volgorde verschilden. Daarvan lazen we samenvattingen. We houden het daarom klein:
+  - de volgorde van de droom volgen we niet stap voor stap, en de twee psychiaters, de grafkelder en de spookschuur krijgen geen plek in het level, hooguit een zin op een pagina;
+  - de zaal komt van het echte gebouw, de brief uit de Bijbel, de vis uit de Koran;
+  - de helft van de pagina’s gaat over wat anderen ervan vinden, niet over het verhaal zelf.
+
+  Het blijft een inschatting en geen juridisch advies.
 - **Niemand krijgt verzonnen tekst.** De vader zegt niets. Uria zien we niet, alleen de brief die hij zelf moest wegbrengen (2 Samuel 11:14–15). Die brief zit niet in de droom, en dat staat erbij.
 - **Geen beeld van God,** en geen grap over het buigen. Voor het online gaat, zou iemand die zelf zo bidt ernaar moeten kijken.
 - *Ten visits* in Bollingen gaat al over White en *Answer to Job*. Pagina 9 herhaalt dat niet.
