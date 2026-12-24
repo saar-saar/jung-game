@@ -1545,5 +1545,17 @@
     "textUrl": "https://www.gutenberg.org/cache/epub/2800/pg2800.txt",
     "checked": "passages",
     "checkedOn": "2026-12-24"
+  },
+  "almbladh2012": {
+    "author": "Karin Almbladh",
+    "title": "MS Uppsala O Nova 791 – a rediscovered manuscript of the Arabic translation of and commentary on the Song of Songs by Japheth ben Eli",
+    "detail": "Orientalia Suecana 61, supplement (2012), pp. 31–37",
+    "year": 2012,
+    "url": "https://www.diva-portal.org/smash/get/diva2:635255/FULLTEXT02",
+    "where": "Uppsala University repository",
+    "access": "free",
+    "textUrl": "https://www.diva-portal.org/smash/get/diva2:635255/FULLTEXT02",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
   }
 }

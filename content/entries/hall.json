@@ -36,11 +36,11 @@
     "when": [1892, 1894],
     "body": [
       {
-        "text": "Paul Jung studied oriental languages in Göttingen. His dissertation was about the Song of Songs in Arabic, says his son. Andrew Burniston says that it was about the Karaites, a Jewish sect that spoke Arabic. The one doesn’t rule out the other. After his examinations he put it all away and became a country parson.",
-        "cites": [{ "s": "mdr1963", "at": "pp. 114–115" }, { "s": "burniston2024", "at": "p. 3" }]
+        "text": "In 1867 Paul Jung published his dissertation in Göttingen. It was about the Song of Songs, put into Arabic and explained by Japheth ben Eli, who belonged to the Karaites: Jews who reject the Talmud. Hardly anything of Japheth’s had been in print before. After his examinations, says his son, he put all that away and became a country parson.",
+        "cites": [{ "s": "almbladh2012", "at": "pp. 31 and 36" }, { "s": "mdr1963", "at": "pp. 114–115" }]
       },
       {
-        "text": "What we know of him here comes from the son, and it isn’t flattering. He lived on memories of his student days and still smoked the pipe that went with them. He was good to everybody, too good, and bad-tempered at home. He had a complaint nobody could find a cause for.",
+        "text": "The rest we have from the son, and it isn’t flattering. He lived on memories of his student days and still smoked the pipe that went with them. He was good to everybody, too good, and bad-tempered at home. He had a complaint nobody could find a cause for.",
         "cites": [{ "s": "mdr1963", "at": "pp. 115 and 118" }]
       },
       {
@@ -50,10 +50,15 @@
       {
         "text": "There was something the son didn’t say either. He had a secret of his own, and never told him. Mark Saban sees it come back in 1909. This time the older man was Freud, and again Jung kept the important thing to himself.",
         "cites": [{ "s": "saban2019", "at": "p. 93" }]
+      },
+      {
+        "text": "The manuscript that the father had worked from went its own way. It came into the family of a German pastor. His son had married a woman from a Jewish family, and in 1934 they left for Australia and took it with them. Since 1982 it has been in the university library of Uppsala.",
+        "cites": [{ "s": "almbladh2012", "at": "p. 35" }]
       }
     ],
     "question": "What could your father or mother do that they stopped doing? Do you know why?",
     "further": [
+      { "s": "almbladh2012", "note": "Seven pages about the manuscript, where for once the father comes first." },
       { "s": "mdr1963", "note": "Pages 114 to 118. The son’s side of it. The father’s side isn’t in any book we know." },
       { "s": "saban2019", "note": "Page 93, on the father, Freud, and what Jung told neither of them." }
     ]

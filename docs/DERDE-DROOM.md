@@ -42,7 +42,7 @@ MDR is *Memories, Dreams, Reflections*, met de bladzijden van de uitgave uit 201
 | | Pagina | Merkteken | Steunt op | Gelezen |
 |---|---|---|---|---|
 | 1 | De Bijbel in vissenhuid, en drie toehoorders die het niet kunnen volgen | Jungs verhaal | MDR pp. 257–259 | tekst |
-| 2 | De vader: dominee, kenner van het Arabisch. De ruzies van 1892–94, en die ene keer dat Jung hem hoorde bidden | Jungs verhaal | MDR pp. 114–118; Saban 2019, pp. 24 en 93; Burniston 2024, p. 3 | tekst |
+| 2 | De vader: dominee, kenner van het Arabisch. De ruzies van 1892–94, en die ene keer dat Jung hem hoorde bidden | Jungs verhaal | Almbladh 2012, pp. 31, 35 en 36; MDR pp. 114–118; Saban 2019, p. 93 | tekst |
 | 3 | Hij komt terug: eerdere dromen over de vader, vanaf 1896 | Jungs verhaal | Shamdasani 2015, p. 3; Olson 2020 | tekst; samenvatting |
 | 4 | Een zaal die hij gezien had. Rond of vierkant? | Vastgelegd | Havell, *A Handbook to Agra and the Taj*, over de Dîwan-i-Khâs; Raffaelli 2009, pp. 50–53; MDR pp. 259–260; Sengupta 2025 (reis naar India, 1937–38) | tekst; tekst; tekst; samenvatting |
 | 5 | Een millimeter | Jungs verhaal | MDR p. 259 | tekst |
@@ -96,7 +96,7 @@ Dit kan nog beter:
 
 Vrij te lezen, maar de sites weigeren programma’s: York en Salura 2026 (link.springer.com), Gaillard 2002 (shs.cairn.info).
 
-Het onderwerp van het proefschrift van de vader verschilt: de Arabische versie van het Hooglied (MDR p. 115), of de Karaïeten (Burniston, p. 3). Het kan allebei waar zijn, en waarschijnlijk is dat ook zo. Volgens een zoekresultaat noemt een Zweeds artikel het proefschrift: over het commentaar van de Karaïet Jefet op het Hooglied, Göttingen 1867 (*Orientalia Suecana* 61, supplement, 2012). Dat artikel hebben we nog niet gelezen, want de site is hier geblokkeerd. Zolang dat zo is, staat er op pagina 2 alleen dat het een het ander niet uitsluit.
+Het proefschrift van de vader is gevonden. Karin Almbladh (Uppsala, 2012) noemt het: *Ueber des Karäers Jephet arabische Erklärung des Hohenliedes*, Göttingen 1867. Jung (een Arabische versie van het Hooglied) en Burniston (de Karaïeten) hebben dus allebei gelijk. Zij vertelt ook hoe het handschrift in 1934 meeging naar Australië en in 1982 in Uppsala terechtkwam. Dat staat nu op pagina 2. In haar voetnoten staan twee hoofdstukken die we nog niet kennen, in *Jung and the Monotheisms* (Routledge, 1994): Ryce-Menuhin over de vader en het Hooglied, en Battye over Khidr en “the teaching of surrender”. Dat laatste raakt pagina 5 én pagina 11.
 
 Raffaelli 2009 is op 24 december 2026 helemaal gelezen: *Jung, mandala e arquitetura islâmica*, Psicologia USP 20(1), pp. 47–66, https://doi.org/10.1590/S0103-65642009000100004, in het Portugees. Over het gebouw steunt hij op handboeken over architectuur. Over de droom zelf zegt hij weinig: de vader, de buiging en Uria noemt hij niet. Foutloos is hij ook niet: hij laat *Mysterium Coniunctionis* postuum verschijnen, in 1968 (p. 63, noot 52), maar het kwam uit in 1955–56 (Main 2020). Jaartallen nemen we dus niet alleen van hem over.
 

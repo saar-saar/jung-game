@@ -84,7 +84,7 @@ Of the 77 entries, two rest on abstracts alone: Emma Jung’s desk, and in the d
 | Bair 2003, p. 354 | The forgotten fish | Jung’s remark about Islam, quoted by Burniston. To whom did he say it, and when? |
 | Herrmann 2026 | The forgotten fish | His case for a deep influence of Islam. We know only Nouriani’s summary. |
 | *Jung’s Life and Work*, the interviews with Jaffé (Princeton, 2025) | A millimetre | Whether he tells this dream there too, and whether he gives a year |
-| The father’s dissertation, Göttingen | The man who knew Arabic | Its title. Jung says an Arabic version of the Song of Songs, Burniston the Karaites. |
+| Ryce-Menuhin 1994 and Battye 1994, both in *Jung and the Monotheisms* (Routledge) | The man who knew Arabic, The forgotten fish, A millimetre | One is about the father and the Song of Songs, the other about Khidr and “the teaching of surrender”. We only know them from Almbladh’s footnotes. |
 
 ## Our own arithmetic
 The sums in “Three packets” are not from a source. Each of fifty combinations has a chance of 16 in 360, which gives Müller’s 4.4 per cent, and they are treated as independent of each other. Real horoscopes are not: Venus is never far from the sun, and an ascendant always has its descendant opposite. The chances for the highest of fifty (6, 0.3 and 80 in 100) are therefore approximate. Someone who knows statistics should look at the page, `src/chance.ts` and the text in `src/ui/chance.ts`.

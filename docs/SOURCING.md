@@ -63,7 +63,7 @@ Read on 24 December 2026. This is our own reading, not legal advice.
 What that comes to here:
 
 - Every quotation stands in a paragraph that discusses it, in quotation marks, with author, title and place one click away.
-- None is longer than 40 words. Together they are 1521 of the 14,734 words on the pages, about one in ten. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
+- None is longer than 40 words. Together they are 1521 of the 14,790 words on the pages, about one in ten. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
 - Only published texts are quoted. The *Red Book* is quoted only by way of articles that quote it.
 
 Where the rules leave room for argument:
