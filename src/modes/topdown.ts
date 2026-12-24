@@ -11,7 +11,7 @@ import { bobAt, drawTag } from './marks.ts';
 const T = 16;
 const STEP_MS = 190;
 /** How long you stand there before your eyes begin to close, and how long they take. */
-export const DROWSY = 5000;
+export const DROWSY = 6000;
 export const NOD = 8000;
 /** How far your eyes are shut: they sag, spring open and sag again, twice, and then stay shut. */
 const LIDS = [[0, 0], [0.25, 0.4], [0.31, 0.12], [0.58, 0.65], [0.64, 0.35], [1, 1]] as const;
@@ -26,7 +26,7 @@ const SHADOW = [20, 46];
 /** Its shape, from the feet to the crown: half as wide as it is there. Below zero there is floor between the legs. */
 const SHAPE = [-3, -3, -3, 3, 4, 4, 4, 4, 4, 3, 2, 3, 4, 5, 5, 5, 4, 3];
 /** So long it lies still, for you to see what it is. Then it begins to move and to grow. */
-export const SETTLED = 1800;
+export const SETTLED = 2800;
 const VISITOR: Look = { hair: 1, coat: 2, legs: 0 };
 interface Hooks {
   onThing(thing: Ahead): void;
