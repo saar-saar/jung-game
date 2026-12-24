@@ -200,23 +200,30 @@
     "when": [1909],
     "body": [
       {
-        "text": "It was the skulls that Freud wanted to talk about. To him a dream was about a wish, so somewhere there had to be a wish that someone was dead. Whose skulls were they? He had a reason of his own for asking. In Bremen in 1909, before they sailed, Jung had kept coming back to some corpses that had been found in the peat bogs. Freud fainted, and said later that “all this chatter about corpses” meant that Jung wished him dead.",
-        "cites": [{ "s": "saban2019", "at": "pp. 91 and 94–95" }, { "s": "jones2007", "at": "p. 13" }]
+        "text": "Why would anyone hear a death wish in a dream like that? The answer is in Freud’s own book on dreams, of 1900. A dream fulfils a wish, it says there. So whoever dreams in sorrow that someone they love has died, once wished for it. Not now, perhaps. It can be a child’s wish, long buried. Of such wishes he writes: “They are not dead like persons who have died in our sense, but they resemble the shades in the Odyssey which awaken a certain kind of life as soon as they have drunk blood.” He expected every reader to object.",
+        "cites": [{ "s": "freud1900", "at": "pp. 112 and 210–211" }]
       },
       {
-        "text": "Jung found no such wish in himself. To him the skulls belonged to the earliest people, to something very old in himself, and everything in him resisted what Freud was making of them. But Freud went on asking, and Jung was afraid of losing him as a friend. So he gave him what he seemed to be waiting for. “My wife and my sister-in-law”, he said. It wasn’t true, and he tells us so himself: “After all, I had to name someone whose death was worth the wishing!” It had to be something that suited the theory.",
-        "cites": [{ "s": "saban2019", "at": "pp. 94–95" }]
+        "text": "In Jung’s dream nobody died. There were only two old skulls. But as Jung tells it, Freud heard a wish like that in them, and wanted to know whose they were. It had come up between them before. In Bremen in 1909, before they sailed, Jung kept coming back to some corpses that had been found in the peat bogs. Freud fainted, and said later that “all this chatter about corpses” meant that Jung wished him dead. It doesn’t surprise Raya Jones that the skulls troubled him after that.",
+        "cites": [{ "s": "lu2012", "at": "pp. 6–7" }, { "s": "saban2019", "at": "pp. 91 and 94–95" }, { "s": "jones2007", "at": "p. 13" }]
       },
       {
-        "text": "What does a lie like that do? D. W. Winnicott, a psychoanalyst, thought that it did him good. Now he had somewhere to hide things, and he was never more of one piece: “the nearest he came to a unit self”. Mark Saban sees a step back, to the boy with a secret he could tell nobody. Either way, what the dream meant to him he kept from the man he’d been closest to.",
-        "cites": [{ "s": "saban2019", "at": "pp. 94–95 and 101" }]
+        "text": "Everything in Jung resisted it. To him the skulls belonged to the earliest people. Still he gave an answer: “My wife and my sister-in-law”. By his own account that was a deception. He “had to name someone whose death was worth the wishing”. And he gives his reasons. He didn’t trust his own judgement yet. He wasn’t up to a quarrel, and was afraid of losing Freud’s friendship. And he wanted to see what Freud would do with an answer that suited his theories.",
+        "cites": [{ "s": "saban2019", "at": "pp. 94–95, quoting the memoir" }, { "s": "jones2007", "at": "p. 13" }]
+      },
+      {
+        "text": "Whose were they, then? Everyone who writes about it sees something else. Jones sees a pair: an ancestral mother and father. Kristina Schellinski looks closer to home. Jung was born after three children who had died, and Freud had lost a little brother, and she thinks that each of them brought a dead other to that dream. D. W. Winnicott, a psychoanalyst, was more interested in the lie. It did Jung good, he thought, to have something of his own to hide. Mark Saban thinks that it shut him up with his secrets again.",
+        "cites": [{ "s": "jones2007", "at": "p. 13" }, { "s": "schellinski2019", "at": "abstract" }, { "s": "saban2019", "at": "pp. 94–96 and 101" }]
       }
     ],
+    "unknown": "how Freud told it. We have only found Jung’s side, written down some fifty years later.",
     "question": "When did you last give the answer that was wanted, and what was the real one?",
     "further": [
-      { "s": "saban2019", "note": "Pages 91 to 101." },
-      { "s": "lu2012", "note": "The dream as Jung wrote it down, skulls included." },
-      { "s": "jones2007", "note": "In a way Freud was right, Jones thinks. Something did die of this dream: his theory, for Jung." }
+      { "s": "freud1900", "note": "Pages 210 to 226, on dreams in which people we love die. Judge for yourself how good his case is." },
+      { "s": "jones2007", "note": "In a way Freud was right, Jones thinks. Something did die of this dream: his theory, for Jung." },
+      { "s": "schellinski2019", "note": "On children born after a child that died, Freud and Jung among them." },
+      { "s": "saban2019", "note": "Pages 91 to 101, on what the lie did." },
+      { "s": "lu2012", "note": "The dream as Jung told it, skulls included." }
     ]
   }
 ]

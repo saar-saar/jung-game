@@ -1892,5 +1892,28 @@
     "textUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12669281/fullTextXML",
     "checked": "passages",
     "checkedOn": "2026-12-24"
+  },
+  "freud1900": {
+    "author": "Sigmund Freud",
+    "title": "The Interpretation of Dreams",
+    "detail": "first published in German in 1900. Third edition, translated by A. A. Brill, New York: Macmillan, 1913",
+    "year": 1900,
+    "url": "https://www.gutenberg.org/ebooks/66048",
+    "where": "Project Gutenberg",
+    "access": "free",
+    "textUrl": "https://www.gutenberg.org/cache/epub/66048/pg66048.txt",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "schellinski2019": {
+    "author": "Kristina E. Schellinski",
+    "title": "Famous replacement children in psychoanalysis",
+    "detail": "chapter in Individuation for Adult Replacement Children, Routledge, 2019, pp. 32–50",
+    "year": 2019,
+    "url": "https://doi.org/10.4324/9781315733746-3",
+    "where": "Publisher’s page",
+    "access": "paid",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
   }
 }

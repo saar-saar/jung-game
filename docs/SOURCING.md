@@ -8,7 +8,7 @@
    - **Jung's own account**: he says so. We checked that he said it, not that it happened that way.
    - **Disputed**: people who have studied it disagree.
    - **Jung's idea**: a theory. ● It must also say how the idea has fared since.
-3. The text never turns a report into a fact. "By his account", "in his telling".
+3. The text never turns a report into a fact. "By his account", "in his telling". The same goes for an interpretation: whoever reads it that way is named beside it. Words like closest, most important, really and for the first time are nearly always somebody’s reading.
 4. Real people never speak invented lines. They are quoted or paraphrased with a source. Only fictional, unnamed characters talk, and they never state facts about Jung, the hospital or psychology.
 5. ● Each source records how it was read:
    - `passages`: the cited passages were read in the source itself. This does not mean the whole book was read.
@@ -46,6 +46,8 @@ The pages on the shadow, the anima and the archetypes came later and were read a
 Then some thirty pages were rewritten for balance (see For and against) and four were added. Those paragraphs were read next to their sources before they went in. Two more kinds of slip:
 
 - an anecdote told better than the source tells it (McDougall was given wine until he was a little drunk; that another man came out then was ours)
+- someone's reading told in our own voice. A reader of “Whose skulls?” caught “the man he’d been closest to”, which is Saban's phrase about Freud. All paragraphs that rest on other people's articles without naming one of them were then gone through, 101 of them, and seven more were put right
+- a page that rests on one article. “Whose skulls?” now has Freud's own book in it, and four readings instead of one
 - a source that is kinder in our summary than in itself (Toni Wolff was said to have been at his side for forty years; the source says about thirty, and that he drew back)
 
 ## For and against
@@ -98,7 +100,7 @@ Read on 24 December 2026. This is our own reading, not legal advice.
 What that comes to here:
 
 - Every quotation stands in a paragraph that discusses it, in quotation marks, with author, title and place one click away.
-- None is longer than 40 words. Together they are 1719 of the 17,956 words on the pages, about one in ten. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
+- None is longer than 40 words. Together they are 1742 of the 18,082 words on the pages, about one in ten. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
 - *Psychology and Religion* (1938) and *The Integration of the Personality* (1939) are quoted from scans that libraries put on the Internet Archive. The first is marked there as in the public domain, the second carries no such mark. We treat both as protected.
 - Only published texts are quoted. The *Red Book* is quoted only by way of articles that quote it.
 
