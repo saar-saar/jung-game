@@ -68,7 +68,7 @@ export const kusnacht: Place = {
         'Wo________Wp_______pWs_______sW',
         'W_________W_________W_________W',
         'W__c_c____W___rrr___W__]____]_W',
-        'W__ttt________rrr_______rrr___W',
+        'W__t3t________rrr_______rrr___W',
         'W__c_c________rrr_______rrr___W',
         'W_________W___rrr___W____2____W',
         'W_______1_W___rrr__hW_______f_W',
@@ -82,6 +82,7 @@ export const kusnacht: Place = {
         u: { tile: 'U', thing: { kind: 'door', map: 'study', mark: 'x', facing: 'down' } },
         1: { tile: '&', thing: { kind: 'entry', id: 'emma' } },
         2: { tile: ']', thing: { kind: 'entry', id: 'toni' } },
+        3: { tile: '⊞', thing: { kind: 'entry', id: 'archetypes' } },
         a: {
           tile: '_',
           thing: {

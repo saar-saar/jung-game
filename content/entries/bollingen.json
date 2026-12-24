@@ -345,5 +345,39 @@
       { "s": "saban2019", "note": "Uses the memoir all the same, and says how." },
       { "s": "mdr1963", "note": "The book itself. Read it, and keep this page in mind." }
     ]
+  },
+  {
+    "id": "shadow",
+    "title": "The shadow",
+    "grade": "idea",
+    "when": [1938],
+    "body": [
+      {
+        "text": "In a dream from his youth Jung was toiling through wind and fog at night, his hands around a small light. Something huge and black came after him. When he woke he knew what it had been: himself, cast on the mist by the very light he was trying to save. So he tells it in his memoirs.",
+        "cites": [{ "s": "saban2019", "at": "pp. 36–37" }]
+      },
+      {
+        "text": "Later he used the word for something everyone has. The shadow is “the inferior and less commendable part of a person”, whatever doesn’t suit the picture you have of yourself. “Everyone carries a shadow, and the less it is embodied in the individual’s conscious life, the blacker and denser it is.” That is why very moral people can be so hard to live with, he says.",
+        "cites": [{ "s": "integration1939", "at": "ch. I, p. 20" }, { "s": "psychologyreligion1938", "at": "pp. 92–93" }]
+      },
+      {
+        "text": "What you don’t see in yourself you find in others. We like to read about crimes, he thinks, because then we know again where the evil is. If you take back what you have hung on other people, you can no longer say that it’s all their doing, and life gets harder. But you have “done something real”. To Victor White he wrote in 1949: “The future of mankind very much depends upon the recognition of the shadow.”",
+        "cites": [{ "s": "integration1939", "at": "ch. III, p. 70" }, { "s": "psychologyreligion1938", "at": "pp. 101–102" }, { "s": "miranda2019", "at": "p. 112" }]
+      },
+      {
+        "text": "And it isn’t simply bad. It is “primitive, unadapted, and awkward; not wholly bad”, and there are things in it that would make life livelier, if only one did such things. To suppress it is like curing a headache by cutting off the head. The two of you have to find a way of living together.",
+        "cites": [{ "s": "psychologyreligion1938", "at": "pp. 93–95" }]
+      }
+    ],
+    "since": {
+      "text": "Fanny Brewster has turned the word on Jung himself. What he wrote about Africans is racism, she says, and the weight of his shadow still lies on people of African descent. Another part of the idea can be tested. For a long time there was little proof that people see in others what they deny in themselves. Then Leonard Newman and his colleagues told people that they had some unpleasant trait. Those who tried not to think of it went on to see it in somebody else, and groups did the same to other groups.",
+      "cites": [{ "s": "brewster2017", "at": "abstract" }, { "s": "newman1997", "at": "abstract" }, { "s": "newman2005", "at": "abstract" }]
+    },
+    "question": "What annoys you in other people, far more than it deserves?",
+    "further": [
+      { "s": "psychologyreligion1938", "note": "Pages 91 to 102. Jung in English, for an audience at Yale, and as plain as he gets." },
+      { "s": "integration1939", "note": "Chapter III, from page 69: the mirror in the water, the narrow door, and what is behind it." },
+      { "s": "brewster2017", "note": "What the word looks like from the side it was cast on." }
+    ]
   }
 ]

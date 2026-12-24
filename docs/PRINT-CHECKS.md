@@ -3,7 +3,7 @@
 Ten pages say in the game itself what we don’t know: “What we don’t know: …”, the field `unknown` in the entry. Whoever closes one of the gaps below should look whether that line can go.
 
 ## Read only as an abstract
-Of the 77 entries, two rest on abstracts alone: Emma Jung’s desk, and in the dreamt house Upside down. The others below use an abstract for part of what they say, and only for what it says itself. That is not always safe. Launer’s abstract finds “little evidence” for a long affair between Jung and Spielrein; the article behind it describes an affair of five months and its aftermath.
+Of the 80 entries, two rest on abstracts alone: Emma Jung’s desk, and in the dreamt house Upside down. The others below use an abstract for part of what they say, and only for what it says itself. That is not always safe. Launer’s abstract finds “little evidence” for a long affair between Jung and Spielrein; the article behind it describes an affair of five months and its aftermath.
 
 ### Burghölzli
 
@@ -31,6 +31,7 @@ Of the 77 entries, two rest on abstracts alone: Emma Jung’s desk, and in the d
 | Zervas 2025, Odajnyk 2010, L. Hill 2022 | October 1913, Munich, Out through the monster | The visions in the wording of the journals |
 | Boechat 2017, Boccassini 2025, Lopes da Silveira 2024, G. Hill 2025 | The figures in the descent | How the figures look in the journals |
 | Swanson 1977, McCrae and Costa 1989, Bess 2002 | Nothing but energy, Psychological Types | |
+| Becker and Neuberg 2019 | The witch in the picture book | What exactly they mean by something like an archetype, and how much of Jung’s is left in it |
 | Roesler 2012, 2018, 2019 (the last one free); Loscalzo 2025; Stein 2026 | The ideas in the descent | Whether a controlled trial has appeared since 2018 |
 
 ### Bollingen
@@ -50,12 +51,14 @@ Of the 77 entries, two rest on abstracts alone: Emma Jung’s desk, and in the d
 | Bluhm 2006, McDonnell 2024 | Spirit against spirit | The letters of 1926. How the second letter from Wilson was dated. |
 | Fike 2022 (free, asks for a check that you are human), Geppert 2012 | Things seen in the sky | Fike believes that a cover-up went on. We use him only for the dates of the letter and the visit. |
 | Knox 2026 | What he saw in 1944 | |
+| Newman 1997, 2005; Brewster 2017 | The shadow | How large the effect was, and whether anyone has repeated it. Brewster’s passage in her own words. |
 | Elms 1994 | Whose book is this? | The study itself. We know its findings through Saban. |
 
 ### Along the shore, and his life year by year
 
 | Source | Used in | What to look for |
 |---|---|---|
+| Rowland 2011, Carter 2024, Samuels 2021 | The anima | What each of them keeps of the idea, in their own words |
 | Diaconis and Mosteller 1989 | The same thing twice | The four causes in their own words, and what exactly they say about synchronicity |
 | Sherry 2010 | The line on Bollingen | As above |
 | IAAP, the page on Jung (free) | His death, Kesswil, his parents, Paris, North America | Read in full, but it has no date and no author. A signed source would be better. |

@@ -23,7 +23,7 @@ export const shore: Place = {
         '#..================================================k',
         '#,........,......T.....==......,.....=.............#',
         '#..T..........,........==............=...,...T.....#',
-        '#ZZZZZZZZZZZZZZZZZ..,..==..ZZZZZZZZZZ=ZZZZZZZZZZ.,.#',
+        '#ZZZZZZZZZZZZZZZZZ..,..==..ZZZZZZZZZZ=ZZ2ZZZZZZZ.,.#',
         '~~~~~~~~?ZZZZZZZZZZZZZZZZZZZZZ?~~~~~~J~~~~~~~~ZZZZZ~',
         '~~~~~~~~~~~?ZZZZ1ZZZZZZZ?~~~~~~~~~~~yJ~~~~~~~~~~~~~~',
         '~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~a~~~~C~~~~~~~~~',
@@ -42,6 +42,7 @@ export const shore: Place = {
             lines: ['Nothing yet.', 'I used to think it was about the fish.', 'You feel a tug, you pull, and half the time it’s the bottom of the lake.', 'The boat’s not mine. Get in, if you like. It only knows the one way.'],
           },
         },
+        2: { tile: '⋈', thing: { kind: 'entry', id: 'anima' } },
         1: {
           tile: 'Z',
           thing: {

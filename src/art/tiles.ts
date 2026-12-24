@@ -46,6 +46,7 @@ const paved = (tx: number, ty: number) => {
 };
 const chair = (p: Pixels) => p.rect(4, 2, 8, 2, 0).rect(4, 4, 1, 4, 0).rect(11, 4, 1, 4, 0).rect(5, 5, 6, 1, 1).rect(3, 8, 10, 3, 0).rect(4, 8, 8, 1, 2).rect(4, 11, 1, 4, 0).rect(11, 11, 1, 4, 0);
 const table = (p: Pixels) => p.rect(0, 3, 16, 8, 0).rect(1, 4, 14, 5, 2).rect(1, 11, 2, 4, 0).rect(13, 11, 2, 4, 0);
+const shingle = () => P(2).dots('1,1 6,2 11,1 14,4 3,5 8,6 12,8 1,9 6,10 10,12 14,13 3,13', 3).dots('2,2 7,3 12,2 15,5 4,6 9,7 13,9 2,10 7,11 11,13 15,14 4,14', 1);
 const lake = () => P(1).rect(2, 13, 5, 1, 2).rect(11, 2, 4, 1, 2);
 
 /** Everything that fills a map square. "solid" squares cannot be walked on. */
@@ -89,7 +90,7 @@ export const TILES: Record<string, Tile> = {
   '|': solid(() => facade().rect(0, 0, 2, 16, 0)),
   ';': solid(() => facade().rect(14, 0, 2, 16, 0)),
   '`': solid(() => P(1).rect(3, 0, 1, 16, 0).rect(7, 0, 1, 16, 0).rect(11, 0, 1, 16, 0).rect(15, 0, 1, 16, 0).dots('1,3 5,9 9,5 13,12 2,13 9,14 13,2', 2)),
-  Z: open(() => P(2).dots('1,1 6,2 11,1 14,4 3,5 8,6 12,8 1,9 6,10 10,12 14,13 3,13', 3).dots('2,2 7,3 12,2 15,5 4,6 9,7 13,9 2,10 7,11 11,13 15,14 4,14', 1)),
+  Z: open(shingle),
   J: open(() => P(3).rect(0, 0, 2, 16, 0).rect(14, 0, 2, 16, 0).rect(2, 3, 12, 1, 1).rect(2, 7, 12, 1, 1).rect(2, 11, 12, 1, 1).rect(2, 15, 12, 1, 1).dots('4,1 11,5 5,9 10,13', 2)),
   C: solid(() => P(1).rect(0, 12, 4, 1, 2).rect(11, 14, 4, 1, 2)
     .stamp(['.......oo.......', '......oxxo......', '.....oxxxxo.....', '....oxyyyyxo....', '....oxyyyyxo....', '....oxooooxo....', '....oxyyyyxo....', '....oxyyyyxo....', '....oxooooxo....', '....oxyyyyxo....', '....oxyyyyxo....', '.....oooooo.....'], { o: 0, x: 3, y: 2 }, 0, 1)),
@@ -175,6 +176,13 @@ export const TILES: Record<string, Tile> = {
   '◐': solid(() => hearth(0)),
   '◑': solid(() => P(0).rect(0, 0, 16, 1, 1).rect(0, 3, 7, 10, 2).rect(0, 4, 5, 8, 3).rect(0, 7, 5, 1, 0)),
   '◫': solid(() => wallFace().rect(3, 2, 10, 9, 0).rect(4, 3, 8, 7, 3).rect(7, 3, 1, 7, 1).stamp(['x.x', 'xxx', 'xxx', 'x.x'], { x: 0 }, 9, 5)),
+  'ʘ': solid(() => wallFace().rect(7, 0, 2, 1, 0).box(6, 1, 4, 3, 0).rect(5, 3, 6, 2, 0).rect(4, 5, 8, 5, 0).rect(5, 5, 6, 4, 2).rect(5, 5, 1, 3, 3).rect(7, 6, 2, 3, 1).rect(4, 9, 8, 2, 0)),
+  '⋈': solid(() => {
+    const p = shingle();
+    for (let y = 2; y < 12; y++) for (let x = 2; x < 14; x++) if ((x + y) % 4 === 0 || (x - y + 16) % 4 === 0) p.set(x, y, 0);
+    return p.rect(0, 1, 16, 1, 0).rect(1, 0, 2, 16, 0).rect(13, 0, 2, 16, 0).dots('5,2 10,2', 3).dots('5,12 8,12 11,12', 0);
+  }),
+  '⊞': on(floor, (p) => table(p).rect(2, 0, 12, 8, 0).rect(3, 1, 5, 6, 3).rect(8, 1, 5, 6, 3).stamp(['..x..', '.xxx.', '.xxx.', 'xxxxx', '.o.o.', '..o..'], { x: 0, o: 1 }, 3, 1).rect(9, 2, 3, 1, 2).rect(9, 4, 3, 1, 2)),
   '◎': solid(() => wallFace().oval(8, 6, 6, 6, 0).oval(8, 6, 5, 5, 3).oval(8, 6, 3.5, 3.5, 1).oval(8, 6, 2.5, 2.5, 3).rect(7, 2, 2, 8, 0).rect(4, 5, 8, 2, 0).dots('4,2 11,2 4,9 11,9', 0)),
   '▭': solid(() => wallFace().rect(2, 1, 12, 10, 0).rect(3, 2, 10, 8, 3).rect(4, 3, 8, 6, 2)),
   '⊓': on(stone, chair),

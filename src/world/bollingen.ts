@@ -86,7 +86,7 @@ export const bollingen: Place = {
         '   WWWM4MWWW   ',
         '  WWMM:::MMWW  ',
         ' WWM::::::uMWW ',
-        ' WM:::::::::MW ',
+        ' W5:::::::::MW ',
         ' W:::::::::::W ',
         ' W:::::::::3:W ',
         ' W::::①②③::::W ',
@@ -105,6 +105,7 @@ export const bollingen: Place = {
         2: { tile: '⚏', thing: { kind: 'entry', id: 'job' } },
         3: { tile: '✿', thing: { kind: 'entry', id: 'goldenflower' } },
         4: { tile: '◫', thing: { kind: 'entry', id: 'beetle' } },
+        5: { tile: 'ʘ', thing: { kind: 'entry', id: 'shadow' } },
         j: {
           tile: ':',
           thing: {

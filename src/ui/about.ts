@@ -1,10 +1,14 @@
 import { GRADES } from '../art/marks.ts';
 import type { Palette } from '../art/pixels.ts';
-import { life, sources } from '../content.ts';
+import { entries, life, sources } from '../content.ts';
 import type { Grade } from '../content-types.ts';
 import { keyName, keysFor, lookBelow, walkingKeys, type Settings } from '../engine/settings.ts';
 import { h, openSheet } from './dom.ts';
 import { checkedLine, cited, markImage, sourceLine } from './reader.ts';
+
+/** Where a reader can report a mistake or claim a right. No address of a person stands in the game. */
+const TELL_US = 'https://github.com/saar-saar/jung-game/issues';
+const link = (href: string, text: string) => h('a', { href, target: '_blank', rel: 'noopener noreferrer' }, text);
 
 interface Hooks { startOver(): void; settings(): void }
 
@@ -27,6 +31,11 @@ export function openAbout(palette: Palette, settings: Settings, hasKeys: boolean
       h('p', null, 'Three rooms lead into a dream. On the map they are question marks until you’ve been there. There, up and down climb the ladders, and there is a button to jump (hold it to jump higher). You can’t get hurt there. The Wake up button takes you back at any moment.'),
     ]),
     h('p', null, 'Sound, larger text, less movement and other keys are under ', h('button', { type: 'button', class: 'inline', onclick: () => { close(); hooks.settings(); } }, 'Settings'), '.'),
+    h('h3', null, 'Fragments'),
+    h('p', null, `This isn’t the story of Jung’s life. It’s ${entries.size} pages out of a much longer one. We chose them, and what we could open and check had a say in that: the young Jung speaks here in his own words far more often than the old one.`),
+    h('p', null, '“We” are one person and an AI. The person had the idea and decides what goes in. The AI, Claude, read the sources, wrote the pages and the program, and made the drawings and the music. As far as we know, no Jung scholar has read it all through. But every paragraph names its source, so you can look for yourself.'),
+    h('p', null, 'What is quoted belongs to its authors, their heirs or their publishers. It is quoted briefly, for comment, with its author and its place. If you hold rights in something here, or have found a mistake, please ', link(TELL_US, 'tell us on GitHub'), '. You need a free account for that, and what you write there is public.'),
+    h('p', null, 'Seeweg has no connection with the Jung family, the Foundation of the Works of C.G. Jung or any institute.'),
     h('h3', null, 'The name'),
     cited(life.name),
     h('h3', null, 'What the marks mean'),
@@ -43,8 +52,8 @@ export function openAbout(palette: Palette, settings: Settings, hasKeys: boolean
     h('p', null, 'None of this is medical advice. If something here stirs up more than you want to carry alone, talk to someone you trust or to a doctor.'),
     h('h3', null, 'Sources so far'),
     h('ul', { class: 'sources' }, Object.values(sources).sort((a, b) => a.author.localeCompare(b.author) || a.year - b.year).map((s) => h('li', null, sourceLine(s), checkedLine(s)))),
-    h('p', null, 'Seeweg has no connection with the Jung family, the Foundation of the Works of C.G. Jung or any institute. Whatever is in copyright is quoted briefly, for comment, with its author and its place. The older texts linked here are in the public domain in the United States but may still be protected where you live.'),
-    h('p', null, 'The letters are Old Standard, by the Old Standard Project Authors, and Pixelify Sans, by the Pixelify Sans Project Authors. Both may be passed on under the ', h('a', { href: 'https://scripts.sil.org/OFL', target: '_blank', rel: 'noopener noreferrer' }, 'SIL Open Font License'), '.'),
+    h('p', null, 'The books from before 1930 linked here are in the public domain in the United States, but may still be protected where you live. Later ones are linked where the Internet Archive has them, to read or to borrow.'),
+    h('p', null, 'The letters are Old Standard, by the Old Standard Project Authors, and Pixelify Sans, by the Pixelify Sans Project Authors. Both may be passed on under the ', link('https://scripts.sil.org/OFL', 'SIL Open Font License'), '.'),
     h('div', { class: 'actions' }, again),
   ], onClose);
 }

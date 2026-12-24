@@ -750,5 +750,36 @@
       { "s": "cp1920", "note": "Chapter XV, pages 458–459. A dry and funny list of symptoms." },
       { "s": "stein2026", "note": "How the method is taught now, with its risks." }
     ]
+  },
+  {
+    "id": "archetypes",
+    "title": "The witch in the picture book",
+    "grade": "idea",
+    "when": [1919, 1939],
+    "body": [
+      {
+        "text": "A child is afraid of its mother at night, and dreams that she is a witch. Nothing has happened to explain it. People blame Hansel and Gretel. Jung turned that round in 1927: children have always had such fears, and the witch is “the most apt expression for a child’s terror”. That is why the tale exists.",
+        "cites": [{ "s": "contributions1928", "at": "“Mind and the Earth”, p. 120" }]
+      },
+      {
+        "text": "A form that keeps coming back like this he calls an archetype. He first used the word in public in London in 1919, and said that he had it from Augustine. What you are born with, in his view, is a readiness. Archetypes are “systems of preparedness that are at the same time images and emotions”, and they come with the brain. The strongest come from what is closest to home: “husband, wife, father, mother, child”.",
+        "cites": [{ "s": "ajuonuma2026", "at": "p. 27" }, { "s": "contributions1928", "at": "contents; “Mind and the Earth”, pp. 115 and 118; “Instinct and the Unconscious”, p. 279" }]
+      },
+      {
+        "text": "Some of them one meets as persons. In a book of 1939 he names three: the shadow, the anima and the wise old man. Others are situations, places, animals. Knowing about them isn’t enough, he warned: “it does not help in any way to learn a list of the archetypes by heart”. They come over you, and it starts in “our most personal life”.",
+        "cites": [{ "s": "integration1939", "at": "ch. III, pp. 79–80 and 88–89" }]
+      }
+    ],
+    "since": {
+      "text": "Whether such forms can be inherited is much disputed, also among Jungians. There’s more about that under the boathouse. Something does turn up when it is tested. In a Swiss study of 2013 some 400 students were shown forty symbols, each with a word. When the word was the symbol’s accepted meaning they remembered it more often than when it wasn’t, 67 times in a hundred against 60, and leaving out the pairs they already knew made no difference. Whether that is inborn or picked up the researchers can’t say. David Becker and Steven Neuberg, writing in 2019, note that psychologists have mostly written the archetypes off. Then they argue that evolution and experience together do produce something of the kind.",
+      "cites": [{ "s": "roesler2012", "at": "abstract" }, { "s": "sotirovakohli2013", "at": "sections 2.1, 3 and 4" }, { "s": "becker2019", "at": "abstract" }]
+    },
+    "question": "Which figure from a children’s book still makes you walk a little faster in the dark?",
+    "further": [
+      { "s": "contributions1928", "note": "“Mind and the Earth”, pages 99 to 140. He gets from the landscape to the witch, and from there to love." },
+      { "s": "integration1939", "note": "Chapter III, pages 52 to 95: shadow, anima and wise old man, one after the other, as you’d meet them." },
+      { "s": "sotirovakohli2013", "note": "The experiment. Table 2 shows which symbols stuck best. Wrath comes first." },
+      { "s": "ajuonuma2026", "note": "Chapter 2. Where the word comes from, and why people have meant such different things by it." }
+    ]
   }
 ]

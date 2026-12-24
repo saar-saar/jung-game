@@ -1557,5 +1557,130 @@
     "textUrl": "https://www.diva-portal.org/smash/get/diva2:635255/FULLTEXT02",
     "checked": "passages",
     "checkedOn": "2026-12-24"
+  },
+  "psychologyreligion1938": {
+    "author": "C. G. Jung",
+    "title": "Psychology and Religion",
+    "detail": "the Terry Lectures of 1937, New Haven: Yale University Press, 1938, eighth printing 1950",
+    "year": 1938,
+    "url": "https://archive.org/details/x-psychology-religion",
+    "where": "Internet Archive",
+    "access": "free",
+    "textUrl": "https://archive.org/stream/x-psychology-religion/x%20psychology%20religion_djvu.txt",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "integration1939": {
+    "author": "C. G. Jung",
+    "title": "The Integration of the Personality",
+    "detail": "New York and Toronto: Farrar & Rinehart, 1939. Lectures given at the Eranos meetings in Ascona",
+    "year": 1939,
+    "url": "https://archive.org/details/integrationofper00jung",
+    "where": "Internet Archive",
+    "access": "free",
+    "textUrl": "https://archive.org/stream/integrationofper00jung/integrationofper00jung_djvu.txt",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "newman1997": {
+    "author": "Leonard S. Newman, Kimberly J. Duff and Roy F. Baumeister",
+    "title": "A new look at defensive projection: Thought suppression, accessibility, and biased person perception",
+    "detail": "Journal of Personality and Social Psychology 72 (1997), pp. 980–1001",
+    "year": 1997,
+    "url": "https://doi.org/10.1037/0022-3514.72.5.980",
+    "where": "Publisher’s page",
+    "access": "paid",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "newman2005": {
+    "author": "Leonard S. Newman et al.",
+    "title": "Thought Suppression, Projection, and the Development of Stereotypes",
+    "detail": "Basic and Applied Social Psychology 27 (2005), pp. 259–266",
+    "year": 2005,
+    "url": "https://doi.org/10.1207/s15324834basp2703_7",
+    "where": "Publisher’s page",
+    "access": "paid",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "brewster2017": {
+    "author": "Fanny Brewster",
+    "title": "The Jungian Shadow",
+    "detail": "in African Americans and Jungian Psychology: Leaving the Shadows, Routledge, 2017, pp. 81–92",
+    "year": 2017,
+    "url": "https://doi.org/10.4324/9781315665351-8",
+    "where": "Publisher’s page",
+    "access": "paid",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "rowland2011": {
+    "author": "Susan Rowland",
+    "title": "Anima, Gender, Feminism",
+    "detail": "in Teaching Jung, Oxford University Press, 2011, pp. 169–182",
+    "year": 2011,
+    "url": "https://doi.org/10.1093/acprof:oso/9780199735426.003.0011",
+    "where": "Publisher’s page",
+    "access": "paid",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "carter2024": {
+    "author": "Marybeth Carter",
+    "title": "A Contemporary Overview of Gender and Sexuality in Analytical Psychology",
+    "detail": "Psychological Perspectives 67 (2024), pp. 472–487",
+    "year": 2024,
+    "url": "https://doi.org/10.1080/00332925.2024.2449799",
+    "where": "Publisher’s page",
+    "access": "paid",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "samuels2021": {
+    "author": "Andrew Samuels",
+    "title": "Intimate relationships between women and men",
+    "detail": "in Jungian Psychology in the East and West, Routledge, 2021, pp. 97–108",
+    "year": 2021,
+    "url": "https://doi.org/10.4324/9781003168133-13",
+    "where": "Publisher’s page",
+    "access": "paid",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "ajuonuma2026": {
+    "author": "Reginald Ajuonuma",
+    "title": "Primordial narrative: A new approach to C. G. Jung’s archetype concept",
+    "detail": "doctoral thesis, University of Essex, 2026",
+    "year": 2026,
+    "url": "https://repository.essex.ac.uk/43031/",
+    "where": "University of Essex repository",
+    "access": "free",
+    "textUrl": "https://repository.essex.ac.uk/43031/1/Primordial%20Narrative.pdf",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "sotirovakohli2013": {
+    "author": "Milena Sotirova-Kohli et al.",
+    "title": "Symbol/Meaning Paired-Associate Recall: An “Archetypal Memory” Advantage?",
+    "detail": "Behavioral Sciences 3 (2013), pp. 541–561",
+    "year": 2013,
+    "url": "https://doi.org/10.3390/bs3040541",
+    "where": "Publisher’s page",
+    "access": "free",
+    "textUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4217609/fullTextXML",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "becker2019": {
+    "author": "David Vaughn Becker and Steven L. Neuberg",
+    "title": "Archetypes Reconsidered as Emergent Outcomes of Cognitive Complexity and Evolved Motivational Systems",
+    "detail": "Psychological Inquiry 30 (2019), pp. 59–75",
+    "year": 2019,
+    "url": "https://doi.org/10.1080/1047840X.2019.1614795",
+    "where": "Publisher’s page",
+    "access": "paid",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
   }
 }

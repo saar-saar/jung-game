@@ -36,6 +36,8 @@ Some twenty places said more than their source, or something slightly different.
 - a page number that stops one page too early
 - “nothing we have read says so”. Look in all the sources, not only in the one the paragraph cites. The page on Siegfried said this of the link with Sabina Spielrein, while Saban, p. 174, discusses it. The second reading missed that, because it laid each paragraph beside its own source only.
 
+The pages on the shadow, the anima and the archetypes were written after that reading, from the sources opened beside them. Nobody has gone over them a second time.
+
 ## Chance
 
 Outdoors something sometimes lies on the visitor's path (`src/strays.ts`). A coin decides whether, and lots decide what and where. The draw never looks at what has been read, and the lines never hint at a page. If either changes, the sums the game shows afterwards are untrue. The twelve things and their lines are ours. What Jung and his critics say about coincidence stands on the pages, with sources.
@@ -63,7 +65,8 @@ Read on 24 December 2026. This is our own reading, not legal advice.
 What that comes to here:
 
 - Every quotation stands in a paragraph that discusses it, in quotation marks, with author, title and place one click away.
-- None is longer than 40 words. Together they are 1521 of the 14,790 words on the pages, about one in ten. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
+- None is longer than 40 words. Together they are 1692 of the 15,803 words on the pages, about one in nine. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
+- *Psychology and Religion* (1938) and *The Integration of the Personality* (1939) are quoted from scans that libraries put on the Internet Archive. The first is marked there as in the public domain, the second carries no such mark. We treat both as protected.
 - Only published texts are quoted. The *Red Book* is quoted only by way of articles that quote it.
 
 Where the rules leave room for argument:
