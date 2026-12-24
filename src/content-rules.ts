@@ -32,7 +32,7 @@ export function findProblems(entries: Entry[], sources: Sources, life?: Life): s
     for (const q of quotesIn(p.text)) {
       const words = q.split(/\s+/).length;
       if (words > MAX_QUOTE_WORDS) out.push(`${where}: quotation of ${words} words (limit ${MAX_QUOTE_WORDS})`);
-      if (!p.cites?.some((c) => sources[c.s]?.textUrl)) {
+      if (!p.cites?.some((c) => sources[c.s]?.textUrl || sources[c.s]?.print)) {
         out.push(`${where}: quotes a source known only by its abstract: “${q.slice(0, 40)}”`);
       }
     }

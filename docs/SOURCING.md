@@ -16,7 +16,7 @@
    - `unopened`: may not be cited. It may be listed under further reading, where the game says that it was not opened.
 
    `access` says whether a reader can open the source for free. It comes from OpenAlex, or from the page itself.
-6. ● Quotations are 40 words at most and written in “curly” quotation marks, which are used for nothing else. `npm run check:quotes` compares them with the source. For a scanned book, `textUrl` lists the addresses of the pages quoted. A text we could only read in German or Dutch is quoted in that language, with our own English beside it, outside the quotation marks. Where `byHand` is set, the site turns programs away, and the check only reads a copy you saved in `texts/`.
+6. ● Quotations are 40 words at most and written in “curly” quotation marks, which are used for nothing else. `npm run check:quotes` compares them with the source. For a scanned book, `textUrl` lists the addresses of the pages quoted. A text we could only read in German or Dutch is quoted in that language, with our own English beside it, outside the quotation marks. Where `byHand` is set, the site turns programs away, and the check only reads a copy you saved in `texts/`. `print` is for a book we read on paper: the check needs the pages there too, scanned or photographed and turned into text by a program, not typed over from the game.
 7. *Memories, Dreams, Reflections* never counts as independent confirmation of something Jung said elsewhere. Aniela Jaffé compiled and edited it.
 8. A quotation taken from an article that quotes it is cited to that article. `docs/PRINT-CHECKS.md` lists them.
 9. Wikipedia is a signpost to sources, never a source.
@@ -57,7 +57,7 @@ Read on 24 December 2026. This is our own reading, not legal advice.
 What that comes to here:
 
 - Every quotation stands in a paragraph that discusses it, in quotation marks, with author, title and place one click away.
-- None is longer than 40 words. Together they are 1382 of the 12,428 words on the pages, about one in nine. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
+- None is longer than 40 words. Together they are 1402 of the 12,616 words on the pages, about one in nine. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
 - Only published texts are quoted. The *Red Book* is quoted only by way of articles that quote it.
 
 Where the rules leave room for argument:

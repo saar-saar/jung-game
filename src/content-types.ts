@@ -19,6 +19,8 @@ export interface Source {
   textUrl?: string | string[];
   /** The site turns programs away. The quote check never downloads this one; it needs your own copy in texts/. */
   byHand?: true;
+  /** A book we read on paper. Nothing can be downloaded; the quote check needs the text of the pages in texts/. */
+  print?: true;
   checked: Checked;
   checkedOn: string;
 }

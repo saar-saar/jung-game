@@ -1,7 +1,7 @@
 /**
  * Downloads each quotable source and confirms every quotation is really in it. Needs the network, and pdftotext for PDFs.
  * Texts are kept for a week in node_modules/.cache/sources; delete that folder to fetch them again.
- * Some sites only let people in. Put what you downloaded there yourself in texts/, named after the source: texts/jones2007.pdf.
+ * Some sites only let people in, and some books are only on paper. Put what you downloaded there yourself in texts/, named after the source: texts/jones2007.pdf.
  * That folder stays on your own computer: git ignores it.
  */
 import { createHash } from 'node:crypto';
@@ -23,6 +23,7 @@ const WEEK = 7 * 24 * 3600e3;
 async function readAll(id: string, urls: string | string[]) {
   const own = ['pdf', 'txt'].map((type) => new URL(`../texts/${id}.${type}`, import.meta.url)).find(existsSync);
   if (own) return asText({ bytes: readFileSync(own), type: '' });
+  if (sources[id].print) throw new Error('it is a book on paper');
   if (sources[id].byHand) throw new Error('its site turns programs away');
   let text = '';
   for (const url of [urls].flat()) text += `${await read(id, url)}\n`;
@@ -59,7 +60,7 @@ for (const e of entries) {
   if (e.since) paras.push([`${e.id} since`, e.since]);
   for (const [where, p] of paras) {
     for (const quote of quotesIn(p.text)) {
-      const ids = p.cites.map((c) => c.s).filter((id) => sources[id].textUrl);
+      const ids = p.cites.map((c) => c.s).filter((id) => sources[id].textUrl || sources[id].print);
       jobs.push({ where, quote, ids });
       ids.forEach((id) => wanted.set(id, []));
     }
@@ -69,9 +70,9 @@ const texts = new Map(
   await Promise.all(
     [...wanted.keys()].map(async (id): Promise<[string, string]> => {
       try {
-        return [id, flat(await readAll(id, sources[id].textUrl!))];
+        return [id, flat(await readAll(id, sources[id].textUrl ?? []))];
       } catch (e) {
-        console.log(`Could not download ${id}: ${(e as Error).message}. Quotations from it fail below. Can you open it in a browser? Then save it as texts/${id}.pdf or .txt.`);
+        console.log(`Could not download ${id}: ${(e as Error).message}. Quotations from it fail below. Can you open it in a browser, or scan the page? Then save it as texts/${id}.pdf or .txt.`);
         return [id, ''];
       }
     }),

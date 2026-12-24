@@ -14,6 +14,9 @@ const problems = (e: Partial<Entry>, s: Partial<Source> = {}) => findProblems([e
 describe('sourcing rules', () => {
   it('pass for the real content', () => expect(findProblems(entries, sources, life)).toEqual([]));
   it('accept a well-formed entry', () => expect(problems({ unknown: 'where it stands.' })).toEqual([]));
+  it('let a book on paper be quoted', () => {
+    expect(problems({ body: [{ text: '“word”', cites: [{ s: 'a', at: 'p. 1' }] }] }, { textUrl: undefined, print: true })).toEqual([]);
+  });
   it('keep the line on what we don’t know rare enough to be read', () => {
     expect(entries.filter((e) => e.unknown).length).toBeLessThanOrEqual(entries.length / 5);
   });

@@ -2,83 +2,99 @@
 
 Werktitel in het spel: **A stair too many**. Nog niet gebouwd. De plaat hieronder is een schets, getekend met de tekencode van het spel.
 
-![Schets van de vier lagen](derde-droom.png)
+![Schets van de drie lagen](derde-droom.png)
 
 ## Het idee
 
-De twee droomwerelden die er zijn, gaan naar beneden en worden donkerder. Deze gaat omhoog en wordt lichter. Hij volgt de droom waarin Jungs overleden vader hem naar “the highest presence” brengt, in de raadszaal van Akbar. Jung buigt mee, maar komt met zijn voorhoofd een millimeter te kort.
+De twee droomwerelden die er zijn, gaan naar beneden en worden donkerder. Deze gaat omhoog. Hij volgt de droom waarin Jungs overleden vader hem meeneemt naar de raadszaal van Akbar en daar knielt. Jung knielt mee, maar komt met zijn voorhoofd een millimeter te kort.
 
 - **Ingang:** boven in de ronde toren van Bollingen (`loft`). Naast de trap naar beneden staat er nog een, naar boven, terwijl daar geen verdieping meer is. Nergens een aanwijzing.
 - **De buiging:** naast de vader kun je buigen. Hoe lang je de toets ook inhoudt, er blijft één beeldpunt licht tussen je hoofd en de vloer. Kleiner kan op dit scherm niet.
-- **Je hoeft niet te buigen.** Wie lang genoeg naast hem blijft staan, krijgt de trap ook. Het gaat hier over vrijheid, en een gebedshouding dwing je niet af.
-- **De trap** naar het deurtje komt er pas daarna. In het echte gebouw bestaat hij niet.
-- **Uitgangen:** het bed onderaan, en het raam in de bovenste kamer.
+- **Je hoeft niet te buigen, en het levert niets op.** Het gaat hier over vrijheid, en een gebedshouding is geen sleutel.
+- **De trap** loopt steil van het midden naar een deurtje hoog in de muur. In het echte gebouw bestaat hij niet. Hij is er vanaf het begin.
+- **Het deurtje gaat niet open.** Wie het probeert, wordt boven in de toren wakker. Jung vertelt niet dat hij naar binnen ging. Hij wist alleen opeens wie er woonde.
+- **De andere uitgang** is het bed onderaan.
+
+## Wat de memoires zelf zeggen
+
+Gelezen op 24 december 2026 in de uitgave van William Collins (2019), pp. 256–263, van foto’s van de bladzijden. De droom staat op pp. 257–259, de uitleg op pp. 259–261. Het eerste ontwerp was gemaakt zonder dat boek. Dit klopte niet of ontbrak:
+
+| Eerste ontwerp | In het boek | Gevolg |
+|---|---|---|
+| De trap verschijnt pas na de buiging | Jung ziet de trap eerst. Dan knielt zijn vader (p. 259) | De trap staat er vanaf het begin |
+| Achter het deurtje ligt een kamer waar je in kunt | Hij weet wie er woont. Dat hij naar binnen ging, vertelt hij niet (p. 259) | De kamer is geschrapt. De deur is de uitgang |
+| Jungs uitleg is: een vrij mens houdt iets achter | Dat ook, maar eerst zegt hij dat hij de vloer had móéten raken (p. 260) | Pagina 6 geeft beide helften |
+| De vissenhuid is alleen een vreemd detail | Vissen zijn stom en onbewust, legt hij uit. En de millimeter is de weigering om een stomme vis te zijn (pp. 259–260) | Pagina 1 en 6 horen bij elkaar |
+| Uria leunt op een podcast | Jung legt hem zelf uit: het onschuldige slachtoffer, dat hoger woont dan de koning. Hij ziet in hem een voorafbeelding van Christus, en achteraf ook een voorteken van de dood van zijn vrouw (p. 260) | Pagina 10 steunt nu op het boek |
+
+Drie dingen vallen op als je het boek naast andere bronnen legt:
+
+- **Rond of vierkant.** In de droom is de zaal rond, en hij zegt dat die precies klopte met de echte (p. 259). Havell beschrijft een vierkant gebouw, met een galerij met vier hoeken.
+- **Uria de generaal.** Jung noemt hem Davids generaal. In de Bijbel is hij een van Davids helden (1 Kronieken 11:41); het leger staat onder Joab (2 Samuel 8:16).
+- **De twee psychiaters.** In de droom begrijpen twee psychiaters niets van de vader, en een van hen lacht (p. 258). Over zijn jeugd vertelt Jung dat zijn vader zich niet kon verweren tegen het materialisme van de psychiaters (p. 117). Jung legt dat verband hier niet, dus op de pagina staan die twee dingen naast elkaar, zonder conclusie.
 
 ## Tien pagina’s
 
+MDR is *Memories, Dreams, Reflections*, met de bladzijden van de uitgave uit 2019.
+
 | | Pagina | Merkteken | Steunt op | Gelezen |
 |---|---|---|---|---|
-| 1 | De Bijbel in vissenhuid | Jungs verhaal | Burniston 2024, p. 2 | tekst |
-| 2 | De vader: dominee, kenner van het Arabisch, zijn geloof kwijt | Vastgelegd | Burniston 2024, p. 3; Saban 2019, pp. 24 en 93 | tekst |
+| 1 | De Bijbel in vissenhuid, en drie toehoorders die het niet kunnen volgen | Jungs verhaal | MDR pp. 257–259 | tekst |
+| 2 | De vader: dominee, kenner van het Arabisch. De ruzies van 1892–94, en die ene keer dat Jung hem hoorde bidden | Jungs verhaal | MDR pp. 114–118; Saban 2019, pp. 24 en 93; Burniston 2024, p. 3 | tekst |
 | 3 | Hij komt terug: eerdere dromen over de vader, vanaf 1896 | Jungs verhaal | Shamdasani 2015, p. 3; Olson 2020 | tekst; samenvatting |
-| 4 | Een zaal die hij gezien had | Vastgelegd | Havell, *A Handbook to Agra and the Taj*, over de Dîwan-i-Khâs; Clarke 1994 (reis naar India, 1938) | tekst; samenvatting |
-| 5 | Een millimeter | Jungs verhaal | Burniston 2024, p. 2; Tanaka 2008, pp. 243–244 | tekst |
-| 6 | Kussen 1: Jungs uitleg. Een vrij mens houdt iets achter | Jungs idee | Burniston 2024, p. 2 (citeert de memoires); Tanaka 2008, p. 243 | tekst |
+| 4 | Een zaal die hij gezien had. Rond of vierkant? | Vastgelegd | Havell, *A Handbook to Agra and the Taj*, over de Dîwan-i-Khâs; MDR pp. 259–260; Sengupta 2025 (reis naar India, 1937–38) | tekst; tekst; samenvatting |
+| 5 | Een millimeter | Jungs verhaal | MDR p. 259 | tekst |
+| 6 | Kussen 1: Jungs uitleg. Hij had moeten buigen, en hij wilde geen stomme vis zijn | Jungs idee | MDR p. 260; voor hoe het verder ging: Tanaka 2008, pp. 243–244 | tekst |
 | 7 | Kussen 2: voor een gelovige moslim is weigeren onbegrijpelijk; de vader heeft zijn geloof misschien terug | Omstreden | Burniston 2024, pp. 2–3 | tekst |
 | 8 | Kussen 3: deed hij maar alsof, of kón hij niet anders? | Omstreden | Tanaka 2008, p. 244 (geen vrijheid, maar onvermogen); Giegerich 2020; Burniston 2026; gesprek met Bernard Sartorius, 2021 | tekst; samenvatting; samenvatting; tekst |
-| 9 | Kussen 4: *Answer to Job*, een gesprek met God op papier | Jungs idee | Burniston 2024, p. 4; Welland 1997; gesprek met Paul Bishop, 2022 | tekst; samenvatting; tekst |
-| 10 | Uria | Jungs verhaal | gesprek met Sartorius, 2021; 2 Samuel 11 (King James) | tekst |
+| 9 | Kussen 4: *Answer to Job*. Geen eeuwige waarheid, zegt hij, maar de stem van één mens | Jungs idee | MDR pp. 256–257; Miranda 2019, p. 114; Burniston 2024, p. 4; gesprek met Paul Bishop, 2022 | tekst |
+| 10 | Uria | Jungs verhaal | MDR pp. 259–260; 2 Samuel 8:16 en 11 en 1 Kronieken 11:41 (King James) | tekst |
 
-Vier kussens, omdat Akbars ministers volgens Havell op de vier hoeken van de galerij zaten.
+Vier kussens, omdat Akbars raadgevers op de galerij zaten. Bij Havell op de vier hoeken, in de droom langs de muur.
 
 ## Wat we niet weten
 
-**Wanneer hij dit droomde.** Burniston schrijft 1948. Tanaka houdt het op eind jaren veertig of begin jaren vijftig. Olson plaatst de droom toen Jung in de zestig was, dus vóór juli 1945. Sartorius noemt 1920, in Tunis. Dat laatste klopt niet met Burniston, volgens wie Jung de zaal eerst in India had gezien. Dit wordt een regel “What we don’t know” op pagina 5. Sartorius’ uitleg leunt voor een deel op dat vroege jaartal, dus die nemen we alleen over waar ze er los van staat.
+**Wanneer hij dit droomde.** Het boek noemt geen jaar. Wel een volgorde: hij had de zaal in India gezien (1937–38), en *Answer to Job* moest nog komen (voorjaar 1951, Miranda p. 114). Daar passen Burniston (1948), Tanaka (eind jaren veertig of begin jaren vijftig) en Olson (vóór juli 1945) alle drie in. Sartorius’ jaartal, 1920 in Tunis, valt af. Zijn uitleg leunt voor een deel daarop, dus die nemen we alleen over waar ze er los van staat.
+
+Dit wordt een regel “What we don’t know” op pagina 5, bijvoorbeeld: *in which year he dreamt it. The memoir gives none, and those who have written about it give three different answers.*
 
 ## Grenzen
 
-- **Auteursrecht.** De droom staat in *Memories, Dreams, Reflections*, en dat is beschermd. We nemen alleen de vader, de Bijbel, de zaal, de buiging en het deurtje, in eigen woorden en met een enkel kort citaat. De toehoorders die het niet begrijpen en de spookschuur blijven weg. De zaal komt van het echte gebouw en Uria uit de Bijbel. Het blijft een inschatting en geen juridisch advies.
-- **Niemand krijgt verzonnen tekst.** De vader zegt niets. Uria zien we niet, alleen de brief die hij zelf moest wegbrengen (2 Samuel 11:14–15).
+- **Auteursrecht.** *Memories, Dreams, Reflections* is beschermd. We vertellen in eigen woorden wat er gebeurt, met hooguit twee korte citaten in een tekst die ze bespreekt. We spelen niet na wat alleen in het boek staat: de twee psychiaters, de grafkelder en de spookschuur krijgen geen plek in het level, hooguit een zin op een pagina. De zaal komt van het echte gebouw en de brief uit de Bijbel. Het blijft een inschatting en geen juridisch advies.
+- **Niemand krijgt verzonnen tekst.** De vader zegt niets. Uria zien we niet, alleen de brief die hij zelf moest wegbrengen (2 Samuel 11:14–15). Die brief zit niet in de droom, en dat staat erbij.
 - **Geen beeld van God,** en geen grap over het buigen. Voor het online gaat, zou iemand die zelf zo bidt ernaar moeten kijken.
 - *Ten visits* in Bollingen gaat al over White en *Answer to Job*. Pagina 9 herhaalt dat niet.
 
-## Wat de bronnen beter zou maken
+## De bronnen nu
 
-Vier pagina’s (1, 5, 6 en 7) hingen eerst aan één essay, Burniston 2024 op Qeios. Dat is een site waar vakgenoten pas na publicatie reageren. Met Tanaka erbij zijn het er nog twee (1 en 7). Alles komt uiteindelijk uit één boek: Jungs memoires. Niet bouwen voor nummer 1 of 2 hieronder is gelezen.
+Zes van de tien pagina’s steunen nu op het boek zelf. Pagina 7 is de enige die nog aan één essay hangt, Burniston 2024 op Qeios, een site waar vakgenoten pas na publicatie reageren. Dat is te verdedigen: het is de mening van één schrijver, en zo staat het er ook. De droom blijft iets wat alleen Jung ons kan vertellen, in een boek dat Aniela Jaffé samenstelde. Daarom staat bij alles wat in de droom gebeurt “Jungs verhaal”.
 
-1. *Memories, Dreams, Reflections*: de droom en Jungs uitleg, pp. 245–247 in de Fontana-uitgave. In het Nederlands: *Herinneringen dromen gedachten*, Lemniscaat, ISBN 9789060698068.
-2. *Jung’s Life and Work: Interviews for Memories, Dreams, Reflections with Aniela Jaffé*, Princeton, december 2025. De volledige gesprekken achter de memoires. Vraag: vertelt hij deze droom daar ook, met welke woorden, en noemt hij een datum?
-3. Giegerich 2020, “Jung’s Millimeter”, hoofdstuk in *“Dreaming the Myth Onwards”* (Routledge), pp. 3–46. De samenvatting van de uitgever is gelezen: de millimeter is een compromis, en Jung wilde het met zijn eigen ervaring af kunnen, zonder iets daarbuiten.
-4. Burniston 2026, *Between the Ablution and the Sacrifice*, Psychological Perspectives 69, pp. 322–334.
-5. Olson 2020, *Images of the Dead in Grief Dreams*, pp. 44–51: waarom zij de droom eerder dateert.
+Dit kan nog beter, maar is niet nodig om te bouwen:
+
+1. *Jung’s Life and Work: Interviews for Memories, Dreams, Reflections with Aniela Jaffé*, Princeton, december 2025. Vertelt hij deze droom daar ook, met welke woorden, en noemt hij een datum?
+2. Giegerich 2020, “Jung’s Millimeter”, hoofdstuk in *“Dreaming the Myth Onwards”* (Routledge), pp. 3–46. De samenvatting van de uitgever is gelezen: de millimeter is een compromis, en Jung wilde het met zijn eigen ervaring af kunnen, zonder iets daarbuiten.
+3. Burniston 2026, *Between the Ablution and the Sacrifice*, Psychological Perspectives 69, pp. 322–334.
+4. Olson 2020, *Images of the Dead in Grief Dreams*, pp. 44–51: waarom zij de droom eerder dateert.
+5. MDR p. 120, over de eerste dromen na de dood van de vader, voor pagina 3.
 
 Vrij te lezen, maar de sites weigeren programma’s: Raffaelli 2009, *Jung, mandala e arquitetura Islâmica*, Psicologia USP 20 (www.scielo.br), Nouriani 2026 (www.tandfonline.com), York en Salura 2026 (link.springer.com), Gaillard 2002 (shs.cairn.info).
+
+Het onderwerp van het proefschrift van de vader verschilt: de Arabische versie van het Hooglied (MDR p. 115), of de Karaïeten (Burniston, p. 3). Het kan allebei waar zijn. De catalogus van Göttingen zou het zeggen; die is nog niet geraadpleegd.
 
 De transcripten staan op cross.center, in het archief van *Psychology & The Cross*.
 
 ## Indeling
 
-Gespeeld met de echte natuurkunde van het spel: alles is bereikbaar, nergens zit je vast. Vóór de buiging is alleen de bovenste kamer dicht (`=` is een trede die er dan nog niet is).
+Gespeeld met de echte natuurkunde van het spel: alles is vanaf het begin bereikbaar, nergens zit je vast, en er zijn twee uitgangen (`=` is een trede van de trap, `y` het deurtje, `x` het bed).
 
 ```
 ########################################
 ########################################
-###############                        #
-###############                        #
-###############                        #
-###############                        #
-###############                        #
-###############                        #
-###############   y         u          #
-#####################################H##
-#####################################H##
-#####################################H##
-##                                 ##H##
-##                                   H##
-##                                   H##
-##                              ====####
 ##                                  ####
-##                           ===    ####
+##                                  ####
+##                                  ####
+##                            u  y  ####
+##                           =======####
 ##                                  ####
 ##                         ===      ####
 ##                                  ####
@@ -87,7 +103,9 @@ Gespeeld met de echte natuurkunde van het spel: alles is bereikbaar, nergens zit
 ##                     ===          ####
 ##                                  ####
 ##                   ===            ####
-##H  6     7      m        8    9  H####
+##                                  ####
+##                  ==              ####
+##H  6    7       m        8    9  H####
 ##H-------------######-------------H####
 ##H#                              #H####
 ##H#                              #H####
@@ -122,4 +140,4 @@ Gespeeld met de echte natuurkunde van het spel: alles is bereikbaar, nergens zit
 ########################################
 ```
 
-Nieuw in de code: treden die verschijnen, een vader en een speler die buigen, twee soorten muren (rode zandsteen, wit), en muziek die per laag stijgt in plaats van daalt.
+Nieuw in de code: een vader en een speler die buigen, muren van rode zandsteen, en muziek die per laag stijgt in plaats van daalt.

@@ -1377,5 +1377,28 @@
     "access": "paid",
     "checked": "unopened",
     "checkedOn": "2026-12-24"
+  },
+  "mdr1963": {
+    "author": "C. G. Jung and Aniela Jaffé",
+    "title": "Memories, Dreams, Reflections",
+    "detail": "recorded and edited by Aniela Jaffé, London: William Collins, 2019 (first published in Britain in 1963). We read pp. 114–118, 256–263 and 267–271 on paper",
+    "year": 1963,
+    "url": "https://archive.org/details/memoriesdreamsre0000jung_o1c5",
+    "where": "Internet Archive, the record of another edition",
+    "access": "paid",
+    "print": true,
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "sengupta2025": {
+    "author": "Sulagna Sengupta",
+    "title": "Jung in India",
+    "detail": "Peter Lang, 2025 (first published in 2013). We read the publisher’s summary",
+    "year": 2025,
+    "url": "https://doi.org/10.3726/b22789",
+    "where": "Publisher’s page",
+    "access": "paid",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
   }
 }

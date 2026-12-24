@@ -21,15 +21,17 @@
     "when": [1923],
     "body": [
       { "text": "Jung began to build here in 1923, on the shore of Lake Zurich, some way up from his house in Küsnacht. He left out the telephone and the plumbing on purpose. He chopped wood for the stove, used an outhouse a short way off, carved stone, and wrote.", "cites": [{ "s": "sherry2010", "at": "abstract" }] },
-      { "text": "His memoir gives the tower a chapter of its own and tells how one part followed another. Martin Gledhill, who wrote his doctoral thesis about the building, calls that chapter incomplete and inaccurate, and surprisingly short. The order in which the parts were added was tidied up afterwards, he argues, until it fitted a theory.", "cites": [{ "s": "gledhill2024", "at": "abstract" }, { "s": "gledhill2025", "at": "abstract of the chapter Constructing the Tower" }] },
+      { "text": "His memoir gives the tower a chapter of its own. A round house in 1923, a middle part with a small tower in 1927, more of that tower in 1931, a courtyard and a loggia in 1935: four parts, each time four years apart, and together a whole. A last floor came in 1955, after Emma Jung’s death.", "cites": [{ "s": "mdr1963", "at": "pp. 267–269" }] },
+      { "text": "Martin Gledhill, who wrote his doctoral thesis about the building, calls that chapter incomplete and inaccurate. The order was tidied up afterwards, he argues, until it fitted a theory. You can trip over it without him. In the memoir the round house gets its two floors while it is being built; by Andreas Jung’s account the upper one came later. And for the room of 1931 Jung had in mind, he says, what he had seen in Indian houses. His journey to India was in 1937–38.", "cites": [{ "s": "gledhill2024", "at": "abstract" }, { "s": "gledhill2025", "at": "abstract of the chapter Constructing the Tower" }, { "s": "mdr1963", "at": "pp. 267–268" }, { "s": "zervas2019", "at": "p. 91 n. 51" }, { "s": "sengupta2025", "at": "abstract" }] },
       { "text": "Nor did one man think it up alone in the rain. An uncle, a cousin, a son and a son-in-law of Jung’s were architects. In the design Gledhill sees the influence of Emma Jung, of Franz Jung, of Toni Wolff and of Marie-Louise von Franz.", "cites": [{ "s": "gledhill2025", "at": "abstracts of the chapter Constructing the Tower and of the last chapter" }, { "s": "gledhill2024", "at": "abstract" }] }
     ],
-    "unknown": "which part was built when, and what exactly the memoir gets wrong. We have only read summaries of Gledhill’s work.",
+    "unknown": "which of these years are right. They are the memoir’s, and of Gledhill’s work we have only read summaries.",
     "question": "Which story about your own life have you told so often that the order has become better than it was?",
     "further": [
       { "s": "gledhill2024", "note": "Free, but the page asks whether you are human, so we have only read the abstract. You can do better." },
       { "s": "gledhill2025", "note": "The same research as a book." },
-      { "s": "sherry2010", "note": "On the boy in Basel who dreamt up a castle in a lake on his way to school." }
+      { "s": "sherry2010", "note": "On the boy in Basel who dreamt up a castle in a lake on his way to school." },
+      { "s": "mdr1963", "note": "The chapter called The Tower, in his own telling." }
     ]
   },
   {
@@ -52,17 +54,18 @@
   {
     "id": "stone",
     "title": "Latin and Greek",
-    "grade": "documented",
+    "grade": "account",
     "when": [1950],
     "body": [
-      { "text": "Of the stones Jung carved at Bollingen, one became famous. It carries alchemical inscriptions in Latin and Greek. Jay Sherry connects it with a daydream that Jung remembered from his schooldays, when he walked to school along the Rhine: a castle on a rock in an enormous lake, with a library in it, and a laboratory for alchemy.", "cites": [{ "s": "sherry2010", "at": "abstract" }] },
-      { "text": "In the summer of 1950 he was finishing a stone for his seventy-fifth birthday. The artist and anthropologist Maud Oakes, whom an analysis had led to Jung’s work, came to see him here in 1951 and again in 1957. The book she published in 1987 is called The Stone Speaks.", "cites": [{ "s": "myers2017", "at": "pp. 143–144, and the list of works cited" }] },
-      { "text": "Martin Gledhill compares one of Jung’s stones, the one for Philemon, with a monument of Goethe’s, the Agathe Tyche. Jung, he finds, was fond of strict geometry.", "cites": [{ "s": "gledhill2025", "at": "abstract of the last chapter" }] }
+      { "text": "Of the stones Jung carved at Bollingen, one became famous. By his own account it came by mistake. He had ordered a three-cornered stone for the garden wall, and the quarry sent a cube, about twenty inches thick. The mason was furious and wanted it taken straight back. Jung kept it.", "cites": [{ "s": "mdr1963", "at": "p. 270" }] },
+      { "text": "First he cut a Latin verse into it, about the stone of the alchemists: cheap, despised by fools, loved by the wise. Then he saw a small circle in the front, like an eye. He carved it out, with a tiny man in the middle, and gave him a text in Greek. It begins with a line from Heraclitus: “Time is a child – playing like a child – playing a board game – the kingdom of the child.” On the side facing the lake the stone speaks for itself, in Latin again.", "cites": [{ "s": "mdr1963", "at": "pp. 270–271" }] },
+      { "text": "He was finishing it in the summer of 1950, for his seventy-fifth birthday. The artist and anthropologist Maud Oakes, whom an analysis had led to Jung’s work, came to see him here in 1951 and again in 1957. The book she published in 1987 is called The Stone Speaks.", "cites": [{ "s": "myers2017", "at": "pp. 143–144, and the list of works cited" }] },
+      { "text": "Jay Sherry connects the stone with a daydream that Jung remembered from his schooldays, when he walked to school along the Rhine: a castle on a rock in an enormous lake, with a library in it, and a laboratory for alchemy.", "cites": [{ "s": "sherry2010", "at": "abstract" }] }
     ],
-    "unknown": "what the inscriptions say. None of our sources quotes them.",
     "question": "You have one stone and all the time you need. What do you carve, and in which language?",
     "further": [
       { "s": "oakes1987", "note": "Thirty years with one stone. The book itself is only in libraries." },
+      { "s": "mdr1963", "note": "The chapter called The Tower, for the verse and the rest of the Greek." },
       { "s": "sherry2010", "note": "Has the daydream, and what came of it." }
     ]
   },
@@ -339,7 +342,8 @@
     "further": [
       { "s": "elms1994", "note": "The study that gave the tidying up its name." },
       { "s": "walker2005", "note": "On the quarrel among his biographers." },
-      { "s": "saban2019", "note": "Uses the memoir all the same, and says how." }
+      { "s": "saban2019", "note": "Uses the memoir all the same, and says how." },
+      { "s": "mdr1963", "note": "The book itself. Read it, and keep this page in mind." }
     ]
   }
 ]

@@ -37,8 +37,10 @@ Of the 66 entries, three rest on abstracts alone: Emma Jung’s desk, in Bolling
 
 | Source | Used in | What to look for |
 |---|---|---|
-| Gledhill 2024 (free, but the site asks for a check that you are human), Gledhill 2025 | A house without a telephone, Latin and Greek, Whose book is this? | The most useful gap to close. The order in which the parts were built, with years; what exactly the memoir gets wrong; which stone he calls the Philemon Stone. |
-| Sherry 2010 | A house without a telephone, Latin and Greek | The inscriptions |
+| Gledhill 2024 (free, but the site asks for a check that you are human), Gledhill 2025 | A house without a telephone, Latin and Greek, Whose book is this? | The most useful gap to close. The order in which the parts were built, with years; what exactly the memoir gets wrong; which stone he calls the Philemon Stone. The game now gives the memoir’s own years, as the memoir’s, and two places where they don’t fit. |
+| Sherry 2010 | A house without a telephone, Latin and Greek | |
+| *Memories, Dreams, Reflections* | A house without a telephone, Latin and Greek | Read on paper: pp. 114–118, 256–263 and 267–271 of the 2019 edition. Page 272 has the Latin on the side of the stone that faces the lake. |
+| Sengupta 2013/2025 | A house without a telephone | Whether Jung had been to India before 1937–38, or had seen Indian houses elsewhere |
 | Turner and Yang 2021 | A stone in Chinese | Where the stone stands or stood, how the characters read |
 | Zhu 2009, Lopes da Silveira 2025 | The book that stopped a book, Fifteen years, and not a word | |
 | Călian 2010 (free, PhilPapers) | Fifteen years, and not a word | The passages on Newman and Principe |
@@ -79,8 +81,8 @@ The sums under “What lay on your path” are ours too. What chance would have 
 ## Left out because it could not be confirmed
 - **Bleuler and eugenics.** Swissinfo describes him as a supporter of the eugenics movement and of sterilisation. The entry on Bleuler is one-sided until this is sourced and added.
 - **The house in Küsnacht.** Its own museum's site could not be opened. The game says that the family moved in in the spring of 1909 (Huggins 2021). It doesn't say when the house was built, does not quote the inscription over the door and does not say that you can visit it. The rooms, the garden and the boathouse are ours.
-- **When which part of the tower was built.** Only the beginning, 1923, is sourced. Commonly given are 1927, 1931, 1935 and 1955, but those years come from the memoir, in the chapter that Gledhill calls inaccurate.
-- **What is carved on the stone with the inscriptions.** Its year is sourced: Jung was finishing it in the summer of 1950, for his seventy-fifth birthday (Myers 2017, p. 144, after Oakes).
+- **When which part of the tower was built.** Only the beginning, 1923, has a source outside the memoir. The years 1927, 1931, 1935 and 1955 come from the chapter that Gledhill calls inaccurate, and the page says so.
+- **What the third side of the stone says.** It is on page 272 of the memoir, which we haven’t read.
 - **Where Toni Wolff’s stone stands.** In the game it’s in the garden at Bollingen. The abstract doesn’t say, and the page doesn’t either.
 
 ## Quoted at second hand
