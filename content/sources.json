@@ -1,0 +1,178 @@
+{
+  "cp1920": {
+    "author": "C. G. Jung",
+    "title": "Collected Papers on Analytical Psychology",
+    "detail": "ed. Constance E. Long, 2nd ed. (reprinted), London: Baillière, Tindall & Cox, 1920",
+    "year": 1920,
+    "url": "https://www.gutenberg.org/ebooks/48225",
+    "where": "Project Gutenberg",
+    "textUrl": "https://www.gutenberg.org/cache/epub/48225/pg48225.txt",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "pu1916": {
+    "author": "C. G. Jung",
+    "title": "Psychology of the Unconscious",
+    "detail": "trans. Beatrice M. Hinkle, New York: Moffat, Yard, 1916",
+    "year": 1916,
+    "url": "https://www.gutenberg.org/ebooks/65903",
+    "where": "Project Gutenberg",
+    "textUrl": "https://www.gutenberg.org/cache/epub/65903/pg65903.txt",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "am1910": {
+    "author": "C. G. Jung",
+    "title": "The Association Method",
+    "detail": "American Journal of Psychology 21 (1910), 219–269. Another translation of the lectures in the Collected Papers",
+    "year": 1910,
+    "url": "https://psychclassics.yorku.ca/Jung/Association/lecture1.htm",
+    "where": "Classics in the History of Psychology, York University",
+    "textUrl": "https://psychclassics.yorku.ca/Jung/Association/lecture1.htm",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "swa1919": {
+    "author": "C. G. Jung (ed.)",
+    "title": "Studies in Word-Association",
+    "detail": "trans. M. D. Eder, New York: Moffat, Yard, 1919",
+    "year": 1919,
+    "url": "https://archive.org/details/studiesinwordass00jung",
+    "where": "Internet Archive",
+    "textUrl": "https://archive.org/stream/studiesinwordass00jung/studiesinwordass00jung_djvu.txt",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "pdp1909": {
+    "author": "C. G. Jung",
+    "title": "The Psychology of Dementia Praecox",
+    "detail": "trans. Frederick Peterson and A. A. Brill, New York: Journal of Nervous and Mental Disease Publishing Company, 1909",
+    "year": 1909,
+    "url": "https://archive.org/details/psychologyofdeme00junguoft",
+    "where": "Internet Archive",
+    "textUrl": "https://archive.org/stream/psychologyofdeme00junguoft/psychologyofdeme00junguoft_djvu.txt",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "maatz2015": {
+    "author": "Anke Maatz, Paul Hoff and Jules Angst",
+    "title": "Eugen Bleuler’s schizophrenia: a modern perspective",
+    "detail": "Dialogues in Clinical Neuroscience 17:1 (2015), 43–49",
+    "year": 2015,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421899",
+    "where": "PubMed Central, free to read",
+    "textUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4421899.1/PMC4421899.1.txt",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "bennet1973": {
+    "author": "E. A. Bennet",
+    "title": "Scientific Method in Psychiatric Research: Jung",
+    "detail": "British Medical Journal (1973). Review of the volume that collects Jung’s experimental work",
+    "year": 1973,
+    "url": "https://consensus.app/papers/details/w:653cf19c-754b-426d-b962-e042c2734651/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "fierro2022": {
+    "author": "Catriel Fierro",
+    "title": "How did early North American clinical psychologists get their first personality test? Carl Gustav Jung, the Zurich School of Psychiatry, and the development of the “Word Association Test” (1898–1909)",
+    "detail": "History of Psychology (2022)",
+    "year": 2022,
+    "url": "https://consensus.app/papers/details/w:8bda0323-9faf-4e9e-95df-05517b29d9d2/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "guibert2018": {
+    "author": "Émile Guibert et al.",
+    "title": "Utilité clinique du test des associations de Jung",
+    "detail": "Bulletin de psychologie (2018). In French",
+    "year": 2018,
+    "url": "https://consensus.app/papers/details/w:73eedd10-7c03-41fc-931c-827c81ceab21/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "petchkovsky2019": {
+    "author": "Leon Petchkovsky et al.",
+    "title": "Functional Brain Imagery and Jungian Analytical Psychology: An Interesting Dance?",
+    "detail": "IntechOpen (2019)",
+    "year": 2019,
+    "url": "https://consensus.app/papers/details/w:5ae7d2d6-c3e5-47be-b25f-eec483d343f2/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "shamdasani2015": {
+    "author": "Sonu Shamdasani",
+    "title": "‘S.W.’ and C.G. Jung: mediumship, psychiatry and serial exemplarity",
+    "detail": "History of Psychiatry (2015)",
+    "year": 2015,
+    "url": "https://discovery.ucl.ac.uk/id/eprint/1473767/",
+    "where": "UCL Discovery, free copy",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "launer2015": {
+    "author": "John Launer",
+    "title": "Carl Jung’s relationship with Sabina Spielrein: a reassessment",
+    "detail": "International Journal of Jungian Studies (2015)",
+    "year": 2015,
+    "url": "https://repository.tavistockandportman.ac.uk/1081/1/Launer%20-%20Carl%20Jung%20-%20IJJS%20article%20revised%2019.4.15.pdf",
+    "where": "Tavistock and Portman repository, free copy",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "minder2001": {
+    "author": "Bernard Minder",
+    "title": "A Document. Jung to Freud 1905: a report on Sabina Spielrein",
+    "detail": "Journal of Analytical Psychology (2001)",
+    "year": 2001,
+    "url": "https://consensus.app/papers/details/w:e1455c46-94e6-4cf3-9028-dbbfedfdf158/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "skea2006": {
+    "author": "Brian R. Skea",
+    "title": "Sabina Spielrein: out from the shadow of Jung and Freud",
+    "detail": "Journal of Analytical Psychology (2006)",
+    "year": 2006,
+    "url": "https://consensus.app/papers/details/w:735dea90-acea-4a43-b3b2-5c2b73f0d456/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "huggins2021": {
+    "author": "Ronald Huggins",
+    "title": "C.G. Jung, J.J. Honegger, and the Case of Emil Schwyzer (the ‘Solar Phallus’ Man)",
+    "detail": "Phanês: Journal for Jung History (2021)",
+    "year": 2021,
+    "url": "https://consensus.app/papers/details/w:6e9b82cf-0e12-4024-9b35-2ecebc9e614d/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "walker2005": {
+    "author": "Ann Walker",
+    "title": "Review touching on Sonu Shamdasani, Jung Stripped Bare, and Deirdre Bair’s biography of Jung",
+    "detail": "Psychological Perspectives (2005). Catalogued under the title of another review",
+    "year": 2005,
+    "url": "https://consensus.app/papers/details/w:56f73e51-c428-4262-a897-80623b1ef444/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "merchant2009": {
+    "author": "John Merchant",
+    "title": "A reappraisal of classical archetype theory and its implications for theory and practice",
+    "detail": "Journal of Analytical Psychology (2009)",
+    "year": 2009,
+    "url": "https://consensus.app/papers/details/w:895b469e-2297-4cd7-ab11-7d6a96ee81b1/",
+    "where": "Consensus record",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  }
+}

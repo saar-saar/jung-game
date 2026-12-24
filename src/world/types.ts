@@ -1,0 +1,29 @@
+import type { Facing, Look } from '../art/people.ts';
+import type { Palette } from '../art/pixels.ts';
+
+export type Thing =
+  /** Opens a sourced entry from /content. */
+  | { kind: 'entry'; id: string }
+  /** A plain remark by the narrator. Atmosphere and questions only, never a fact about Jung. */
+  | { kind: 'say'; lines: string[] }
+  /** Fictional and unnamed. They may talk freely but make no factual claims (docs/SOURCING.md, rule 4). */
+  | { kind: 'person'; name: string; look: Look; facing: Facing; lines: string[] }
+  /** Leads to the matching mark on another map; you arrive one step beyond it. */
+  | { kind: 'door'; map: string; mark: string; facing: Facing };
+
+export interface Mark { tile: string; thing: Thing }
+export interface WorldMap {
+  id: string;
+  /** Shown briefly on arrival. */
+  name: string;
+  rows: string[];
+  /** Characters in "rows" that are not tiles: what stands there, and on which tile. */
+  marks: Record<string, Mark>;
+}
+export interface Place {
+  id: string;
+  name: string;
+  palette: Palette;
+  maps: WorldMap[];
+  start: { map: string; x: number; y: number; facing: Facing };
+}

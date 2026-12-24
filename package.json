@@ -1,0 +1,27 @@
+{
+  "name": "jung-game",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check:content": "node scripts/check-content.ts",
+    "check:quotes": "node scripts/check-quotes.ts",
+    "check:types": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run check:content && npm run check:types && npm run test",
+    "build": "npm run check:content && vite build",
+    "test:play": "node scripts/play.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource/old-standard-tt": "^5.3.1",
+    "@fontsource/pixelify-sans": "^5.3.1"
+  }
+}

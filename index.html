@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="A walk through the life and work of C. G. Jung. Every claim has a source you can open." />
+    <title>Seeweg</title>
+  </head>
+  <body>
+    <div id="stage">
+      <canvas id="view" role="img" aria-label="The game world, seen from above"></canvas>
+      <p id="where" aria-live="polite"></p>
+      <nav id="corner">
+        <button id="open-notebook" type="button">Notebook</button>
+        <button id="open-about" type="button">About and sources</button>
+      </nav>
+      <div id="talk" hidden>
+        <div aria-live="polite"><strong id="talk-name"></strong><p id="talk-line"></p></div>
+        <button id="talk-next" type="button">Next</button>
+      </div>
+      <section id="title">
+        <h1>Seeweg</h1>
+        <p>A walk along Lake Zurich, through the life and work of C. G. Jung</p>
+        <button id="start" class="main" type="button">Start walking</button>
+        <p id="controls-hint"></p>
+      </section>
+    </div>
+    <div id="touch">
+      <div id="cross" role="group" aria-label="Walk"><i></i><i></i><i></i><i></i></div>
+      <button id="act" type="button">Look</button>
+    </div>
+    <noscript>This game needs JavaScript.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

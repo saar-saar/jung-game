@@ -1,0 +1,158 @@
+import { gradeMark, MARK_SIZE } from '../art/marks.ts';
+import { person, type Facing, type Look } from '../art/people.ts';
+import { TILES } from '../art/tiles.ts';
+import type { Grade } from '../content-types.ts';
+import type { Place, Thing, WorldMap } from '../world/types.ts';
+import { arrival, isSolid, STEP, thingAt, tileAt } from '../world/world.ts';
+
+const T = 16;
+const STEP_MS = 190;
+const VISITOR: Look = { hair: 1, coat: 2, legs: 0 };
+
+interface Hooks {
+  onThing(thing: Thing): void;
+  onArrive(map: WorldMap): void;
+  /** The evidence mark to float over an entry, or null once it has been read. */
+  markFor(entryId: string): Grade | null;
+  reducedMotion: boolean;
+}
+
+/** Walking about, seen from above. One square at a time, like the Game Boy games it borrows from. */
+export class TopDown {
+  map: WorldMap;
+  x: number;
+  y: number;
+  facing: Facing;
+  /** Looks at a fixed square instead of following the player, for the title screen. */
+  lookAt: [number, number] | null = null;
+  /** Room kept free above the map, in world pixels, so the buttons never cover it. */
+  headroom = 0;
+  private readonly place: Place;
+  private readonly hooks: Hooks;
+  private progress = 1;
+  private foot: 1 | 2 = 1;
+  private fade = 0;
+  private pending: (() => void) | null = null;
+  private clock = 0;
+  /** True when the player stands in the lower half of the view, so speech can go above. */
+  low = false;
+  private readonly sprites = new Map<string, HTMLCanvasElement>();
+  private readonly turned = new Map<Thing, Facing>();
+
+  constructor(place: Place, hooks: Hooks, at?: { map: string; x: number; y: number; facing: Facing }) {
+    this.place = place;
+    this.hooks = hooks;
+    const from = at ?? place.start;
+    const map = place.maps.find((m) => m.id === from.map);
+    // A saved position may be stale after the map has been edited.
+    const ok = map && !isSolid(map, from.x, from.y);
+    const s = ok ? from : place.start;
+    this.map = place.maps.find((m) => m.id === s.map)!;
+    this.x = s.x;
+    this.y = s.y;
+    this.facing = s.facing;
+  }
+
+  get busy() { return this.progress < 1 || this.pending !== null || this.fade > 0; }
+
+  update(dt: number, held: Facing | null) {
+    this.clock += dt;
+    if (this.pending) {
+      this.fade = Math.min(1, this.fade + dt / 180);
+      if (this.fade === 1) { this.pending(); this.pending = null; }
+      return;
+    }
+    if (this.fade > 0) { this.fade = Math.max(0, this.fade - dt / 180); return; }
+    if (this.progress < 1) {
+      this.progress = Math.min(1, this.progress + dt / STEP_MS);
+      if (this.progress < 1) return;
+      const thing = thingAt(this.map, this.x, this.y);
+      if (thing?.kind === 'door') {
+        this.pending = () => {
+          const a = arrival(this.place.maps, thing);
+          Object.assign(this, { map: a.map, x: a.x, y: a.y, facing: a.facing });
+          this.hooks.onArrive(a.map);
+        };
+        return;
+      }
+    }
+    if (!held) return;
+    this.facing = held;
+    const [dx, dy] = STEP[held];
+    if (isSolid(this.map, this.x + dx, this.y + dy)) return;
+    this.x += dx;
+    this.y += dy;
+    this.progress = 0;
+    this.foot = this.foot === 1 ? 2 : 1;
+  }
+
+  /** What the player is facing, if it is something to look at. */
+  ahead(): Thing | undefined {
+    const [dx, dy] = STEP[this.facing];
+    const thing = thingAt(this.map, this.x + dx, this.y + dy);
+    return thing?.kind === 'door' ? undefined : thing;
+  }
+
+  act() {
+    if (this.busy) return;
+    const thing = this.ahead();
+    if (!thing) return;
+    if (thing.kind === 'person') this.turned.set(thing, ({ up: 'down', down: 'up', left: 'right', right: 'left' } as const)[this.facing]);
+    this.hooks.onThing(thing);
+  }
+
+  private sprite(key: string, make: () => { toCanvas(p: Place['palette']): HTMLCanvasElement }) {
+    let c = this.sprites.get(key);
+    if (!c) this.sprites.set(key, (c = make().toCanvas(this.place.palette)));
+    return c;
+  }
+  private person(name: string, look: Look, facing: Facing, frame: 0 | 1 | 2) {
+    return this.sprite(`${name}/${facing}/${frame}`, () => person(look, facing, frame));
+  }
+
+  draw(ctx: CanvasRenderingContext2D, w: number, h: number) {
+    const [dx, dy] = STEP[this.facing];
+    const px = (this.x - dx * (1 - this.progress)) * T;
+    const py = (this.y - dy * (1 - this.progress)) * T;
+    const mw = this.map.rows[0].length * T;
+    const mh = this.map.rows.length * T;
+    const follow = (p: number, view: number, size: number, room = 0) =>
+      Math.round(size + room <= view ? (size - room - view) / 2 : Math.max(-room, Math.min(size - view, p + T / 2 - view / 2)));
+    const cx = follow(this.lookAt ? this.lookAt[0] * T : px, w, mw);
+    const cy = this.lookAt ? this.lookAt[1] * T : follow(py, h, mh, this.headroom);
+
+    this.low = py - cy > h * 0.5;
+
+    ctx.fillStyle = this.place.palette[0];
+    ctx.fillRect(0, 0, w, h);
+    const floats: [HTMLCanvasElement, number, number][] = [];
+    for (let y = Math.max(0, Math.floor(cy / T)); y <= Math.min(this.map.rows.length - 1, (cy + h) / T); y++) {
+      for (let x = Math.max(0, Math.floor(cx / T)); x <= Math.min(this.map.rows[0].length - 1, (cx + w) / T); x++) {
+        const tile = tileAt(this.map, x, y);
+        ctx.drawImage(this.sprite(tile, () => TILES[tile].draw()), x * T - cx, y * T - cy);
+        const thing = thingAt(this.map, x, y);
+        if (thing?.kind === 'person') ctx.drawImage(this.person(thing.name, thing.look, this.turned.get(thing) ?? thing.facing, 0), x * T - cx, y * T - cy - 3);
+        const grade = thing?.kind === 'entry' ? this.hooks.markFor(thing.id) : null;
+        if (grade) floats.push([this.sprite(`mark/${grade}`, () => gradeMark(grade)), x, y]);
+      }
+    }
+    const frame = this.progress < 1 && this.progress > 0.2 && this.progress < 0.8 ? this.foot : 0;
+    ctx.drawImage(this.person('visitor', VISITOR, this.facing, frame), Math.round(px - cx), Math.round(py - cy) - 3);
+    for (const [img, x, y] of floats) {
+      const bob = this.hooks.reducedMotion ? 0 : Math.round(Math.sin(this.clock / 420 + x));
+      const fx = x * T - cx + (T - MARK_SIZE) / 2 - 0.5;
+      const fy = Math.max(3, y * T - cy - MARK_SIZE - 2 + bob);
+      ctx.fillStyle = this.place.palette[0];
+      ctx.fillRect(Math.round(fx) - 3, fy - 3, MARK_SIZE + 6, MARK_SIZE + 6);
+      ctx.fillStyle = this.place.palette[3];
+      ctx.fillRect(Math.round(fx) - 2, fy - 2, MARK_SIZE + 4, MARK_SIZE + 4);
+      ctx.drawImage(img, Math.round(fx), fy);
+    }
+    if (this.fade > 0) {
+      ctx.globalAlpha = this.fade;
+      ctx.fillStyle = this.place.palette[0];
+      ctx.fillRect(0, 0, w, h);
+      ctx.globalAlpha = 1;
+    }
+  }
+}

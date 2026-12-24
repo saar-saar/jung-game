@@ -1,0 +1,30 @@
+import { GRADES } from '../art/marks.ts';
+import type { Palette } from '../art/pixels.ts';
+import { sources } from '../content.ts';
+import type { Grade } from '../content-types.ts';
+import { h, openSheet } from './dom.ts';
+import { checkedLine, markImage, sourceLine } from './reader.ts';
+
+export function openAbout(palette: Palette, startOver: () => void, onClose: () => void) {
+  const again = h('button', { type: 'button', onclick: () => {
+    if (again.dataset.sure) return startOver();
+    again.dataset.sure = 'yes';
+    again.textContent = 'Erase my notebook and start over';
+  } }, 'Start over');
+  openSheet('About and sources', 'about', () => [
+    h('h2', null, 'About and sources'),
+    h('p', null, 'You are a visitor. There is nothing to win, no order to follow, and no harm in missing things.'),
+    h('p', null, 'Walk with the arrow keys or WASD. Space or Enter looks at whatever you’re facing. N opens your notebook.'),
+    h('h3', null, 'What the marks mean'),
+    h('ul', { class: 'legend' }, (Object.keys(GRADES) as Grade[]).map((g) => h('li', null, markImage(g, palette), h('span', null, h('b', null, `${GRADES[g].name}. `), GRADES[g].meaning)))),
+    h('p', null, 'A mark floats over anything you haven’t read yet.'),
+    h('h3', null, 'What is made up'),
+    h('p', null, 'The building is not a floor plan of the real Burghölzli. The porter, the nurse, the gardener and everyone else you can talk to are invented, and they never tell you facts. Real people don’t speak in this game. You read what they wrote, or what others wrote about them.'),
+    h('p', null, 'Jung wrote about patients in the language of his time. Quotations keep that language.'),
+    h('p', null, 'None of this is medical advice. If something here stirs up more than you want to carry alone, talk to someone you trust or to a doctor.'),
+    h('h3', null, 'Sources so far'),
+    h('ul', { class: 'sources' }, Object.values(sources).sort((a, b) => a.author.localeCompare(b.author) || a.year - b.year).map((s) => h('li', null, sourceLine(s), checkedLine(s)))),
+    h('p', null, 'Seeweg has no connection with the Jung family, the Foundation of the Works of C.G. Jung or any institute. Jung’s writings are quoted briefly, for comment. The older texts linked here are in the public domain in the United States but may still be protected where you live.'),
+    h('div', { class: 'actions' }, again),
+  ], onClose);
+}

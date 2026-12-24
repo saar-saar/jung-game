@@ -1,0 +1,197 @@
+[
+  {
+    "id": "bleuler",
+    "title": "The director’s door",
+    "grade": "documented",
+    "body": [
+      { "text": "Eugen Bleuler ran the Burghölzli as professor of psychiatry from 1898 until he retired in 1927. Before that he had spent more than twelve years at the Rheinau asylum, living alongside its long-term patients.", "cites": [{ "s": "maatz2015", "at": "Introduction" }] },
+      { "text": "He introduced the term schizophrenia. One of the symptoms he counted as basic to it he called autism, by which he meant getting so lost in private ideas and feelings that the outer world no longer sets the terms.", "cites": [{ "s": "maatz2015", "at": "Introduction and section on Bleuler’s concept" }] },
+      { "text": "He also let Freud in. Three psychiatrists writing from today’s Zurich hospital call him “the only influential contemporary academic psychiatrist” who both joined the argument about psychoanalysis and put it to use on the wards, while staying cautious about it.", "cites": [{ "s": "maatz2015", "at": "Bleuler’s intellectual background" }] },
+      { "text": "Jung wrote in 1906 that his own ideas had matured “in almost daily intercourse with my venerable chief, Professor Bleuler”.", "cites": [{ "s": "pdp1909", "at": "Author’s preface, p. xix" }] }
+    ],
+    "question": "Jung is the name most people remember from this corridor. Whose thinking do you carry around without remembering where you got it?",
+    "further": [
+      { "s": "maatz2015", "note": "Seven pages, free, and clear about where Bleuler and his rival Kraepelin parted ways." }
+    ]
+  },
+  {
+    "id": "garden",
+    "title": "Beans, in rows",
+    "grade": "documented",
+    "body": [
+      { "text": "If a patient’s strange ideas can be understood, Bleuler reasoned, the patient can also be reached. His son Manfred, a psychiatrist himself, described the treatment that followed as having two pillars: talking with each person, and doing things together, work and leisure both, in groups.", "cites": [{ "s": "maatz2015", "at": "section on Bleuler’s concept, summarising Manfred Bleuler (1979)" }] },
+      { "text": "At Rheinau he gave as much time to this as he could. Here at the Burghölzli he suffered from having too little time for it.", "cites": [{ "s": "maatz2015", "at": "section on Bleuler’s concept" }] }
+    ],
+    "question": "What passes between two people who work next to each other and say nothing about it?",
+    "further": [
+      { "s": "maatz2015", "note": "The passage on therapy is short. It is the part of Bleuler that rarely gets quoted." }
+    ]
+  },
+  {
+    "id": "ledger",
+    "title": "1325 admissions",
+    "grade": "account",
+    "body": [
+      { "text": "In a lecture first printed in 1908, Jung counted the patients the Burghölzli had taken in over four years: 1325, about 331 a year. Three per cent had epileptic disorders, seventeen per cent progressive paralysis or senile dementia, six per cent manic-depressive illness. Fourteen per cent were cases of poisoning, nearly all of it by alcohol.", "cites": [{ "s": "cp1920", "at": "ch. XIII, pp. 316–317; date of first edition in n. 194" }] },
+      { "text": "He was counting to make a point. Psychiatry was looking for madness in slices of brain, and in most of these patients the brain showed little or nothing. It behaved, he said, “like a man who thinks he can unriddle the meaning and importance of a building by a mineralogical investigation of its stones”.", "cites": [{ "s": "cp1920", "at": "ch. XIII, pp. 316–317" }] }
+    ],
+    "since": { "text": "The quarrel has outlived everyone in this ledger. Bleuler, who ran the building, would not have picked a side: his modern readers describe him as holding brain, mind and social circumstance to be equally important.", "cites": [{ "s": "maatz2015", "at": "Introduction" }] },
+    "question": "Suppose they had found something in the slices. Which question about the person would that have answered, and which would still be open?",
+    "further": [
+      { "s": "cp1920", "note": "Chapter XIII, The Content of the Psychoses. Written for a general audience and still readable in one sitting." }
+    ]
+  },
+  {
+    "id": "wordlist",
+    "title": "A list and a stopwatch",
+    "grade": "documented",
+    "action": "test",
+    "body": [
+      { "text": "On the desk lie a hundred printed words and a stopwatch that counts in fifths of a second. Head. Green. Water. To sing. Dead. The person across the table is told: “Answer as quickly as possible with the first word that occurs to your mind.”", "cites": [{ "s": "cp1920", "at": "ch. II, lecture I, pp. 94–95" }, { "s": "swa1919", "at": "ch. V, pp. 228–229" }] },
+      { "text": "The words look random and are not. Jung says the list took years of experience to make, and that it was arranged to “strike easily almost all complexes which occur in practice”. He chose the words for German speakers and thought an English list would have to be considerably changed.", "cites": [{ "s": "cp1920", "at": "ch. II, lecture I, p. 95 and n. 126" }] },
+      { "text": "The work began with a different list, 156 words that Bleuler drew up for trying out on patients. Then it turned out nobody knew how ordinary people answered. So Jung and his colleague Franz Riklin went and asked them.", "cites": [{ "s": "swa1919", "at": "ch. II, p. 8" }] }
+    ],
+    "question": "The instruction sounds easy. Jung noticed that people did not find it so. Why might that be?",
+    "further": [
+      { "s": "am1910", "note": "Three lectures given at Clark University in 1909. The first explains the whole method, with diagrams." },
+      { "s": "cp1920", "note": "Chapter II has the same lectures in another translation, with the complete list of words." }
+    ]
+  },
+  {
+    "id": "cabinet",
+    "title": "4144 answers",
+    "grade": "documented",
+    "body": [
+      { "text": "The drawers hold timings. Twenty-six people without any illness, 4144 answers between them, average delay 1.8 seconds. Franz Riklin measured about half. Jung checked the two of them against each other and found they differed by less than a fifth of a second.", "cites": [{ "s": "swa1919", "at": "ch. V, pp. 229–231" }] },
+      { "text": "In America this became Jung’s test. A historian who went back to the original papers disagrees: Catriel Fierro argues that it was not his creation alone, but grew out of a shared research programme at this clinic that never settled into one fixed version.", "cites": [{ "s": "fierro2022", "at": "abstract" }] }
+    ],
+    "question": "Which of the ideas you know by one person’s name would look different with the whole corridor in the picture?",
+    "further": [
+      { "s": "swa1919", "note": "The collected studies by Jung, Riklin, Wehrlin, Binswanger and others, with Bleuler’s introduction. Heavy going, and the raw material is all there." },
+      { "s": "fierro2022", "note": "How the test crossed the Atlantic and lost its co-authors on the way." }
+    ]
+  },
+  {
+    "id": "complex",
+    "title": "Written on the blackboard",
+    "grade": "idea",
+    "body": [
+      { "text": "Some words make people hesitate. The obvious guess is that they are thinking harder. Jung thought not, since clever and fluent people did it too: “The explanation lies rather in the emotions.”", "cites": [{ "s": "cp1920", "at": "ch. II, lecture I, p. 99" }] },
+      { "text": "The delays were not scattered about. They came where the words “strike against emotionally accentuated complexes”. In these lectures a complex behaves like a bruise. Touch it with a word and the answer comes late, or comes out odd, or can’t be repeated correctly afterwards.", "cites": [{ "s": "cp1920", "at": "ch. II, lecture I, pp. 99–113" }] },
+      { "text": "He exempted nobody. “Every human mind contains much that is unacknowledged and hence unconscious as such; and no one can boast that he stands completely above his complexes.”", "cites": [{ "s": "cp1920", "at": "ch. II, lecture I, p. 113" }] }
+    ],
+    "since": { "text": "A French-language study repeated the original experiment with healthy volunteers and again found that slow answers and complex-laden answers went closely together (r = 0.93). That supports the pattern. It does not prove that something called a complex is sitting behind it. Two studies by researchers working in Jung’s tradition have since put the test together with brain recording. He himself attached less and less importance to the method as his thinking changed.", "cites": [{ "s": "guibert2018", "at": "abstract" }, { "s": "petchkovsky2019", "at": "abstract" }, { "s": "bennet1973", "at": "text of the review" }] },
+    "question": "Which word would you rather not be asked about quickly?",
+    "further": [
+      { "s": "cp1920", "note": "Chapter II, first lecture. The last pages are where the experiment turns into a view of human beings." },
+      { "s": "guibert2018", "note": "The modern replication. In French." }
+    ]
+  },
+  {
+    "id": "theft",
+    "title": "Seventy francs",
+    "grade": "account",
+    "body": [
+      { "text": "On 6 February 1908 the supervisor told Jung that a nurse had been robbed of seventy francs, taken from a cupboard in a shared room. Three colleagues had been best placed to do it. Jung sat each of them down for a word test and hid the crime in it: key, fur, banknote, dark reddish, and the name of the shop on a receipt in the stolen purse.", "cites": [{ "s": "cp1920", "at": "ch. II, lecture I, pp. 106–108" }] },
+      { "text": "He already suspected the head nurse. Her pulse ran at 120 and he thought her expression “impudent”. Then he did the arithmetic. On the dangerous words her median answer slowed by two units of a fifth of a second. Her friend’s slowed by six. “You will see that I was wrong in my surmise and that the test proved my error.”", "cites": [{ "s": "cp1920", "at": "ch. II, lecture I, pp. 108–110" }] },
+      { "text": "By his account the friend confessed that same evening.", "cites": [{ "s": "cp1920", "at": "ch. II, lecture I, p. 113" }] }
+    ],
+    "since": { "text": "One success, reported by the man who ran the test. Jung hoped it could be made rapid and sure. Reviewing the collected papers in 1973, E. A. Bennet noted that Jung also shared a contemporary’s doubts about using the method in legal proceedings.", "cites": [{ "s": "cp1920", "at": "ch. II, lecture I, p. 113" }, { "s": "bennet1973", "at": "text of the review" }] },
+    "question": "He was sure about the wrong person until he counted. When did counting last change your mind about someone?",
+    "further": [
+      { "s": "cp1920", "note": "Pages 106 to 113 read like a detective story with tables." }
+    ]
+  },
+  {
+    "id": "shoemaker",
+    "title": "Thirty-five years",
+    "grade": "account",
+    "body": [
+      { "text": "A woman lay here for thirty-five years. She did not speak or respond. Her hands kept up a small rubbing motion, long enough to grow thick calluses, with thumb and forefinger held as if sewing.", "cites": [{ "s": "cp1920", "at": "ch. XIII, p. 329" }] },
+      { "text": "After she died Jung asked who she had been. Nobody could tell him. One attendant remembered that the movement used to be larger, and that people had said she was sewing shoes. At the funeral he asked her brother, a man of seventy, what had made her ill. A love affair that came to nothing, said the brother. The man had been a shoemaker.", "cites": [{ "s": "cp1920", "at": "ch. XIII, p. 329" }] },
+      { "text": "“Unless you see here some strange play of accident, you must agree that the patient had kept the memory-picture of her lover unaltered in her heart for thirty-five years.”", "cites": [{ "s": "cp1920", "at": "ch. XIII, p. 329" }] },
+      { "text": "Jung pieced this together once she was dead. In his telling, no one had her own word for it.", "cites": [{ "s": "cp1920", "at": "ch. XIII, p. 329" }] }
+    ],
+    "question": "What do your hands do when you aren’t watching them?",
+    "further": [
+      { "s": "cp1920", "note": "Chapter XIII. The case takes up less than a page." }
+    ]
+  },
+  {
+    "id": "proprietress",
+    "title": "The proprietress of the Burghölzli",
+    "grade": "account",
+    "body": [
+      { "text": "She was a dressmaker, born poor in 1845, admitted in 1887. By 1892 she was calling herself Queen of the Orphans and “Proprietress of the Burghölzli Asylum”. Doctors showed her to hundreds of students as the standard example of meaningless delusion.", "cites": [{ "s": "cp1920", "at": "ch. XIII, pp. 331–332" }] },
+      { "text": "Jung listened to her one sentence at a time. She was Socrates, because he too was falsely accused and died in prison among strangers. She was Switzerland, because Switzerland is free. She was the master-key, because it opens every door in the building and by rights she should have had it long ago.", "cites": [{ "s": "cp1920", "at": "ch. XIII, pp. 332–333" }] },
+      { "text": "“What the patient says is not at all meaningless; it is full of significance”, he told his audience.", "cites": [{ "s": "cp1920", "at": "ch. XIII, p. 332" }] },
+      { "text": "His earlier book quotes from the hospital notes on what is evidently the same woman. In 1894, they say, she asked to be discharged at every visit, “in a stereotyped and totally unemotional manner”.", "cites": [{ "s": "pdp1909", "at": "ch. V, p. 100" }] }
+    ],
+    "question": "What have you heard someone say so often that you stopped hearing it as a request?",
+    "further": [
+      { "s": "pdp1909", "note": "The final chapter goes through her sentences at length, with her associations to each." },
+      { "s": "cp1920", "note": "Chapter XIII gives the shorter version, meant for the public." }
+    ]
+  },
+  {
+    "id": "seances",
+    "title": "The séance notebook",
+    "grade": "documented",
+    "body": [
+      { "text": "Jung’s medical thesis, published in 1902, is about a medium. In 1899 and 1900 he had sat in on the séances of a girl of fifteen and a half, and filled in his diary after each one.", "cites": [{ "s": "cp1920", "at": "ch. I, p. 16 and n. 1" }] },
+      { "text": "In trance she spoke as dead relatives. She used a literary German, with an ease that was “quite contrary to her usual uncertain and embarrassed manner in the waking state”. In time it faded, and Jung records everything from trance to “conscious lying”.", "cites": [{ "s": "cp1920", "at": "ch. I, pp. 18 and 83" }] },
+      { "text": "He did not conclude that spirits had spoken, nor simply that she had cheated. Perhaps, he wrote, such second selves are “character-formations for the future personality, or their attempts to burst forth”.", "cites": [{ "s": "cp1920", "at": "ch. I, p. 84" }] },
+      { "text": "He calls her S. W. and tells his readers that he was “acquainted with the family”. She was his cousin, Helene Preiswerk. Sonu Shamdasani, working from unpublished papers, also separates what Jung made of the séances while they were going on from the more sceptical version he wrote up afterwards.", "cites": [{ "s": "cp1920", "at": "ch. I, p. 18" }, { "s": "shamdasani2015", "at": "abstract" }] }
+    ],
+    "question": "He changed her name and kept quiet about his own place in the room. What would you have wanted the footnote to say?",
+    "further": [
+      { "s": "cp1920", "note": "Chapter I is the thesis itself." },
+      { "s": "shamdasani2015", "note": "The séances reconstructed from unpublished material, and how Jung kept returning to them for the rest of his life." }
+    ]
+  },
+  {
+    "id": "preface",
+    "title": "A preface, July 1906",
+    "grade": "documented",
+    "body": [
+      { "text": "Freud was not yet respectable when Jung sat down to thank him in print. He had started out with all the usual objections, he says, and then decided that only someone who had tried the method was entitled to refute it. Anyone else was like the men who would not look through Galileo’s telescope.", "cites": [{ "s": "pdp1909", "at": "Author’s preface, p. xix" }] },
+      { "text": "Then he marks his distance. “Fairness to Freud does not signify, as many fear, a conditionless submission to a dogma”. He would not trace everything to sexual trauma in childhood, nor grant sexuality the universal role that Freud gave it.", "cites": [{ "s": "pdp1909", "at": "Author’s preface, p. xx" }] }
+    ],
+    "question": "What do you admire with a reservation you have never said out loud?",
+    "further": [
+      { "s": "pdp1909", "note": "The preface is two pages long. Worth reading before any account of how the friendship ended." }
+    ]
+  },
+  {
+    "id": "spielrein",
+    "title": "Dr. Spielrein, in the bound volumes",
+    "grade": "disputed",
+    "body": [
+      { "text": "In 1904 Sabina Spielrein was a patient in this hospital and Jung was treating her. She recovered, studied medicine and became an analyst. Her thesis, published in 1911, examined a woman who was a patient here in turn. The next year came the paper she is best known for, on destruction as a cause of coming into being, which Freud mentioned in 1920 in connection with his death instinct.", "cites": [{ "s": "skea2006", "at": "abstract" }] },
+      { "text": "Popular accounts give her a long, passionate affair with Jung. John Launer went through the surviving documents and found little evidence for that, or for the claim that she was Jung’s first analytic patient. Brian Skea, writing nine years earlier, does call her his first psychoanalytic case. What is not in dispute is how it began: he was her doctor.", "cites": [{ "s": "launer2015", "at": "abstract" }, { "s": "skea2006", "at": "abstract" }] },
+      { "text": "A letter from September 1905 shows Jung describing her illness to Freud before the two men were known to have been in touch. He gave it to her mother, who wanted her daughter away from him because she had fallen in love with him. It never reached Freud.", "cites": [{ "s": "minder2001", "at": "abstract" }] },
+      { "text": "In his 1912 book Jung cites her often, and states that she had reached her symbols “through independent experimental work, in no way connected with my work”. About the destruction paper, which he had edited and promised to acknowledge, he said nothing.", "cites": [{ "s": "pu1916", "at": "n. 159, p. 503" }, { "s": "skea2006", "at": "abstract" }] }
+    ],
+    "question": "Most people meet her as someone Jung and Freud knew. What would you ask her that has nothing to do with either of them?",
+    "further": [
+      { "s": "launer2015", "note": "Starts from the documents and lists which popular claims they fail to support." },
+      { "s": "skea2006", "note": "Takes her two early papers seriously as theory." }
+    ]
+  },
+  {
+    "id": "sun",
+    "title": "The sun has a tail",
+    "grade": "disputed",
+    "body": [
+      { "text": "A patient saw an upright tail on the sun, like a phallus. When he moved his head it swayed, and that was where the wind came from. Jung then read an ancient text, the so-called Mithras liturgy, in which a tube hangs from the sun and makes the wind. The two, he wrote, coincide “astonishingly”.", "cites": [{ "s": "pu1916", "at": "pp. 108–109" }] },
+      { "text": "In this book he says plainly who found the case: “Honegger discovered the following hallucination”. That is Johann Honegger, his student, who had lectured on the patient in 1910. A note adds: “His researches are in my possession and their publication is in preparation.”", "cites": [{ "s": "pu1916", "at": "p. 108; nn. 271–272, p. 511" }, { "s": "huggins2021", "at": "abstract" }] },
+      { "text": "The case became a foundation stone for the collective unconscious, the idea that some images do not come from a person’s own life. His biographer Deirdre Bair and the critic Richard Noll have held that he took his idea from Honegger. Sonu Shamdasani rejects this and traces it to a much older philosophical tradition. That summary comes from a reviewer who sides with Shamdasani.", "cites": [{ "s": "huggins2021", "at": "abstract" }, { "s": "walker2005", "at": "text of the review" }] }
+    ],
+    "since": { "text": "The patient, Emil Schwyzer, now has a history of his own, written largely from archives that had not been discussed before. As for the theory, John Merchant went back over the examples Jung offered and concluded that it is hard to show archetypes at work independently of someone’s personal emotional experience.", "cites": [{ "s": "huggins2021", "at": "abstract" }, { "s": "merchant2009", "at": "abstract" }] },
+    "question": "Two strangers describe the same picture. What would you need to know before you called it more than a coincidence?",
+    "further": [
+      { "s": "pu1916", "note": "Part I, chapter IV. See for yourself how the comparison is made." },
+      { "s": "huggins2021", "note": "The archival history of the patient and of what Jung and Honegger made of him." }
+    ]
+  }
+]
