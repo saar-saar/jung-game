@@ -29,7 +29,7 @@ Gelezen op 24 december 2026 in de uitgave van William Collins (2019), pp. 256–
 
 Drie dingen vallen op als je het boek naast andere bronnen legt:
 
-- **Rond of vierkant.** In de droom is de zaal rond, en hij zegt dat die precies klopte met de echte (p. 259). Havell beschrijft een vierkant gebouw, met een galerij met vier hoeken.
+- **Rond of vierkant.** In de droom is de zaal rond, en hij zegt dat die precies klopte met de echte (p. 259). Havell beschrijft een vierkant gebouw, met een galerij met vier hoeken. Raffaelli zegt het ronduit: Jung vergist zich (p. 52, noot 14).
 - **Uria de generaal.** Jung noemt hem Davids generaal. In de Bijbel is hij een van Davids helden (1 Kronieken 11:41); het leger staat onder Joab (2 Samuel 8:16).
 - **De twee psychiaters.** In de droom begrijpen twee psychiaters niets van de vader, en een van hen lacht (p. 258). Over zijn jeugd vertelt Jung dat zijn vader zich niet kon verweren tegen het materialisme van de psychiaters (p. 117). Jung legt dat verband hier niet, dus op de pagina staan die twee dingen naast elkaar, zonder conclusie.
 
@@ -42,7 +42,7 @@ MDR is *Memories, Dreams, Reflections*, met de bladzijden van de uitgave uit 201
 | 1 | De Bijbel in vissenhuid, en drie toehoorders die het niet kunnen volgen | Jungs verhaal | MDR pp. 257–259 | tekst |
 | 2 | De vader: dominee, kenner van het Arabisch. De ruzies van 1892–94, en die ene keer dat Jung hem hoorde bidden | Jungs verhaal | MDR pp. 114–118; Saban 2019, pp. 24 en 93; Burniston 2024, p. 3 | tekst |
 | 3 | Hij komt terug: eerdere dromen over de vader, vanaf 1896 | Jungs verhaal | Shamdasani 2015, p. 3; Olson 2020 | tekst; samenvatting |
-| 4 | Een zaal die hij gezien had. Rond of vierkant? | Vastgelegd | Havell, *A Handbook to Agra and the Taj*, over de Dîwan-i-Khâs; MDR pp. 259–260; Sengupta 2025 (reis naar India, 1937–38) | tekst; tekst; samenvatting |
+| 4 | Een zaal die hij gezien had. Rond of vierkant? | Vastgelegd | Havell, *A Handbook to Agra and the Taj*, over de Dîwan-i-Khâs; Raffaelli 2009, pp. 50–53; MDR pp. 259–260; Sengupta 2025 (reis naar India, 1937–38) | tekst; tekst; tekst; samenvatting |
 | 5 | Een millimeter | Jungs verhaal | MDR p. 259 | tekst |
 | 6 | Kussen 1: Jungs uitleg. Hij had moeten buigen, en hij wilde geen stomme vis zijn | Jungs idee | MDR p. 260; voor hoe het verder ging: Tanaka 2008, pp. 243–244 | tekst |
 | 7 | Kussen 2: voor een gelovige moslim is weigeren onbegrijpelijk; de vader heeft zijn geloof misschien terug | Omstreden | Burniston 2024, pp. 2–3 | tekst |
@@ -50,11 +50,13 @@ MDR is *Memories, Dreams, Reflections*, met de bladzijden van de uitgave uit 201
 | 9 | Kussen 4: *Answer to Job*. Geen eeuwige waarheid, zegt hij, maar de stem van één mens | Jungs idee | MDR pp. 256–257; Miranda 2019, p. 114; Burniston 2024, p. 4; gesprek met Paul Bishop, 2022 | tekst |
 | 10 | Uria | Jungs verhaal | MDR pp. 259–260; 2 Samuel 8:16 en 11 en 1 Kronieken 11:41 (King James) | tekst |
 
+Pagina 4 krijgt er een alinea bij over een moskee in Caïro. Barbara Hannah, die Jung goed kende, schrijft dat hij in 1933 vertelde hoe diep die in 1926 indruk op hem had gemaakt: een zuiver vierkant met zuilengangen en water in het midden. Volgens Raffaelli staat die indruk niet in de memoires (p. 53). Hij denkt aan de moskee van Ibn Toeloen, want die noemt Jung in *Psychology and Alchemy* (pp. 54 en 61). Dat is een redelijk vermoeden, geen vaststaand feit. Hannahs boek kennen we alleen via hem.
+
 Vier kussens, omdat Akbars raadgevers op de galerij zaten. Bij Havell op de vier hoeken, in de droom langs de muur.
 
 ## Wat we niet weten
 
-**Wanneer hij dit droomde.** Het boek noemt geen jaar. Wel een volgorde: hij had de zaal in India gezien (1937–38), en *Answer to Job* moest nog komen (voorjaar 1951, Miranda p. 114). Daar passen Burniston (1948), Tanaka (eind jaren veertig of begin jaren vijftig) en Olson (vóór juli 1945) alle drie in. Sartorius’ jaartal, 1920 in Tunis, valt af. Zijn uitleg leunt voor een deel daarop, dus die nemen we alleen over waar ze er los van staat.
+**Wanneer hij dit droomde.** Het boek noemt geen jaar. Wel een volgorde: hij had de zaal in India gezien (1937–38), en *Answer to Job* moest nog komen (voorjaar 1951, Miranda p. 114). Daar passen Burniston (1948), Tanaka (eind jaren veertig of begin jaren vijftig) en Olson (vóór juli 1945) alle drie in. Sartorius’ jaartal, 1920 in Tunis, valt af. Misschien haalt hij twee dromen door elkaar: in zijn laatste nacht in Tunesië droomde Jung van een Arabische stad met een vierkante burcht in het midden, “een volmaakte mandala” (Raffaelli p. 51, uit de memoires). Dat is ons vermoeden; het komt niet op een pagina. Zijn uitleg leunt voor een deel daarop, dus die nemen we alleen over waar ze er los van staat.
 
 Dit wordt een regel “What we don’t know” op pagina 5, bijvoorbeeld: *in which year he dreamt it. The memoir gives none, and those who have written about it give three different answers.*
 
@@ -77,9 +79,11 @@ Dit kan nog beter, maar is niet nodig om te bouwen:
 4. Olson 2020, *Images of the Dead in Grief Dreams*, pp. 44–51: waarom zij de droom eerder dateert.
 5. MDR p. 120, over de eerste dromen na de dood van de vader, voor pagina 3.
 
-Vrij te lezen, maar de sites weigeren programma’s: Raffaelli 2009, *Jung, mandala e arquitetura Islâmica*, Psicologia USP 20 (www.scielo.br), Nouriani 2026 (www.tandfonline.com), York en Salura 2026 (link.springer.com), Gaillard 2002 (shs.cairn.info).
+Vrij te lezen, maar de sites weigeren programma’s: Nouriani 2026 (www.tandfonline.com), York en Salura 2026 (link.springer.com), Gaillard 2002 (shs.cairn.info).
 
 Het onderwerp van het proefschrift van de vader verschilt: de Arabische versie van het Hooglied (MDR p. 115), of de Karaïeten (Burniston, p. 3). Het kan allebei waar zijn. De catalogus van Göttingen zou het zeggen; die is nog niet geraadpleegd.
+
+Raffaelli 2009 is op 24 december 2026 helemaal gelezen: *Jung, mandala e arquitetura islâmica*, Psicologia USP 20(1), pp. 47–66, https://doi.org/10.1590/S0103-65642009000100004, in het Portugees. Over het gebouw steunt hij op handboeken over architectuur. Over de droom zelf zegt hij weinig: de vader, de buiging en Uria noemt hij niet. Foutloos is hij ook niet: hij laat *Mysterium Coniunctionis* postuum verschijnen, in 1968 (p. 63, noot 52), maar het kwam uit in 1955–56 (Main 2020). Jaartallen nemen we dus niet alleen van hem over.
 
 De transcripten staan op cross.center, in het archief van *Psychology & The Cross*.
 
