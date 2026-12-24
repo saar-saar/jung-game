@@ -81,7 +81,7 @@ Of the 80 entries, two rest on abstracts alone: Emma Jung’s desk, and in the d
 | Source | Used in | What to look for |
 |---|---|---|
 | Giegerich 2020 | A millimetre, Pretending, or unable? | Whether he says that Jung was faking. We have that from Burniston, and only the publisher’s summary of the chapter itself. |
-| Burniston 2026 | The other man on the floor, Pretending, or unable? | The argument about the father. We know the publisher’s summary and Nouriani’s. |
+| Burniston 2026 | The man beside him, Pretending, or unable? | The argument about the father. We know the publisher’s summary and Nouriani’s. |
 | Olson 2020 | He comes back, A millimetre | Why she puts the dream in Jung’s sixties, so before the summer of 1945 |
 | Hannah 1976 | Round or square? | The mosque in Cairo, and what Jung said about it in 1933. We have it through Raffaelli. |
 | Bair 2003, p. 354 | The forgotten fish | Jung’s remark about Islam, quoted by Burniston. To whom did he say it, and when? |

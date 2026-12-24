@@ -1474,7 +1474,7 @@
   "nouriani2026": {
     "author": "D. Steven Nouriani",
     "title": "Perspective: Where Two Seas Meet—Jung and the World of Islam",
-    "detail": "Psychological Perspectives 69 (2026), pp. 211–217. It also sums up the other articles in the issue",
+    "detail": "Psychological Perspectives 69 (2026), pp. 211–217. It also sums up the other articles in that number",
     "year": 2026,
     "url": "https://doi.org/10.1080/00332925.2026.2676539",
     "where": "Publisher’s page",
@@ -1533,16 +1533,16 @@
     "checked": "passages",
     "checkedOn": "2026-12-24"
   },
-  "rodwell1861": {
+  "quran": {
     "author": "The Quran",
     "short": "The Quran",
-    "title": "The Koran",
-    "detail": "translated by J. M. Rodwell, first published in 1861",
-    "year": 1861,
-    "url": "https://www.gutenberg.org/ebooks/2800",
+    "title": "Three English translations side by side",
+    "detail": "by Abdullah Yusuf Ali, Marmaduke Pickthall and M. H. Shakir, brought out together in 2005 as Three Translations of the Koran. We quote Pickthall",
+    "year": 2005,
+    "url": "https://www.gutenberg.org/ebooks/16955",
     "where": "Project Gutenberg",
     "access": "free",
-    "textUrl": "https://www.gutenberg.org/cache/epub/2800/pg2800.txt",
+    "textUrl": "https://www.gutenberg.org/cache/epub/16955/pg16955.txt",
     "checked": "passages",
     "checkedOn": "2026-12-24"
   },

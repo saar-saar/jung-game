@@ -38,6 +38,15 @@ Some twenty places said more than their source, or something slightly different.
 
 The pages on the shadow, the anima and the archetypes were written after that reading, from the sources opened beside them. Nobody has gone over them a second time.
 
+## Religion
+
+The Bible and the Quran are holy to many of the people who will read this. So, in our own voice:
+
+- Scripture is never a curiosity, a tale or “just a book”. We say what it says, chapter and verse, and leave the marvelling to the reader.
+- What Jung, or a critic, thinks about God or a faith is said to be his, in the same sentence where it could be mistaken for ours. That goes for titles too: a sharp phrase of someone else’s stays in quotation marks, on the page.
+- Praying and kneeling are never treated as empty, or as something that modern people have outgrown.
+- We link to a translation that doesn’t argue with the text. The Quran was first linked in Rodwell’s English of 1861. The introduction to that edition accuses the Prophet of “deliberate invention”, and the suras stand in another order, so it was replaced.
+
 ## Chance
 
 Outdoors something sometimes lies on the visitor's path (`src/strays.ts`). A coin decides whether, and lots decide what and where. The draw never looks at what has been read, and the lines never hint at a page. If either changes, the sums the game shows afterwards are untrue. The twelve things and their lines are ours. What Jung and his critics say about coincidence stands on the pages, with sources.
@@ -65,7 +74,7 @@ Read on 24 December 2026. This is our own reading, not legal advice.
 What that comes to here:
 
 - Every quotation stands in a paragraph that discusses it, in quotation marks, with author, title and place one click away.
-- None is longer than 40 words. Together they are 1692 of the 15,803 words on the pages, about one in nine. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
+- None is longer than 40 words. Together they are 1692 of the 15,836 words on the pages, about one in nine. The book quoted most is *Collected Papers on Analytical Psychology*: 336 words in 30 quotations.
 - *Psychology and Religion* (1938) and *The Integration of the Personality* (1939) are quoted from scans that libraries put on the Internet Archive. The first is marked there as in the public domain, the second carries no such mark. We treat both as protected.
 - Only published texts are quoted. The *Red Book* is quoted only by way of articles that quote it.
 
