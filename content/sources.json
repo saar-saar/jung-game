@@ -1236,6 +1236,7 @@
     "where": "Cardiff University repository",
     "access": "free",
     "textUrl": "https://orca.cardiff.ac.uk/id/eprint/78150/1/wrkgpaper-79.pdf",
+    "byHand": true,
     "checked": "passages",
     "checkedOn": "2026-12-24"
   },
@@ -1341,6 +1342,40 @@
     "where": "Historical Dictionary of Switzerland",
     "access": "free",
     "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "eaton2026": {
+    "author": "Arthur Eaton",
+    "title": "Aan de lippen van Carl Jung",
+    "detail": "De Groene Amsterdammer, no. 15, 8 April 2026. A review of Maya Schepers’s biography of Maria Moltzer. In Dutch",
+    "year": 2026,
+    "url": "https://www.groene.nl/artikel/aan-de-lippen-van-carl-jung",
+    "where": "De Groene Amsterdammer",
+    "textUrl": "https://www.groene.nl/artikel/aan-de-lippen-van-carl-jung",
+    "byHand": true,
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "schepers2018": {
+    "author": "Maya Schepers",
+    "title": "Moltzer, Maria Johanna",
+    "detail": "Digitaal Vrouwenlexicon van Nederland, 3 April 2018. In Dutch",
+    "year": 2018,
+    "url": "https://resources.huygens.knaw.nl/vrouwenlexicon/lemmata/data/Moltzer",
+    "where": "Huygens Institute",
+    "access": "free",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "schepers2025": {
+    "author": "Maya Schepers",
+    "title": "Maria Moltzer: De beginjaren van de analytische psychologie",
+    "detail": "Amsterdam: Querido, 2025. In Dutch",
+    "year": 2025,
+    "url": "https://www.querido.nl/querido/boek/maria-moltzer/",
+    "where": "Publisher’s page",
+    "access": "paid",
+    "checked": "unopened",
     "checkedOn": "2026-12-24"
   }
 }

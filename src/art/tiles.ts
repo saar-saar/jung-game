@@ -91,6 +91,8 @@ export const TILES: Record<string, Tile> = {
   Y: solid(() => grass().rect(1, 5, 14, 5, 0).rect(2, 6, 12, 3, 3).rect(3, 10, 2, 5, 0).rect(11, 10, 2, 5, 0).rect(5, 3, 6, 5, 0).rect(6, 4, 4, 3, 3).rect(6, 4, 3, 1, 1).rect(6, 6, 4, 1, 1)),
   // a board with a line on it, and years along the line
   λ: solid(() => grass().rect(2, 8, 2, 8, 0).rect(12, 8, 2, 8, 0).rect(0, 1, 16, 10, 0).rect(1, 2, 14, 8, 3).rect(2, 6, 12, 1, 0).dots('3,5 3,7 6,5 6,7 10,5 10,7 12,5 12,7', 0).rect(5, 3, 3, 1, 1).rect(9, 8, 3, 1, 1)),
+  // a plinth with nobody on it
+  ψ: solid(() => grass().rect(3, 1, 10, 3, 0).rect(4, 2, 8, 1, 3).rect(4, 4, 8, 9, 0).rect(5, 4, 6, 9, 3).rect(9, 4, 2, 9, 2).rect(5, 4, 6, 1, 1).rect(2, 12, 12, 4, 0).rect(3, 13, 10, 2, 3).rect(10, 13, 3, 2, 2)),
   // a drying rack with the same fish twice
   φ: solid(() => grass().rect(1, 2, 2, 14, 0).rect(13, 2, 2, 14, 0).rect(0, 3, 16, 1, 0).stamp(['.o.', 'oxo', 'oxo', 'oyo', 'oxo', '.o.', 'oyo', 'o.o'], { o: 0, x: 3, y: 1 }, 4, 4).stamp(['.o.', 'oxo', 'oxo', 'oyo', 'oxo', '.o.', 'oyo', 'o.o'], { o: 0, x: 3, y: 1 }, 9, 4)),
   '!': solid(() => P(2).dots('1,1 6,2 11,1 14,4 3,13 10,14', 3).dots('2,2 7,3 12,2 15,5 4,14 11,15', 1)

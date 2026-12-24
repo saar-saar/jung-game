@@ -1,7 +1,7 @@
 # Still to check
 
 ## Read only as an abstract
-Of the 65 entries, three rest on abstracts alone: Emma Jung’s desk, in Bollingen A house without a telephone, and in the dreamt house Upside down. The others below use an abstract for part of what they say, and only for what it says itself. That is not always safe. Launer’s abstract finds “little evidence” for a long affair between Jung and Spielrein; the article behind it describes an affair of five months and its aftermath.
+Of the 66 entries, three rest on abstracts alone: Emma Jung’s desk, in Bollingen A house without a telephone, and in the dreamt house Upside down. The others below use an abstract for part of what they say, and only for what it says itself. That is not always safe. Launer’s abstract finds “little evidence” for a long affair between Jung and Spielrein; the article behind it describes an affair of five months and its aftermath.
 
 ### Burghölzli
 
@@ -20,6 +20,8 @@ Of the 65 entries, three rest on abstracts alone: Emma Jung’s desk, in Bolling
 | Source | Used in | What to look for |
 |---|---|---|
 | Anthony 2017, Emma Jung 2024 | Emma Jung’s desk | Emma Jung’s practice and publications from her own papers. The animus claim comes from the publisher’s description. |
+| Schepers 2025 (in Dutch) | The walk in the garden | Which garden Van Renterghem writes about, and when; the letter of 1 August 1918 to Fanny Bowditch in its own language. Saban 2019, p. 131, says that Moltzer had been a nurse at the Burghölzli. Schepers 2018 has her at Bircher-Benner’s sanatorium in Zurich from 1905. The game follows Schepers. |
+| Shamdasani 1998, on two papers by Moltzer | A footnote on page 569, The walk in the garden | The two talks of 1916 themselves. We know them through Saban and Schepers. |
 | Schoenl and Peck 2012, Schoenl 2014, 2016; Lammers 2012; Burston 2025; Moriarty 2021 | What the letters say | What exactly is worse than assumed. Burston’s evidence. When Léon made his accusation; the abstract gives no date. |
 | Dalal 1988; Samuels 2019, 2025; Sorge 2024 (free) | Page 434 | Dalal’s passages. Whether Sorge changed anything between the lecture we cite and the printed article. |
 | Stephens 2018, Adams 2003, Roberts 2020 | The third chair | Healy’s biography itself. The diary, in the original: we paraphrase a Portuguese translation of it. |
@@ -100,6 +102,8 @@ We did not open the book itself, only the article that quotes it. The game names
 | Jung to White, 1949, and on the writing of *Answer to Job*; White’s review of 1955 | Miranda 2019, pp. 112, 114 and 121 |
 | Jung to a correspondent and to Kristine Mann, on 1944; the memoir on the doctor | Martinovic 2018, p. 92 |
 | The *Red Book*, epilogue of 1959; Jung on Wilhelm | Zhou 2025, p. 2 |
+| Albert van Renterghem on Jung and his pupils | Eaton 2026, who has it from Schepers’s biography |
+| Shamdasani on Moltzer and the intuitive type | Saban 2019, p. 133 |
 | The *Daily Mail* interview of 1955 | Myers 2017, p. 108 |
 | Toni Wolff, as told by E. A. Bennet | Huggins 2020, p. 80 |
 | *A Modern Myth* (the saucers) | Schellinger and others 2021, pp. 13–14 |
@@ -122,3 +126,5 @@ On 24 December 2026 all 118 links were tried again. 106 answered: the page itsel
 - Consensus: Walker 2005, L. Hill 2022
 - Historical Dictionary of Switzerland: Graf-Nold 2005 (the address was copied from the page)
 - Wikipedia, on Maud Oakes (too many requests at the time)
+
+Added later: De Groene Amsterdammer (Eaton 2026) turns programs away and was read in a copy made by hand. The page of the publisher Querido (Schepers 2025) wasn’t opened. The Huygens Institute (Schepers 2018) works.

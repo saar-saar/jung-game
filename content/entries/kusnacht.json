@@ -153,12 +153,45 @@
           { "s": "fordham1915", "at": "Introduction, p. 3; pp. 112–113" },
           { "s": "cp1920", "at": "ch. XI, p. 288 and note" }
         ]
+      },
+      {
+        "text": "Her own idea of it was not his. According to Sonu Shamdasani, as Mark Saban quotes him, Jung seems to have arrived at the type by “extensively reworking Moltzer’s concept”. At home in Amsterdam her name was Maria. What became of her stands in the garden.",
+        "cites": [
+          { "s": "saban2019", "at": "p. 133" },
+          { "s": "schepers2018", "at": "opening lines" }
+        ]
       }
     ],
     "question": "Whose name belongs in the footnote to your best idea?",
     "further": [
       { "s": "types1923", "note": "Page 569. In the index she has one line." },
       { "s": "fordham1915", "note": "The girl’s case, from page 113." }
+    ]
+  },
+  {
+    "id": "walk",
+    "title": "The walk in the garden",
+    "grade": "disputed",
+    "when": [1916, 1918],
+    "body": [
+      {
+        "text": "The Dutch doctor Albert van Renterghem saw it and was annoyed. It smacked of comedy, he wrote: “de wandeling in de tuin van de apostel Jung, omstuwd door zijn leerlingen, die aan de lippen hingen en geen woord wilden missen van de begenadigde”. The apostle walks, the pupils throng around him, hang on his lips and don’t want to miss a word from the blessed one. Which garden it was, the article we have this from doesn’t say.",
+        "cites": [{ "s": "eaton2026", "at": "fifth paragraph" }]
+      },
+      {
+        "text": "Maria Moltzer from Amsterdam belonged to that circle and talked back. She had been head nurse in a sanatorium in Zurich, met Jung in 1910, and took over patients of his. They presumably analysed each other. In 1916 she told the club of his followers that you can think and feel until you drop, and that only intuition gets you out. In 1918 came the break. She found that his psychology left no room for real criticism, and that he gave her too little credit. That August she wrote to a friend that she always worked alone and in the dark.",
+        "cites": [{ "s": "schepers2018", "at": "section on the intuitive type" }]
+      },
+      {
+        "text": "Maya Schepers, who wrote her biography, is her great-niece and takes her side. Arthur Eaton, who reviewed it, thinks that is too easy. The faith in his own vision that made Jung so full of himself also made him the thinker he was, and it is what drew Moltzer to him. To Eaton it is just as much a story about the dangers of admiration: a movement meant for becoming yourself starts to turn around one man.",
+        "cites": [{ "s": "eaton2026", "at": "fourth paragraph and last three paragraphs" }]
+      }
+    ],
+    "question": "Who do you agree with a little too easily?",
+    "further": [
+      { "s": "schepers2018", "note": "Her life on one page, by her biographer. In Dutch." },
+      { "s": "schepers2025", "note": "The whole biography. In Dutch. We know it only through the review." },
+      { "s": "saban2019", "note": "Pages 131 to 134, on what Moltzer and Jung may have owed each other." }
     ]
   },
   {

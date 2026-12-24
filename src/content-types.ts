@@ -17,6 +17,8 @@ export interface Source {
   access?: 'free' | 'paid';
   /** Plain text used by scripts/check-quotes.ts, or one address per page. Required before a source may be quoted. */
   textUrl?: string | string[];
+  /** The site turns programs away. The quote check never downloads this one; it needs your own copy in texts/. */
+  byHand?: true;
   checked: Checked;
   checkedOn: string;
 }

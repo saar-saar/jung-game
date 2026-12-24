@@ -23,6 +23,7 @@ const WEEK = 7 * 24 * 3600e3;
 async function readAll(id: string, urls: string | string[]) {
   const own = ['pdf', 'txt'].map((type) => new URL(`../texts/${id}.${type}`, import.meta.url)).find(existsSync);
   if (own) return asText({ bytes: readFileSync(own), type: '' });
+  if (sources[id].byHand) throw new Error('its site turns programs away');
   let text = '';
   for (const url of [urls].flat()) text += `${await read(id, url)}\n`;
   return text;
@@ -70,7 +71,7 @@ const texts = new Map(
       try {
         return [id, flat(await readAll(id, sources[id].textUrl!))];
       } catch (e) {
-        console.log(`Could not download ${id}: ${(e as Error).message}. Quotations from it fail below. Can you open it in a browser? Then save it as texts/${id}.pdf.`);
+        console.log(`Could not download ${id}: ${(e as Error).message}. Quotations from it fail below. Can you open it in a browser? Then save it as texts/${id}.pdf or .txt.`);
         return [id, ''];
       }
     }),

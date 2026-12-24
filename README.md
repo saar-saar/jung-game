@@ -26,7 +26,7 @@ Walk with the arrow keys or WASD, look with Space or Enter, open the map with M 
 | Command | What it does |
 |---|---|
 | `npm run check` | Sourcing rules, types and unit tests. Includes a search through every position in both dreams: everything can be reached and there is nowhere you can get stuck. |
-| `npm run check:quotes` | Downloads the sources and confirms every quotation word for word. Needs the network and `pdftotext`. A source that only opens for people, such as Jones 2007, you download yourself and save in `texts/` as `jones2007.pdf`; git ignores that folder. |
+| `npm run check:quotes` | Downloads the sources and confirms every quotation word for word. Needs the network and `pdftotext`. Two sources only open for people. Save them in `texts/` yourself, as `jones2007.pdf` and `eaton2026.txt`; git ignores that folder. |
 | `npm run build` then `npm run test:play` | Plays the built game in a browser (needs Playwright) and saves screenshots in `shots/`. |
 | `npm run listen` | Renders the music and every other sound to `shots/sound/`, measures how loud they are, and complains about anything silent, broken or too loud (needs Playwright). |
 
