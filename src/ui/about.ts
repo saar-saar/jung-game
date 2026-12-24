@@ -1,10 +1,10 @@
 import { GRADES } from '../art/marks.ts';
 import type { Palette } from '../art/pixels.ts';
-import { sources } from '../content.ts';
+import { life, sources } from '../content.ts';
 import type { Grade } from '../content-types.ts';
 import { keyName, keysFor, lookBelow, walkingKeys, type Settings } from '../engine/settings.ts';
 import { h, openSheet } from './dom.ts';
-import { checkedLine, markImage, sourceLine } from './reader.ts';
+import { checkedLine, cited, markImage, sourceLine } from './reader.ts';
 
 interface Hooks { startOver(): void; settings(): void }
 
@@ -27,6 +27,8 @@ export function openAbout(palette: Palette, settings: Settings, hasKeys: boolean
       h('p', null, 'Two rooms lead into a dream. On the map they are question marks until you’ve been there. There, up and down climb the ladders, and there is a button to jump (hold it to jump higher). You can’t get hurt there. The Wake up button takes you back at any moment.'),
     ]),
     h('p', null, 'Sound, larger text, less movement and other keys are under ', h('button', { type: 'button', class: 'inline', onclick: () => { close(); hooks.settings(); } }, 'Settings'), '.'),
+    h('h3', null, 'The name'),
+    cited(life.name),
     h('h3', null, 'What the marks mean'),
     h('ul', { class: 'legend' }, (Object.keys(GRADES) as Grade[]).map((g) => h('li', null, markImage(g, palette), h('span', null, h('b', null, `${GRADES[g].name}. `), GRADES[g].meaning)))),
     h('p', null, 'A mark floats over anything you haven’t read yet. On the map, the numbers you’ve read are filled in and the rest are hollow.'),

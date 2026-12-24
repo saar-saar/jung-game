@@ -2,11 +2,11 @@
 
 A walkable world about the life and above all the work of C. G. Jung, from laboratory science to the mystical. You wander; there is nothing to win. Every claim has a source you can open, and a mark that shows what kind of claim it is.
 
-"Seeweg" (lake path) is a working title.
+In German a *Seeweg* is the way by sea, and a *See* is also a lake. Here it’s the path along Lake Zurich, and the way down into the dreams.
 
 **Playable now:** the Burghölzli in Zurich, with a word-association test you can take yourself and a bed that leads into a house Jung said he dreamt; Küsnacht, with a descent under the boathouse; and Bollingen, with three packets of marriages drawn by lot, to set beside Jung’s astrological experiment. A path along the lake joins them, and a boat. Outside, something sometimes lies on your path, purely by chance; you say whether it means anything, and the game does the sums. The waking world is seen from above in four Game Boy shades, the two dreams from the side in the sixteen colours of an EGA screen.
 **Sound and settings:** a piece of music for each place, water, birds, a fire and footsteps, all worked out in code while you play. You can set the volumes, the text size, the amount of movement and your own keys.
-**Online:** GitHub Pages serves the `main` branch at https://saar-saar.github.io/jung-game/, once Pages is switched on (Settings, Pages, Source: GitHub Actions). Every push to `main` is checked, built and put online by `.github/workflows/pages.yml`.
+**Play it:** https://saar-saar.github.io/jung-game/. Every push to `main` is checked, built and put online by `.github/workflows/pages.yml`.
 
 ## Run it
 

@@ -54,6 +54,7 @@ export function findProblems(entries: Entry[], sources: Sources, life?: Life): s
     if (!e.further?.length) out.push(`${e.id}: no further reading`);
     for (const f of e.further ?? []) if (!sources[f.s]) out.push(`${e.id}: unknown further reading "${f.s}"`);
   }
+  if (life) paragraph('name', life.name);
   life?.chapters.forEach((c, i) => {
     c.body.forEach((p) => paragraph(`life, ${c.id}`, p));
     if (i && c.from <= life.chapters[i - 1].from) out.push(`life, ${c.id}: out of order`);

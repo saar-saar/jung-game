@@ -51,4 +51,4 @@ export interface Chapter {
   body: Paragraph[];
 }
 export interface Spot { what?: string; years?: string; body: Paragraph }
-export interface Life { chapters: Chapter[]; end: number; places: Record<string, Spot> }
+export interface Life { /** What the name of the game means. */ name: Paragraph; chapters: Chapter[]; end: number; places: Record<string, Spot> }
