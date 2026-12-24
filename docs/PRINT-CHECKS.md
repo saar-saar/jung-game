@@ -50,7 +50,8 @@ Of the 64 entries, three rest on abstracts alone: Emma Jung’s desk, in Bolling
 
 | Source | Used in | What to look for |
 |---|---|---|
-| Jones 2007 (free at Cardiff University, but the site asks for a check that you are human) | Three paintings of one house | What exactly differs between the tellings. The page only says that they differ, and could show it. |
+| Jones 2007 | Three paintings of one house and five others | We read the working paper. Whether the printed article says the same, and on which pages. |
+| The 1925 seminar (*Analytical Psychology*, pp. 22–23) and Bennet, *Meetings with Jung* | Three paintings of one house, The house was already there | The two older tellings at first hand. We have them through Jones. |
 | Myers 2009 | Three paintings of one house, Under the cellar, The house was already there | Whether he claims that Jung had read Breuer’s passage, or only that he may have. What Freud believed about inheritance, in Freud’s words. |
 | Huskinson 2012 | Upside down | Jung’s passage of 1934 and Bachelard’s version of it, next to each other |
 | Domino 1976 | What are dreams for? | How strong the connections were |
@@ -79,6 +80,7 @@ We did not open the book itself, only the article that quotes it. The game names
 | *Memories, Dreams, Reflections* (the house, its meaning) | Lu 2012, pp. 6–7 |
 | *Memories, Dreams, Reflections* (Freud’s authority, the skulls); Winnicott’s review of it | Saban 2019, pp. 91, 95 and 101 |
 | Jung on dreams, 1934 (§ 330) and 1961 (§ 507) | Zhu 2013, sections 3 and 4 |
+| The 1925 seminar on the house, and on the mind as a room above a cellar; Bennet’s talks with Jung; Homans on Freud’s authority; Noll on Jaffé | Jones 2007, working paper, pp. 9–11, 13 and 15 |
 | The 1925 seminar | Schaller 2019, p. 11; Shamdasani 2021, p. 169 |
 | Freud and Jung, letters of December 1912 and January 1913 | Doran 2017 |
 | Jung to Spielrein, 1 December 1908 | Launer 2015 |

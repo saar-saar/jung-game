@@ -172,15 +172,25 @@ const FIGURES = {
     .oval(19, 9, 2.6, 2.6, 15).oval(20, 8, 2, 2, 1).dots('9,9 13,7 11,12 15,11', 15).rect(14, 3, 2, 22, 6).rect(4, 13, 22, 1, 6),
   frame: () => P(30, 72).rect(0, 0, 30, 36, 0).rect(1, 1, 28, 34, 14).rect(3, 3, 24, 30, 6).rect(4, 4, 22, 28, 0).rect(5, 5, 20, 26, 11).dots('8,8 14,8 20,8 11,13 17,13 23,13 8,18 14,18 20,18 11,23 17,23 23,23 8,28 14,28 20,28', 15).dots('2,2 27,2 2,33 27,33', 15),
   paintings: () => {
-    const p = P(66, 34);
-    // the same house three times, one floor more each time
-    [0, 1, 2].forEach((i) => {
-      const x = i * 23;
-      p.rect(x, 2, 20, 32, 0).rect(x + 1, 3, 18, 30, 14).rect(x + 3, 5, 14, 26, 0).rect(x + 4, 6, 12, 24, i === 1 ? 9 : 3).rect(x + 4, 24, 12, 6, 2);
-      const top = 20 - i * 5;
-      p.stamp(['....00....', '..004400..', '0044444400'], HEX, x + 5, top - 3).rect(x + 6, top, 8, 27 - top, i === 2 ? 7 : 15).box(x + 6, top, 8, 27 - top, 0);
-      for (let f = 0; f <= i; f++) p.rect(x + 8, top + 2 + f * 5, 1, 2, 0).rect(x + 11, top + 2 + f * 5, 1, 2, 0);
-    });
+    // The dream as it was told in 1925, the comparison of 1927, and the dream in the memoir: see the entry "versions".
+    const p = P(76, 42);
+    type Floor = [top: number, height: number, colour: number];
+    const house = (x: number, sky: number, roof: number, floors: Floor[]) => {
+      p.rect(x, 0, 24, 42, 0).rect(x + 1, 1, 22, 40, 14).rect(x + 3, 3, 18, 36, 0).rect(x + 4, 4, 16, 17, sky).rect(x + 4, 21, 16, 17, 6);
+      p.stamp(['.....00.....', '...004400...', '.0044444400.', '044444444440'], HEX, x + 6, roof);
+      for (const [top, height, colour] of floors) p.rect(x + 6, top, 12, height, 0).rect(x + 7, top + 1, 10, height - 1, colour);
+      return x;
+    };
+    // no upstairs, a door on the street, a hole in every floor, and a look into the tomb
+    let x = house(0, 1, 10, [[14, 7, 7], [21, 5, 8], [26, 5, 8], [31, 6, 0]]);
+    p.rect(x + 11, 16, 3, 5, 4).rect(x + 11, 26, 2, 1, 14).rect(x + 13, 31, 2, 1, 14).dots(`${x + 8},35 ${x + 10},34 ${x + 11},35 ${x + 14},35 ${x + 15},34`, 15);
+    // a storey on top, and a cave full of rubble
+    x = house(26, 15, 4, [[8, 6, 11], [14, 7, 7], [21, 7, 4], [28, 10, 8]]);
+    p.dots(`${x + 9},10 ${x + 14},10 ${x + 9},17 ${x + 14},17`, 0).dots(`${x + 8},33 ${x + 10},35 ${x + 12},32 ${x + 13},36 ${x + 15},34`, 7);
+    // the storey is a salon with the lights on, and there are two skulls
+    x = house(52, 1, 4, [[8, 6, 14], [14, 7, 4], [21, 7, 7], [28, 10, 0]]);
+    p.rect(x + 9, 10, 2, 2, 5).rect(x + 13, 10, 2, 2, 5).rect(x + 15, 21, 2, 1, 14).rect(x + 8, 28, 2, 1, 14);
+    for (const s of [x + 9, x + 13]) p.rect(s, 34, 3, 2, 15).set(s + 1, 36, 15).dots(`${s},35 ${s + 2},35`, 0);
     return p;
   },
   table: () => {

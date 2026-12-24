@@ -1,6 +1,8 @@
 /**
  * Downloads each quotable source and confirms every quotation is really in it. Needs the network, and pdftotext for PDFs.
  * Texts are kept for a week in node_modules/.cache/sources; delete that folder to fetch them again.
+ * Some sites only let people in. Put what you downloaded there yourself in texts/, named after the source: texts/jones2007.pdf.
+ * That folder stays on your own computer: git ignores it.
  */
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
@@ -19,6 +21,8 @@ const WEEK = 7 * 24 * 3600e3;
 
 /** All the text we need of a source. A scanned book has an address for each page; those are fetched one after the other. */
 async function readAll(id: string, urls: string | string[]) {
+  const own = ['pdf', 'txt'].map((type) => new URL(`../texts/${id}.${type}`, import.meta.url)).find(existsSync);
+  if (own) return asText({ bytes: readFileSync(own), type: '' });
   let text = '';
   for (const url of [urls].flat()) text += `${await read(id, url)}\n`;
   return text;
@@ -66,7 +70,7 @@ const texts = new Map(
       try {
         return [id, flat(await readAll(id, sources[id].textUrl!))];
       } catch (e) {
-        console.log(`Could not download ${id}: ${(e as Error).message}. Quotations from it fail below.`);
+        console.log(`Could not download ${id}: ${(e as Error).message}. Quotations from it fail below. Can you open it in a browser? Then save it as texts/${id}.pdf.`);
         return [id, ''];
       }
     }),

@@ -1,3 +1,5 @@
 node_modules/
 dist/
 shots/
+# articles you downloaded yourself, for npm run check:quotes. They aren't ours to pass on.
+texts/

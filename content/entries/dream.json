@@ -34,14 +34,15 @@
         "cites": [{ "s": "lu2012", "at": "pp. 6–7" }]
       },
       {
-        "text": "By this account he told the dream to Freud in 1909, when they were in America together. To Jung the house was a picture of the mind, with the salon for consciousness and the rest underneath. “The deeper I went, the more alien and the darker the scene became.”",
-        "cites": [{ "s": "lu2012", "at": "pp. 6–7" }]
+        "text": "This is how he tells it in the memoir, the last version and the most complete. He dreamt it in 1909, on the way back from America with Freud, and told it to him at once. To Jung the house was a picture of the mind, with the salon for consciousness and the rest underneath. “The deeper I went, the more alien and the darker the scene became.”",
+        "cites": [{ "s": "lu2012", "at": "pp. 6–7" }, { "s": "jones2007", "at": "pp. 6 and 8" }]
       }
     ],
     "question": "What is on the lowest floor you have ever been to in a dream?",
     "further": [
       { "s": "lu2012", "note": "Has the dream in full, and asks what sort of history it is that Jung finds in the cellar." },
-      { "s": "saban2019", "note": "Pages 91 to 96: the same dream, but with an eye on the two men." }
+      { "s": "saban2019", "note": "Pages 91 to 96: the same dream, but with an eye on the two men." },
+      { "s": "jones2007", "note": "It wasn’t always this house. The three paintings downstairs show what changed." }
     ]
   },
   {
@@ -58,8 +59,8 @@
         "cites": [{ "s": "saban2019", "at": "p. 91" }]
       },
       {
-        "text": "This comes from a memoir made some fifty years later, and we have found no second witness. But the same word turns up with Freud. In 1914 he wrote that Jung was “incapable of tolerating the authority of another”, and “still less fitted to be himself an authority”.",
-        "cites": [{ "s": "saban2019", "at": "pp. 13 and 91" }, { "s": "freud1914", "at": "p. 35" }]
+        "text": "This comes from a memoir made some fifty years later, and we have found no second witness. But the same word turns up with Freud. In 1914 he wrote that Jung was “incapable of tolerating the authority of another”, and “still less fitted to be himself an authority”. Peter Homans, who wrote a book on Jung, turns the reproach round as well: it was Jung who couldn’t cope with so much self-confidence, and who called it dogma to defend himself.",
+        "cites": [{ "s": "saban2019", "at": "pp. 13 and 91" }, { "s": "freud1914", "at": "p. 35" }, { "s": "jones2007", "at": "p. 15" }]
       }
     ],
     "question": "What do you keep to yourself because they would look at you differently?",
@@ -99,23 +100,27 @@
     "grade": "disputed",
     "body": [
       {
-        "text": "The dream is supposed to be from 1909. The first time we know of that Jung told it was in 1925, in a seminar. He used it there to explain the collective unconscious, and why he and Freud had gone separate ways.",
-        "cites": [{ "s": "myers2009", "at": "abstract" }]
+        "text": "The first is from 1925. In a seminar Jung described a big medieval house, which he entered from the street. He went straight down, through a vaulted Gothic room into a cellar with a square hole in the floor. He had a lantern with him. Lower down was a second cellar, “perhaps Roman”, with a hole as well, and through that one he looked into “a tomb filled with prehistoric pottery, bones, and skulls”. He mentions no salon, and no upstairs.",
+        "cites": [{ "s": "jones2007", "at": "pp. 9–10" }]
       },
       {
-        "text": "Raya Jones compared the tellings. What there is to be found in the house varies, and it varies along with his theory, which had grown in the meantime. Jung himself saw this dream as the moment at which that theory was born.",
-        "cites": [{ "s": "jones2007", "at": "abstract" }]
+        "text": "The second is from 1927, and it isn’t a dream. In an essay Jung compares the mind to a building. This one does have an upper storey, for consciousness, and the tomb at the bottom has become a cave. That he once dreamt of such a house he doesn’t mention.",
+        "cites": [{ "s": "jones2007", "at": "pp. 9, 12 and 24" }]
       },
       {
-        "text": "Then which came first? If the theory helped furnish the house, the house can’t be proof of the theory. Kevin Lu leaves it open whether the dream was put together afterwards, to serve a purpose. Either way, he writes, it holds the intuition on which Jung’s psychology was built.",
-        "cites": [{ "s": "jones2007", "at": "abstract" }, { "s": "lu2012", "at": "p. 8" }]
+        "text": "The third was told to Aniela Jaffé, for the memoir, some fifty years after the night itself. By now the upper storey is in the dream, furnished “with fine old pieces in rococo style”. The house is his. And now he climbs all the way down and stands in the cave.",
+        "cites": [{ "s": "jones2007", "at": "pp. 9–11 and 24" }]
+      },
+      {
+        "text": "Richard Noll puts the embellishments down to Jaffé. Raya Jones, who laid the tellings side by side, disagrees: Jung had told a friend much the same in 1951 and 1952. She thinks he may have come to take the picture from his essay for the dream. “Like a poet who finally gets the rhyme right, Jung finally discovered the perfect image.” What he took from it was the same every time. But if the theory helped furnish the house, the house can’t prove the theory.",
+        "cites": [{ "s": "jones2007", "at": "pp. 6, 9 and 24" }]
       }
     ],
     "question": "Which of your dreams has got better with telling?",
     "further": [
-      { "s": "jones2007", "note": "There is a free copy at Cardiff University, but the site asks whether you are human, so we have only read the abstract." },
-      { "s": "myers2009", "note": "On what Jung used the dream for." },
-      { "s": "lu2012", "note": "Pages 6 to 8." }
+      { "s": "jones2007", "note": "Pages 8 to 13 follow the dream from telling to telling. Free, though the site may first ask whether you are human." },
+      { "s": "lu2012", "note": "The third version in full. For Kevin Lu it matters less whether the dream was put together afterwards than what Jung built on it." },
+      { "s": "myers2009", "note": "On what Jung used the dream for." }
     ]
   },
   {
@@ -124,22 +129,27 @@
     "grade": "idea",
     "body": [
       {
-        "text": "In an essay published in English in 1928 the house is back, as a comparison. Upstairs is from the nineteenth century and the ground floor from the sixteenth. In the cellar there are Roman walls, and under it “a filled-in cave, in the floor of which stone tools are found”. “That would be a sort of picture of our mental structure.”",
-        "cites": [{ "s": "contributions1928", "at": "“Mind and the Earth”, pp. 118–119" }]
+        "text": "In an essay of 1927 the house is back, as a comparison. That he had dreamt it Jung doesn’t say. Upstairs is from the nineteenth century and the ground floor from the sixteenth. In the cellar there are Roman walls, and under it “a filled-in cave, in the floor of which stone tools are found”. “That would be a sort of picture of our mental structure.”",
+        "cites": [{ "s": "contributions1928", "at": "“Mind and the Earth”, pp. 118–119" }, { "s": "jones2007", "at": "p. 9" }]
       },
       {
         "text": "He says straight away where the picture fails. In the mind there is nothing “that is just a dead relic, since all is living”. And going down doesn’t mean seeing more. “But the deeper we descend into the house the narrower the horizon becomes”, until you are left with what is nearest.",
         "cites": [{ "s": "contributions1928", "at": "“Mind and the Earth”, p. 119" }]
+      },
+      {
+        "text": "Raya Jones hears an old conversation in that dead relic. In 1909 Freud had asked him several times why he was so concerned with corpses. Here, eighteen years later, is the answer: because in the mind nothing is dead.",
+        "cites": [{ "s": "jones2007", "at": "p. 13" }]
       }
     ],
     "since": {
-      "text": "Seen from this cellar, it looks as if Freud had nothing like it. That is a misunderstanding, Steve Myers writes, and Jung helped it along. Freud too believed that we carry something of our ancestors in us, though he thought differently about what it was and how much it mattered. What broke the two of them up was mainly sexuality. Whether that lowest floor exists is a separate question. Christian Roesler found no firm scientific foundation for the claim that everyone is born with such complex patterns.",
-      "cites": [{ "s": "myers2009", "at": "abstract" }, { "s": "roesler2012", "at": "abstract" }]
+      "text": "Seen from this cellar, it looks as if Freud had nothing like it. That is a misunderstanding, Steve Myers writes, and Jung helped it along. Freud too believed that we carry something of our ancestors in us, though he thought differently about what it was and how much it mattered. What broke the two of them up was mainly sexuality. Whether that lowest floor exists is a separate question. The theory depends on an old idea, that what our ancestors lived through changes what we inherit, and that made it untenable while Jung was still alive, Jones writes. Christian Roesler found no firm scientific foundation for the claim that everyone is born with such complex patterns.",
+      "cites": [{ "s": "myers2009", "at": "abstract" }, { "s": "jones2007", "at": "p. 6" }, { "s": "roesler2012", "at": "abstract" }]
     },
     "question": "What is the oldest thing in you that still works?",
     "further": [
       { "s": "contributions1928", "note": "“Mind and the Earth”. Read on to the pages about America. They turn up in this game as well, in Küsnacht." },
-      { "s": "myers2009", "note": "On what Freud really thought about inheritance." }
+      { "s": "myers2009", "note": "On what Freud really thought about inheritance." },
+      { "s": "jones2007", "note": "Pages 16 to 19, on what a house can and can’t explain about a mind." }
     ]
   },
   {
@@ -156,15 +166,20 @@
         "cites": [{ "s": "breuer1895", "at": "p. 199" }]
       },
       {
-        "text": "Steve Myers thinks that Breuer’s house had stayed with Jung without his knowing where he had got it. There is a word for that, cryptomnesia, and Jung had written about it himself in his thesis of 1902. “How often it misleads the investigator, the author or the composer into believing his ideas original, whilst the critic quite well recognises their source!”",
-        "cites": [{ "s": "myers2009", "at": "abstract" }, { "s": "cp1920", "at": "ch. I, section The Unconscious Additional Creative Work" }]
+        "text": "Steve Myers thinks that Breuer’s house had stayed with Jung without his knowing where he had got it. That the picture was in his head before the dream Jung said himself, in 1925: “I thought of the conscious as of a room above, with the unconscious as a cellar underneath”. There is a word for borrowing without knowing it, cryptomnesia, and he had written about that in his thesis. “How often it misleads the investigator, the author or the composer into believing his ideas original, whilst the critic quite well recognises their source!”",
+        "cites": [{ "s": "myers2009", "at": "abstract" }, { "s": "jones2007", "at": "p. 9" }, { "s": "cp1920", "at": "ch. I, section The Unconscious Additional Creative Work" }]
+      },
+      {
+        "text": "Later Jung connected the dream with a real house as well. An uncle of his lived beside the cathedral in Basel, in a very old building with two cellars, of which “the lower one was very dark and like a cave”. In 1960 people dug there and found that it stood on Roman remains. That interested Jung very much, his friend E. A. Bennet noted: “that somehow it was in the family”.",
+        "cites": [{ "s": "jones2007", "at": "p. 11" }]
       }
     ],
     "question": "Which of your best ideas did you get from someone else?",
     "further": [
       { "s": "breuer1895", "note": "In German. Chapter III, by Breuer alone." },
       { "s": "myers2009", "note": "The case for borrowing. Behind a paywall, sadly." },
-      { "s": "cp1920", "note": "Chapter I. Jung goes on to catch Nietzsche at it, in Zarathustra." }
+      { "s": "cp1920", "note": "Chapter I. Jung goes on to catch Nietzsche at it, in Zarathustra." },
+      { "s": "jones2007", "note": "Page 11, on the uncle’s house." }
     ]
   },
   {
@@ -173,12 +188,12 @@
     "grade": "account",
     "body": [
       {
-        "text": "It was the skulls that Freud wanted to talk about. Whose were they? There had to be a wish behind them that someone was dead. Jung was sure that this was wrong, by his own account, and gave an answer that would do. “My wife and my sister-in-law”, he said. “After all, I had to name someone whose death was worth the wishing!”",
-        "cites": [{ "s": "saban2019", "at": "pp. 91 and 95" }]
+        "text": "It was the skulls that Freud wanted to talk about. Whose were they? There had to be a wish behind them that someone was dead. Freud had a reason for asking. In Bremen, before they sailed, Jung had kept coming back to some corpses that had been found in the peat bogs. Freud fainted, and said later that “all this chatter about corpses” meant that Jung wished him dead.",
+        "cites": [{ "s": "saban2019", "at": "p. 91" }, { "s": "jones2007", "at": "p. 13" }]
       },
       {
-        "text": "So the dream comes with a lie, and it is the dreamer who tells us so. He gives a whole list of reasons. He wanted to hear what Freud thought, he didn’t feel up to a quarrel, he was afraid of losing a friend. The longer the list gets, Mark Saban remarks, the less it convinces.",
-        "cites": [{ "s": "saban2019", "at": "p. 95" }]
+        "text": "Jung was sure that Freud was wrong about the dream, by his own account, and gave an answer that would do. “My wife and my sister-in-law”, he said. “After all, I had to name someone whose death was worth the wishing!” So the dream comes with a lie, and it is the dreamer who tells us so. He gives a whole list of reasons: he wanted to hear what Freud thought, he didn’t feel up to a quarrel, he was afraid of losing a friend. The longer the list gets, Mark Saban remarks, the less it convinces.",
+        "cites": [{ "s": "saban2019", "at": "pp. 91 and 95" }]
       },
       {
         "text": "D. W. Winnicott, a psychoanalyst, reviewed the memoir and thought that Jung was never more of one piece than when he told that lie: “the nearest he came to a unit self”. Now he had somewhere to hide things. Saban sees the opposite, a step back to the boy with a secret he could tell nobody. From then on, he writes, the conversation that mattered took place inside Jung only.",
@@ -188,7 +203,8 @@
     "question": "When did you last give the answer that was wanted, and what was the real one?",
     "further": [
       { "s": "saban2019", "note": "Pages 91 to 101." },
-      { "s": "lu2012", "note": "The dream as Jung wrote it down, skulls included." }
+      { "s": "lu2012", "note": "The dream as Jung wrote it down, skulls included." },
+      { "s": "jones2007", "note": "In a way Freud was right, Jones thinks. Something did die of this dream: his theory, for Jung." }
     ]
   }
 ]
