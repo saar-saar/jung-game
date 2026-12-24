@@ -18,6 +18,8 @@ export interface Room {
   entries: Spot[];
   /** People and remarks. */
   asides: Spot[];
+  /** The level you can get into from here. */
+  down?: string;
 }
 export interface Area { id: string; name: string; palette: Palette; rooms: Room[] }
 
@@ -37,6 +39,7 @@ export const AREAS: Area[] = PLACES.map((place) => ({
     name: map.name === place.name ? 'Outside' : map.name,
     from: 0,
     rows: map.rows,
+    down: Object.values(map.marks).flatMap(({ thing }) => (thing.kind === 'descent' ? [thing.to] : []))[0],
     ...split(map.rows.flatMap((row, y) => [...row].flatMap((ch, x): Spot[] => {
       const thing = map.marks[ch]?.thing;
       return thing && !isWay(thing) ? [{ key: keyOf(map.id, ch, thing as Sight), x, y, thing: thing as Sight }] : [];

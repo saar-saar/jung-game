@@ -1,16 +1,16 @@
 /**
  * The music, as notes only: nothing here makes a sound, so it can be tested.
  * Every piece opens with the same four notes of its own scale (the first, the fifth, the fourth, the second). By the
- * lake it's a walking tune, in the hospital it runs on a clock, below ground it is turned upside down, and in
- * Bollingen it comes back at half speed. All of it was written for this game.
+ * lake it's a walking tune, in the hospital it runs on a clock, below ground it is turned upside down, in
+ * the dreamt house it's a minuet from a music box, and in Bollingen it comes back at half speed. All of it was written for this game.
  */
-export type TuneId = 'ward' | 'path' | 'house' | 'below' | 'tower';
+export type TuneId = 'ward' | 'path' | 'house' | 'below' | 'dream' | 'tower';
 export type Voice = 'lead' | 'second' | 'bass' | 'tick';
 export interface Note { /** In beats from the start of the bar. */ at: number; beats: number; midi: number; voice: Voice; /** 0 to 1 */ loud: number }
 
 /** What happens in eight bars: the tune, the tune higher up, turned over, only its accompaniment, or nothing at all. */
 type Pass = 'tune' | 'high' | 'turned' | 'alone' | 'rest';
-type Figure = 'walk' | 'clock' | 'waltz' | 'drone' | 'open';
+type Figure = 'walk' | 'clock' | 'waltz' | 'minuet' | 'drone' | 'open';
 export interface Tune {
   /** Seconds. */
   beat: number;
@@ -60,6 +60,12 @@ export const TUNES: Record<TuneId, Tune> = {
     bars: ['0h -4h', '-3w', '-1h 1h', 'rw', '2h 1h', '0w', '-1h -3h', 'rw'],
     chords: [3, 0, 6, 0, 0, 5, 4, 0],
     passes: ['alone', 'tune', 'alone', 'rest', 'turned', 'alone'],
+  },
+  dream: {
+    beat: 0.46, beats: 3, root: 72, scale: MAJOR, figure: 'minuet', wave: 0.125, hold: 0.5, echo: 0.4,
+    bars: ['0q 4e 3e 1q', '2h 0q', '5q 4e 3e 2q', '3h rq', '4q 5e 6e 7q', '7h 4q', '1q 3e 2e 1q', '0d'],
+    chords: [0, 0, 3, 1, 4, 0, 4, 0],
+    passes: ['tune', 'alone', 'high', 'rest', 'turned', 'alone', 'tune', 'rest'],
   },
   tower: {
     beat: 0.8, beats: 4, root: 65, scale: LYDIAN, figure: 'open', wave: 'triangle', hold: 0.95, echo: 0.35,
@@ -125,6 +131,8 @@ function under(t: Tune, i: number, chord: number, alone: boolean): Note[] {
         n(0, 0.5, low(chord, 24), 'bass', 0.65), n(2, 0.5, low(chord + 4, 24), 'bass', 0.5), ...(i % 2 ? [n(2.5, 0.25, low(chord + 2), 'second', 0.28), n(3.5, 0.25, low(chord + 4), 'second', 0.24)] : [])];
     case 'waltz':
       return [n(0, 1.4, low(chord, 24), 'bass', 0.7), ...[1, 2].flatMap((k) => [n(k, 0.45, low(chord + 2), 'second', 0.24), n(k, 0.45, low(chord + 4), 'second', 0.24)])];
+    case 'minuet':
+      return [n(0, 0.8, low(chord, 24), 'bass', 0.6), ...[2, 4].map((s, k) => n(k + 1, 0.4, low(chord + s), 'second', 0.28)), ...(alone ? [n(2.5, 0.3, low(chord + 7), 'second', 0.24)] : [])];
     case 'drone':
       return i % 2 ? [] : [n(0, 7.5, low(chord, 24), 'bass', 0.6), n(1, 5, low(chord + 4, 24), 'second', 0.22)];
     case 'open':

@@ -66,15 +66,25 @@ describe.each(LEVELS.map((l) => [l.plan.name, l] as const))('%s', (_, level) => 
   it('has rows of equal length and only known characters', () => {
     for (const [y, row] of rows.entries()) {
       expect(row.length, `row ${y}`).toBe(rows[0].length);
-      for (const ch of row) expect(' #-H%'.includes(ch) || SCENERY_CHARS.includes(ch) || ch in marks, `row ${y}: "${ch}"`).toBe(true);
+      for (const ch of row) expect(' #-H%S'.includes(ch) || SCENERY_CHARS.includes(ch) || ch in marks, `row ${y}: "${ch}"`).toBe(true);
     }
     for (const ch of Object.keys(marks)) expect(placed.filter((m) => m.ch === ch).length, `mark "${ch}"`).toBe(1);
   });
   it('stands every figure on something', () => {
     for (const m of placed) if (!m.ladder) expect(holds(level.cellAt, m.x, m.y + 1), `"${m.ch}"`).toBe(true);
   });
-  it('lets you reach everything, never traps you, and has two ways out', () => {
+  const slab = rows.join('').includes('S');
+  if (slab) it('never traps you while the slab is shut, and lets you reach the ring in it', () => {
     const found = search(level);
+    const ring = placed.find((m) => m.lifts)!;
+    expect(rows[ring.y + 1][ring.x], 'the ring lies on the slab').toBe('S');
+    expect(found.stood.has(`${ring.x},${ring.y}`)).toBe(true);
+    expect(found.trapped).toEqual([]);
+    expect(found.ways.size).toBe(1);
+    expect([...found.stood].every((s) => Number(s.split(',')[1]) <= ring.y), 'nothing below it can be reached yet').toBe(true);
+  }, 40_000);
+  it('lets you reach everything, never traps you, and has two ways out', () => {
+    const found = search(level, slab);
     for (const m of placed) if (m.thing.kind !== 'door') expect(found.stood.has(`${m.x},${m.y}`), `"${m.ch}"`).toBe(true);
     expect(found.trapped).toEqual([]);
     expect(found.outOfBounds).toBe(0);

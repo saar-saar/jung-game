@@ -101,6 +101,8 @@ export const TILES: Record<string, Tile> = {
   _: open(floor),
   ':': open(stone),
   r: open(() => P(1).box(0, 0, 16, 16, 1).dots('3,3 7,3 11,3 5,5 9,5 13,5 3,7 7,7 11,7 5,9 9,9 13,9 3,11 7,11 11,11 5,13 9,13 13,13', 2)),
+  // a bed with the blanket turned back, to lie down in
+  β: open(() => floor().over(P().rect(2, 0, 12, 16, 0).rect(3, 1, 10, 14, 3).box(4, 1, 8, 5, 1).rect(3, 9, 10, 6, 1).stamp(['xxxxxxxxxx', 'xxxxxxxxoo', 'xxxxxxoo..', 'xxxxoo....', 'xxoo......', 'oo........'], { x: 3, o: 0 }, 3, 7).dots('5,13 8,12 11,11 11,14 7,14', 2))),
   b: on(floor, (p) => p.rect(2, 0, 12, 16, 0).rect(3, 1, 10, 14, 3).rect(4, 2, 8, 4, 2).rect(4, 2, 8, 3, 3).box(4, 1, 8, 5, 1).rect(3, 7, 10, 8, 2).rect(3, 7, 10, 1, 1).rect(3, 10, 10, 1, 1)),
   t: on(floor, (p) => p.rect(0, 3, 16, 8, 0).rect(1, 4, 14, 5, 2).rect(1, 4, 14, 1, 3).rect(1, 11, 2, 4, 0).rect(13, 11, 2, 4, 0)),
   c: on(floor, chair),

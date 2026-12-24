@@ -1,13 +1,13 @@
-/** A level seen from the side: what it is made of, and how to ask it what is where. The levels themselves are in descent.ts and house.ts. */
+/** A level seen from the side: what it is made of, and how to ask it what is where. The levels themselves are in descent.ts and dream.ts. */
 import type { FigureName } from '../art/below.ts';
-import type { Cell } from '../modes/body.ts';
+import { CELL, type Cell } from '../modes/body.ts';
 import type { TuneId } from '../sound/music.ts';
 import type { Air } from '../sound/synth.ts';
 import type { Thing } from './types.ts';
 
 export type Door = Extract<Thing, { kind: 'door' }>;
 export type BelowThing = Extract<Thing, { kind: 'entry' | 'say' | 'door' }>;
-export interface BelowMark { thing: BelowThing; figure?: FigureName; /** Squares between the mark and its figure. */ aside?: number; ladder?: boolean }
+export interface BelowMark { thing: BelowThing; figure?: FigureName; /** Squares between the mark and its figure. */ aside?: number; ladder?: boolean; /** Stopping here opens the slab in the floor ("S"). */ lifts?: true; /** How far it shines in the dark, in pixels. */ glow?: number }
 export type Look = 'stage' | 'cellar' | 'deep' | 'attic' | 'salon' | 'hall' | 'vault' | 'cave';
 export interface Layer {
   name: string;
@@ -17,8 +17,8 @@ export interface Layer {
   air: readonly Air[];
   /** How many half steps lower the music plays here. */
   sink: number;
-  /** Light only around you. */
-  dark?: boolean;
+  /** How far you can see, in pixels, and how much of what is beyond that goes dark (1 is all of it). Without it, everything is lit. */
+  light?: readonly [near: number, dark: number];
 }
 interface Plan {
   /** The name that saves and the map use for it. */
@@ -31,7 +31,7 @@ interface Plan {
   /** Where you wake up. */
   wake: Door;
   layers: Layer[];
-  /** "#" is solid, "-" a ledge you can jump up through, "H" a ladder, "%" solid but covered by a figure. Scenery is listed in src/art/below.ts. */
+  /** "#" is solid, "-" a ledge you can jump up through, "H" a ladder, "%" solid but covered by a figure, "S" a slab that opens onto a ladder. Scenery is listed in src/art/below.ts. */
   rows: string[];
   marks: Record<string, BelowMark>;
 }
@@ -41,10 +41,18 @@ export class Level {
   readonly plan: Plan;
   /** Where each mark stands, in squares. */
   readonly placed: Placed[];
+  /** Everything that gives light by itself: torches, and marks that glow. In pixels. */
+  readonly lights: { x: number; y: number; reach: number }[];
+  /** Whether the slab in the floor has been opened. It's shut again every time you begin. */
+  open = false;
 
   constructor(plan: Plan) {
     this.plan = plan;
     this.placed = plan.rows.flatMap((r, y) => [...r].flatMap((ch, x) => (ch in plan.marks ? [{ ch, x, y, ...plan.marks[ch] }] : [])));
+    this.lights = plan.rows.flatMap((r, y) => [...r].flatMap((ch, x) => {
+      const reach = ch === 'f' ? 46 : plan.marks[ch]?.glow;
+      return reach ? [{ x: x * CELL + CELL / 2, y: y * CELL + CELL / 2, reach }] : [];
+    }));
   }
   get id() { return this.plan.id; }
   get rows() { return this.plan.rows; }
@@ -56,6 +64,7 @@ export class Level {
   readonly cellAt = (x: number, y: number): Cell => {
     const ch = this.charAt(x, y);
     if (ch === '#' || ch === '%') return 'solid';
+    if (ch === 'S') return this.open ? 'ladder' : 'solid';
     if (ch === '-') return 'ledge';
     return ch === 'H' || this.plan.marks[ch]?.ladder ? 'ladder' : 'air';
   };

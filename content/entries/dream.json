@@ -1,0 +1,194 @@
+[
+  {
+    "id": "attic",
+    "title": "Upside down",
+    "grade": "documented",
+    "body": [
+      {
+        "text": "In 1934 Jung used a house again, this time to show what a complex does to someone. It turns on two rooms, the cellar and the attic.",
+        "cites": [{ "s": "huskinson2012", "at": "abstract" }]
+      },
+      {
+        "text": "The French philosopher Gaston Bachelard used the passage in his celebrated book The Poetics of Space. But in his version, Lucy Huskinson discovered, cellar and attic have changed places. What comes out is a mind standing on its head.",
+        "cites": [{ "s": "huskinson2012", "at": "abstract" }]
+      },
+      {
+        "text": "She has a second objection, and that one is aimed at Jung’s readers. Many take his house for little more than a diagram. She also reads it as a description of how people live in the world, and of having a place there or not having one.",
+        "cites": [{ "s": "huskinson2012", "at": "abstract" }]
+      }
+    ],
+    "question": "What do you keep upstairs that belongs downstairs?",
+    "further": [{ "s": "huskinson2012", "note": "Also on the houses Jung lived in or meant to build, and what they have to do with this one." }]
+  },
+  {
+    "id": "housedream",
+    "title": "“Not bad”",
+    "grade": "account",
+    "body": [
+      {
+        "text": "Jung dreamt that he was in a house he didn’t know, and that it was his. Upstairs was a salon with rococo furniture and old paintings on the walls. “Not bad”, he thought. Then it struck him that he had no idea what it looked like downstairs.",
+        "cites": [{ "s": "lu2012", "at": "pp. 6–7" }]
+      },
+      {
+        "text": "The ground floor was medieval, with a floor of red brick, and rather dark. Behind a heavy door a stone stairway led to a vaulted cellar. He saw from the bricks in the walls that it was Roman. One of the slabs in the floor had a ring in it. He pulled, climbed down again, and stood in “a low cave cut into the rock”. In the dust lay bones, broken pots and two skulls. “Then I awoke”.",
+        "cites": [{ "s": "lu2012", "at": "pp. 6–7" }]
+      },
+      {
+        "text": "By this account he told the dream to Freud in 1909, when they were in America together. To Jung the house was a picture of the mind, with the salon for consciousness and the rest underneath. “The deeper I went, the more alien and the darker the scene became.”",
+        "cites": [{ "s": "lu2012", "at": "pp. 6–7" }]
+      }
+    ],
+    "question": "What is on the lowest floor you have ever been to in a dream?",
+    "further": [
+      { "s": "lu2012", "note": "Has the dream in full, and asks what sort of history it is that Jung finds in the cellar." },
+      { "s": "saban2019", "note": "Pages 91 to 96: the same dream, but with an eye on the two men." }
+    ]
+  },
+  {
+    "id": "authority",
+    "title": "Two deckchairs",
+    "grade": "account",
+    "body": [
+      {
+        "text": "In the autumn of 1909 Clark University in America had existed for twenty years. Freud and Jung were both invited to the celebration and lectured there in German.",
+        "cites": [{ "s": "freud1914", "at": "pp. 22–23" }]
+      },
+      {
+        "text": "On that journey they told each other their dreams. Once, by Jung’s account, he couldn’t make anything of a dream of Freud’s without knowing more about his private life. Freud gave him a suspicious look: “But I cannot risk my authority!” At that moment he lost it altogether, says Jung, and the end of the friendship was already in that sentence.",
+        "cites": [{ "s": "saban2019", "at": "p. 91" }]
+      },
+      {
+        "text": "This comes from a memoir made some fifty years later, and we have found no second witness. But the same word turns up with Freud. In 1914 he wrote that Jung was “incapable of tolerating the authority of another”, and “still less fitted to be himself an authority”.",
+        "cites": [{ "s": "saban2019", "at": "pp. 13 and 91" }, { "s": "freud1914", "at": "p. 35" }]
+      }
+    ],
+    "question": "What do you keep to yourself because they would look at you differently?",
+    "further": [
+      { "s": "saban2019", "note": "Chapter by chapter, what each of them needed from the other." },
+      { "s": "freud1914", "note": "Freud’s own version of the whole history. Angry, and very well written." }
+    ]
+  },
+  {
+    "id": "dreams",
+    "title": "What are dreams for?",
+    "grade": "idea",
+    "body": [
+      {
+        "text": "For Freud a dream hid something. For Jung it put something right: whatever you leave out by day turns up at night. He called that compensation. In 1934 he still wrote that it was “a basic law of psychic behavior”, and that with every dream you should ask which conscious attitude it makes up for.",
+        "cites": [{ "s": "zhu2013", "at": "sections 2 and 3" }]
+      },
+      {
+        "text": "In 1961, the year he died, the law was gone. “There is no rule, let alone a law, of dream interpretation, although it does look as if the general purpose of dream is compensation.” At least, he added, it was the most promising hypothesis.",
+        "cites": [{ "s": "zhu2013", "at": "section 4" }]
+      }
+    ],
+    "since": {
+      "text": "A hypothesis can be tested. In 1976 George Domino took 62 students and three dreams of each, and compared the dreamer by night with the same person by day. If Jung is right, you’d expect opposites. Wherever he found a connection, it was a likeness. Christian Roesler, a Jungian himself, and Daniel Widmer wrote in 2023 that there is “no actual evidence of dream compensatory activity, as claimed by Jung”. Another idea of his does better: that a dream shows the state of the whole mind, including what you don’t know about it.",
+      "cites": [{ "s": "domino1976", "at": "abstract" }, { "s": "roesler2023", "at": "section 5" }]
+    },
+    "question": "Who were you in the last dream you remember? Do you leave that person at home by day?",
+    "further": [
+      { "s": "zhu2013", "note": "How his view of dreams changed in three steps, from follower to law to hypothesis." },
+      { "s": "roesler2023", "note": "The 96 dreams one patient brought to her analysis, sorted by what the dreamer does in them." },
+      { "s": "roesler2020", "note": "What the same method found in the dreams of people in Jungian therapy." }
+    ]
+  },
+  {
+    "id": "versions",
+    "title": "Three paintings of one house",
+    "grade": "disputed",
+    "body": [
+      {
+        "text": "The dream is supposed to be from 1909. The first time we know of that Jung told it was in 1925, in a seminar. He used it there to explain the collective unconscious, and why he and Freud had gone separate ways.",
+        "cites": [{ "s": "myers2009", "at": "abstract" }]
+      },
+      {
+        "text": "Raya Jones compared the tellings. What there is to be found in the house varies, and it varies along with his theory, which had grown in the meantime. Jung himself saw this dream as the moment at which that theory was born.",
+        "cites": [{ "s": "jones2007", "at": "abstract" }]
+      },
+      {
+        "text": "Then which came first? If the theory helped furnish the house, the house can’t be proof of the theory. Kevin Lu leaves it open whether the dream was put together afterwards, to serve a purpose. Either way, he writes, it holds the intuition on which Jung’s psychology was built.",
+        "cites": [{ "s": "jones2007", "at": "abstract" }, { "s": "lu2012", "at": "p. 8" }]
+      }
+    ],
+    "question": "Which of your dreams has got better with telling?",
+    "further": [
+      { "s": "jones2007", "note": "There is a free copy at Cardiff University, but the site asks whether you are human, so we have only read the abstract." },
+      { "s": "myers2009", "note": "On what Jung used the dream for." },
+      { "s": "lu2012", "note": "Pages 6 to 8." }
+    ]
+  },
+  {
+    "id": "strata",
+    "title": "Under the cellar",
+    "grade": "idea",
+    "body": [
+      {
+        "text": "In an essay published in English in 1928 the house is back, as a comparison. Upstairs is from the nineteenth century and the ground floor from the sixteenth. In the cellar there are Roman walls, and under it “a filled-in cave, in the floor of which stone tools are found”. “That would be a sort of picture of our mental structure.”",
+        "cites": [{ "s": "contributions1928", "at": "“Mind and the Earth”, pp. 118–119" }]
+      },
+      {
+        "text": "He says straight away where the picture fails. In the mind there is nothing “that is just a dead relic, since all is living”. And going down doesn’t mean seeing more. “But the deeper we descend into the house the narrower the horizon becomes”, until you are left with what is nearest.",
+        "cites": [{ "s": "contributions1928", "at": "“Mind and the Earth”, p. 119" }]
+      }
+    ],
+    "since": {
+      "text": "Seen from this cellar, it looks as if Freud had nothing like it. That is a misunderstanding, Steve Myers writes, and Jung helped it along. Freud too believed that we carry something of our ancestors in us, though he thought differently about what it was and how much it mattered. What broke the two of them up was mainly sexuality. Whether that lowest floor exists is a separate question. Christian Roesler found no firm scientific foundation for the claim that everyone is born with such complex patterns.",
+      "cites": [{ "s": "myers2009", "at": "abstract" }, { "s": "roesler2012", "at": "abstract" }]
+    },
+    "question": "What is the oldest thing in you that still works?",
+    "further": [
+      { "s": "contributions1928", "note": "“Mind and the Earth”. Read on to the pages about America. They turn up in this game as well, in Küsnacht." },
+      { "s": "myers2009", "note": "On what Freud really thought about inheritance." }
+    ]
+  },
+  {
+    "id": "breuer",
+    "title": "The house was already there",
+    "grade": "disputed",
+    "body": [
+      {
+        "text": "Fourteen years before the dream, Freud and Josef Breuer brought out a book about hysteria. Breuer wrote the theoretical chapter. There the illness is a building, “ein mehrstöckiges Gebäude”, one with several floors, and you will only understand it if you have the ground plan of each of them.",
+        "cites": [{ "s": "breuer1895", "at": "p. 215" }]
+      },
+      {
+        "text": "Some pages earlier he had warned against pictures of this kind. When we think, we use images of space, “wir sprechen in räumlichen Metaphern”: a tree with its roots in the dark, a building and its gloomy basement. That is harmless as long as you remember “dass alles Räumliche hier Metapher ist”, that everything spatial here is a metaphor. Otherwise you end up with mythology.",
+        "cites": [{ "s": "breuer1895", "at": "p. 199" }]
+      },
+      {
+        "text": "Steve Myers thinks that Breuer’s house had stayed with Jung without his knowing where he had got it. There is a word for that, cryptomnesia, and Jung had written about it himself in his thesis of 1902. “How often it misleads the investigator, the author or the composer into believing his ideas original, whilst the critic quite well recognises their source!”",
+        "cites": [{ "s": "myers2009", "at": "abstract" }, { "s": "cp1920", "at": "ch. I, section The Unconscious Additional Creative Work" }]
+      }
+    ],
+    "question": "Which of your best ideas did you get from someone else?",
+    "further": [
+      { "s": "breuer1895", "note": "In German. Chapter III, by Breuer alone." },
+      { "s": "myers2009", "note": "The case for borrowing. Behind a paywall, sadly." },
+      { "s": "cp1920", "note": "Chapter I. Jung goes on to catch Nietzsche at it, in Zarathustra." }
+    ]
+  },
+  {
+    "id": "skulls",
+    "title": "Whose skulls?",
+    "grade": "account",
+    "body": [
+      {
+        "text": "It was the skulls that Freud wanted to talk about. Whose were they? There had to be a wish behind them that someone was dead. Jung was sure that this was wrong, by his own account, and gave an answer that would do. “My wife and my sister-in-law”, he said. “After all, I had to name someone whose death was worth the wishing!”",
+        "cites": [{ "s": "saban2019", "at": "pp. 91 and 95" }]
+      },
+      {
+        "text": "So the dream comes with a lie, and it is the dreamer who tells us so. He gives a whole list of reasons. He wanted to hear what Freud thought, he didn’t feel up to a quarrel, he was afraid of losing a friend. The longer the list gets, Mark Saban remarks, the less it convinces.",
+        "cites": [{ "s": "saban2019", "at": "p. 95" }]
+      },
+      {
+        "text": "D. W. Winnicott, a psychoanalyst, reviewed the memoir and thought that Jung was never more of one piece than when he told that lie: “the nearest he came to a unit self”. Now he had somewhere to hide things. Saban sees the opposite, a step back to the boy with a secret he could tell nobody. From then on, he writes, the conversation that mattered took place inside Jung only.",
+        "cites": [{ "s": "saban2019", "at": "p. 101" }]
+      }
+    ],
+    "question": "When did you last give the answer that was wanted, and what was the real one?",
+    "further": [
+      { "s": "saban2019", "note": "Pages 91 to 101." },
+      { "s": "lu2012", "note": "The dream as Jung wrote it down, skulls included." }
+    ]
+  }
+]

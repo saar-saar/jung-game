@@ -28,7 +28,7 @@ const mayShare = (a: Action, b: Action) => (a === 'look' && b === 'jump') || (a 
 /** Keys that belong to the browser or to the panels. */
 const RESERVED = /^(Escape|Tab|Backspace|Delete|F\d+|Meta.*|Control.*|Alt.*|ContextMenu|CapsLock|PrintScreen|)$/;
 
-/** Below ground a shared key jumps, so looking needs one of its own as well. */
+/** In a dream, seen from the side, a shared key jumps, so looking needs one of its own as well. */
 export const lookBelow = (keys: Keys) => keys.look.find((c) => c && !keys.jump.includes(c));
 
 export type Outcome =

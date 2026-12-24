@@ -57,6 +57,8 @@ export const ON_LAKE: Record<string, { x: number; y: number; label?: [number, nu
   shore: { x: 82, y: 24, label: [68, 9] },
   kusnacht: { x: 130, y: 21, label: [114, 2] },
   below: { x: 143, y: 33, label: [124, 37] },
+  // you're asleep at the hospital
+  dream: { x: 32, y: 24, label: [20, 38] },
   upper: { x: 184, y: 25 },
   bollingen: { x: 219, y: 27, label: [199, 5] },
 };

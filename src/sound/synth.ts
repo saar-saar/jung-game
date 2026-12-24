@@ -127,7 +127,7 @@ export class Synth {
   room(id: TuneId, to: AudioNode) {
     const t = TUNES[id];
     const soft = this.filter('lowpass', id === 'below' ? 1500 : id === 'ward' ? 2600 : 3000, 0.3, to);
-    const input = this.gain({ path: 1, ward: 1.6, house: 1.15, below: 0.75, tower: 0.75 }[id], soft);
+    const input = this.gain({ path: 1, ward: 1.6, house: 1.15, below: 0.75, dream: 1.3, tower: 0.75 }[id], soft);
     const echo = this.ctx.createDelay(3);
     echo.delayTime.value = t.beat * (t.beats === 3 ? 1 : 1.5);
     const back = this.gain(0.35, echo);

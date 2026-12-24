@@ -148,7 +148,7 @@ export const burgholzli: Place = {
         'W_______l_W___rrr___W_________W',
         'WWWWWWWWWWW_________WWWWWWWWWWW',
         'WMMvMMvMMMW___rrr___WMMMvMvMMMW',
-        'Wsas_ff_ffW_________W_________W',
+        'Wsas_ff_ffW_________W______z__W',
         'W_________W___rrr___W____h____W',
         'W__t__________________________W',
         'W__c___m__Wp_______pW_________W',
@@ -164,9 +164,10 @@ export const burgholzli: Place = {
         '9': { tile: 'Q', thing: { kind: 'entry', id: 'sun' } },
         e: { tile: 'L', thing: { kind: 'entry', id: 'preface' } },
         a: { tile: 's', thing: { kind: 'entry', id: 'spielrein' } },
+        z: { tile: 'β', thing: { kind: 'descent', to: 'dream' } },
         h: {
           tile: 'c',
-          thing: { kind: 'say', lines: ['An empty room. Someone has turned the chair to face the window.', 'Which of your own rooms do you avoid?'] },
+          thing: { kind: 'say', lines: ['A room nobody uses. Someone has turned the chair to face the window.', 'Which of your own rooms do you avoid?'] },
         },
         l: {
           tile: '_',
@@ -176,6 +177,8 @@ export const burgholzli: Place = {
             lines: [
               'You can sit down at the desk if you like. The words don’t bite.',
               'I’ve been on both sides of that table. I prefer holding the watch.',
+              'If you’re tired, there’s a bed made up in the far room.',
+              'People lie down for a minute. An hour later they come out looking as if they’ve been walking.',
             ],
           },
         },

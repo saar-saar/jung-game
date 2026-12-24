@@ -1,6 +1,7 @@
 /**
  * Plays every combination of keys through the real physics, a tenth of a second at a time, and records which
- * squares can be stood on and from which of them the way out can still be reached.
+ * squares can be stood on and from which of them the way out can still be reached. A slab in the floor is either shut or
+ * open for the whole search.
  */
 import { bodyAt, cellOf, step, type Body, type Held } from '../src/modes/body.ts';
 import type { Level } from '../src/world/level.ts';
@@ -10,7 +11,8 @@ const MOVES: Partial<Held>[] = [
   {}, { left: true }, { right: true }, { up: true }, { down: true }, { jump: true }, { left: true, jump: true }, { right: true, jump: true },
 ];
 const FRAME = 1 / 120;
-export function search(level: Level) {
+export function search(level: Level, open = false) {
+  level.open = open;
   const { cellAt, plan: { start } } = level;
   const from = bodyAt(start.x, start.y, start.climbing);
   const wayOut = (b: Body) => level.markAt(...cellOf(b))?.thing.kind === 'door';

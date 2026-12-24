@@ -1,7 +1,7 @@
 # Still to check
 
 ## Read only as an abstract
-Of the 56 entries, two rest on abstracts alone: Emma Jung’s desk and, in Bollingen, A house without a telephone. The others below use an abstract for part of what they say, and only for what it says itself. That is not always safe. Launer’s abstract finds “little evidence” for a long affair between Jung and Spielrein; the article behind it describes an affair of five months and its aftermath.
+Of the 64 entries, three rest on abstracts alone: Emma Jung’s desk, in Bollingen A house without a telephone, and in the dreamt house Upside down. The others below use an abstract for part of what they say, and only for what it says itself. That is not always safe. Launer’s abstract finds “little evidence” for a long affair between Jung and Spielrein; the article behind it describes an affair of five months and its aftermath.
 
 ### Burghölzli
 
@@ -46,6 +46,17 @@ Of the 56 entries, two rest on abstracts alone: Emma Jung’s desk and, in Bolli
 | Knox 2026 | What he saw in 1944 | |
 | Elms 1994 | Whose book is this? | The study itself. We know its findings through Saban. |
 
+### The dreamt house
+
+| Source | Used in | What to look for |
+|---|---|---|
+| Jones 2007 (free at Cardiff University, but the site asks for a check that you are human) | Three paintings of one house | What exactly differs between the tellings. The page only says that they differ, and could show it. |
+| Myers 2009 | Three paintings of one house, Under the cellar, The house was already there | Whether he claims that Jung had read Breuer’s passage, or only that he may have. What Freud believed about inheritance, in Freud’s words. |
+| Huskinson 2012 | Upside down | Jung’s passage of 1934 and Bachelard’s version of it, next to each other |
+| Domino 1976 | What are dreams for? | How strong the connections were |
+| Roesler 2020 | What are dreams for? (further reading) | |
+| Breuer 1895, p. 199 | The house was already there | The words were read; the page number is illegible in the text of the scan and was counted from the pages around it. |
+
 ## Our own arithmetic
 The sums in “Three packets” are not from a source. Each of fifty combinations has a chance of 16 in 360, which gives Müller’s 4.4 per cent, and they are treated as independent of each other. Real horoscopes are not: Venus is never far from the sun, and an ascendant always has its descendant opposite. The chances for the highest of fifty (6, 0.3 and 80 in 100) are therefore approximate. Someone who knows statistics should look at the page, `src/chance.ts` and the text in `src/ui/chance.ts`.
 
@@ -65,6 +76,9 @@ We did not open the book itself, only the article that quotes it. The game names
 |---|---|
 | *Memories, Dreams, Reflections* (the haunted house) | Owens’s introduction to the Seven Sermons |
 | The Red Book (“Your Hell …”) | Shamdasani 2021, p. 170 |
+| *Memories, Dreams, Reflections* (the house, its meaning) | Lu 2012, pp. 6–7 |
+| *Memories, Dreams, Reflections* (Freud’s authority, the skulls); Winnicott’s review of it | Saban 2019, pp. 91, 95 and 101 |
+| Jung on dreams, 1934 (§ 330) and 1961 (§ 507) | Zhu 2013, sections 3 and 4 |
 | The 1925 seminar | Schaller 2019, p. 11; Shamdasani 2021, p. 169 |
 | Freud and Jung, letters of December 1912 and January 1913 | Doran 2017 |
 | Jung to Spielrein, 1 December 1908 | Launer 2015 |

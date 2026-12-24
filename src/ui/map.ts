@@ -18,7 +18,7 @@ export interface Known {
   read: string[];
   /** People and remarks met. */
   met: string[];
-  /** Whether the visitor has been below. Until then the map says nothing about it. */
+  /** The levels the visitor has been in. Until then the map only says that a room leads somewhere. */
   down: string[];
   here: { map: string; x: number; y: number };
 }
@@ -89,6 +89,7 @@ export function openMap(view: MapView, known: Known, palette: Palette, touch: bo
           ? [h('li', null, h('button', { type: 'button', class: 'title', 'data-id': s.key, onclick: () => go(s.key) }, h('span', { class: 'nr read' }, String(i + 1)), h('span', null, entries.get(s.key)!.title), mark(s.key)))]
           : []))),
         missing.length > 0 && h('p', { class: 'quiet' }, `Not read yet: ${andList(missing)}`),
+        room.down && !known.down.includes(room.down) && h('p', { class: 'quiet way' }, 'Something in here leads somewhere you haven’t been.'),
         asides.length > 0 && h('details', null, h('summary', null, 'Heard and noticed here'), asides.map((w) => h('p', null, speaker(w) && h('b', null, `${speaker(w)}: `), linesOf(w))))));
   };
   const byPlace = () => areas.map((a) => h('section', { id: `area-${a.id}` }, h('h3', null, a.name), a.rooms.map((r) => roomBlock(a, r))));

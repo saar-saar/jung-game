@@ -3,7 +3,7 @@ import { h, openSheet } from './dom.ts';
 
 const DOES: Record<Action, string> = {
   up: 'Walk or climb up', down: 'Walk or climb down', left: 'Walk left', right: 'Walk right',
-  look: 'Look at something', jump: 'Jump, below ground', map: 'Open the map', notebook: 'Open the notebook',
+  look: 'Look at something', jump: 'Jump, in a dream', map: 'Open the map', notebook: 'Open the notebook',
 };
 const SIZES = ['Normal', 'Large', 'Larger', 'Largest'];
 const MOTION: Record<Motion, string> = { device: 'As my device says', less: 'Less', full: 'All of it' };
@@ -17,7 +17,7 @@ interface Hooks {
 }
 
 export function openSettings(settings: Settings, hasKeys: boolean, hooks: Hooks, onClose: () => void) {
-  const status = h('p', { class: 'status', role: 'status' }, 'Click a key to change it. Escape can’t be changed: it closes a page, and below ground it wakes you up.');
+  const status = h('p', { class: 'status', role: 'status' }, 'Click a key to change it. Escape can’t be changed: it closes a page, and in a dream it wakes you up.');
 
   /* ---- sound ---- */
   const volumes = ([['music', 'Music', ''], ['air', 'Surroundings', 'water, birds, the fire'], ['small', 'Small sounds', 'steps, doors, voices']] as const).map(([key, name, what]) => {
@@ -91,7 +91,7 @@ export function openSettings(settings: Settings, hasKeys: boolean, hooks: Hooks,
       status.textContent = emptying ? `“${DOES[action]}” is now on ${keysFor(settings, action)}.`
         : `${name}: ${DOES[action].toLowerCase()}.${o.moved.map((m) => ` “${DOES[m]}” is now on ${keysFor(settings, m)}.`).join('')}`;
     } else if (o.why === 'reserved') status.textContent = `${e.key} can’t be used. It belongs to the browser, or it closes pages.`;
-    else if (o.why === 'blind') status.textContent = 'Below ground a shared key jumps. Looking needs one that does nothing else.';
+    else if (o.why === 'blind') status.textContent = 'In a dream a shared key jumps. Looking needs one that does nothing else.';
     else status.textContent = emptying ? 'Every action needs at least one key.' : `${name} is the only key for “${DOES[o.action]}”. Give that another one first.`;
     stop();
   };

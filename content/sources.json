@@ -1191,5 +1191,108 @@
     "access": "paid",
     "checked": "unopened",
     "checkedOn": "2026-12-24"
+  },
+  "breuer1895": {
+    "author": "Josef Breuer and Sigmund Freud",
+    "title": "Studien über Hysterie",
+    "detail": "Leipzig and Vienna: Franz Deuticke, 1895. In German",
+    "year": 1895,
+    "url": "https://archive.org/details/StudienZurHysterie",
+    "where": "Internet Archive",
+    "access": "free",
+    "textUrl": "https://archive.org/stream/StudienZurHysterie/Freud_1895_Hysterie_djvu.txt",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "lu2012": {
+    "author": "Kevin Lu",
+    "title": "Jung, History and His Approach to the Psyche",
+    "detail": "Journal of Jungian Scholarly Studies 8, no. 9 (2012)",
+    "year": 2012,
+    "url": "https://repository.essex.ac.uk/9752/",
+    "where": "University of Essex repository",
+    "access": "free",
+    "textUrl": "https://repository.essex.ac.uk/9752/1/Lu-2012.pdf",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "myers2009": {
+    "author": "Steve Myers",
+    "title": "The cryptomnesic origins of Jung’s dream of the multi-storeyed house",
+    "detail": "Journal of Analytical Psychology 54 (2009), pp. 513–531",
+    "year": 2009,
+    "url": "https://doi.org/10.1111/j.1468-5922.2009.01800.x",
+    "where": "Publisher’s page",
+    "access": "paid",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "jones2007": {
+    "author": "Raya A. Jones",
+    "title": "A Discovery of Meaning: The Case of C. G. Jung’s House Dream",
+    "detail": "Culture & Psychology 13 (2007), pp. 203–230",
+    "year": 2007,
+    "url": "https://doi.org/10.1177/1354067x07076596",
+    "where": "Publisher’s page",
+    "access": "paid",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "huskinson2012": {
+    "author": "Lucy Huskinson",
+    "title": "Housing Complexes: Redesigning the house of psyche in light of a curious mistranslation of C. G. Jung appropriated by Gaston Bachelard",
+    "detail": "International Journal of Jungian Studies 5 (2013), pp. 64–80, online 2012",
+    "year": 2012,
+    "url": "https://doi.org/10.1080/19409052.2012.679744",
+    "where": "Publisher’s page",
+    "access": "paid",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "domino1976": {
+    "author": "George Domino",
+    "title": "Compensatory aspects of dreams: An empirical test of Jung’s theory",
+    "detail": "Journal of Personality and Social Psychology 34 (1976), pp. 658–662",
+    "year": 1976,
+    "url": "https://doi.org/10.1037/0022-3514.34.4.658",
+    "where": "Publisher’s page",
+    "access": "paid",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "zhu2013": {
+    "author": "Caifang Zhu",
+    "title": "Jung on the Nature and Interpretation of Dreams: A Developmental Delineation with Cognitive Neuroscientific Responses",
+    "detail": "Behavioral Sciences 3 (2013), from p. 662",
+    "year": 2013,
+    "url": "https://doi.org/10.3390/bs3040662",
+    "where": "Publisher’s page",
+    "access": "free",
+    "textUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4217604/fullTextXML",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
+  },
+  "roesler2020": {
+    "author": "Christian Roesler",
+    "title": "Jungian theory of dreaming and contemporary dream research – findings from the research project ‘Structural Dream Analysis’",
+    "detail": "Journal of Analytical Psychology 65 (2020), pp. 44–62",
+    "year": 2020,
+    "url": "https://doi.org/10.1111/1468-5922.12566",
+    "where": "Publisher’s page",
+    "access": "free",
+    "checked": "abstract",
+    "checkedOn": "2026-12-24"
+  },
+  "roesler2023": {
+    "author": "Christian Roesler and Daniel Widmer",
+    "title": "Amalia Revisited—A Reanalysis of Amalia’s Dreams with the Method Structural Dream Analysis",
+    "detail": "Brain Sciences 13 (2023), no. 796",
+    "year": 2023,
+    "url": "https://doi.org/10.3390/brainsci13050796",
+    "where": "Publisher’s page",
+    "access": "free",
+    "textUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10216061/fullTextXML",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
   }
 }

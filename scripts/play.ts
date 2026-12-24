@@ -1,6 +1,6 @@
 /**
  * Plays the built game in a real browser: walks with key presses, opens every entry, talks to everyone, takes the word
- * test, goes down into the descent and comes out both ways, finds things back on the map, and repeats the essentials on
+ * test, goes into both dreams and comes out both ways, finds things back on the map, and repeats the essentials on
  * a phone. Also listens to the real output, changes the settings, and tries the largest text on a phone.
  * Screenshots go to shots/.
  */
@@ -8,6 +8,7 @@ import { createRequire } from 'node:module';
 import { mkdirSync } from 'node:fs';
 import { WORDS } from '../src/association.ts';
 import type { Facing } from '../src/art/people.ts';
+import type { Level, Placed } from '../src/world/level.ts';
 import { LEVELS } from '../src/world/levels.ts';
 import { PLACES } from '../src/world/places.ts';
 import { isWay, type Sight, type WorldMap } from '../src/world/types.ts';
@@ -233,8 +234,8 @@ async function goDown() {
   await page.context().close();
 }
 
-/** Every figure below, then out through the monster. */
-async function visitBelow() {
+/** How the title looks when you left off in Küsnacht, or below. */
+async function titles() {
   const gate = reachable.find((r) => r.spot.map.id === 'garden')!;
   for (const [name, at] of [['title-kusnacht', { map: 'garden', x: gate.spot.x, y: gate.spot.y }], ['title-below', { map: 'below', x: 14, y: 10 }]] as const) {
     const page = await open(wide, { read: [], notebook: '', at: { ...at, facing: 'down' } });
@@ -242,16 +243,19 @@ async function visitBelow() {
     await page.screenshot({ path: shot(name) });
     await page.context().close();
   }
-  for (const m of LEVELS[0].placed) {
-    if (m.thing.kind === 'door') continue;
-    const page = await open(wide, { read: [], notebook: '', at: { map: 'below', x: m.x, y: m.y, facing: 'down' } });
+}
+
+/** Every figure in the levels seen from the side, some of them out through the monster. */
+async function visitFigures(list: { level: Level; mark: Placed }[]) {
+  for (const { level, mark: m } of list) {
+    const page = await open(wide, { read: [], notebook: '', at: { map: level.id, x: m.x, y: m.y, facing: 'down' } });
     await page.click('#start');
-    await isAt(page, `^below:${m.x},${m.y}:.*still$`, `below "${m.ch}": starts where it was saved`);
-    await page.waitForTimeout(350);
-    if (['2', '3', '4', '5', '6', '8', 'a', 'd'].includes(m.ch)) await page.screenshot({ path: shot(`below-${m.ch}`) });
+    await isAt(page, `^${level.id}:${m.x},${m.y}:.*still$`, `${level.id} "${m.ch}": starts where it was saved`);
+    await page.waitForTimeout(level.layerAt(m.y).light ? 1100 : 350);
+    await page.screenshot({ path: shot(`${level.id}-${m.ch}`) });
     await page.keyboard.press('Enter');
-    await seeThrough(page, m.thing as Sight, `below "${m.ch}"`, 'Space');
-    if (m.ch === '8') {
+    await seeThrough(page, m.thing as Sight, `${level.id} "${m.ch}"`, 'Space');
+    if (m.ch === '8' && level.id === 'below') {
       await page.keyboard.down('ArrowRight');
       await isAt(page, '^garden:', 'walks out through the monster');
       await page.keyboard.up('ArrowRight');
@@ -260,6 +264,60 @@ async function visitBelow() {
     }
     await page.context().close();
   }
+}
+
+/** Lies down at the hospital, wakes up in bed; opens the slab in the cellar, climbs down and leaves through the light. */
+async function lieDown() {
+  const page = await open(wide, { read: [], notebook: '', at: { map: 'upstairs', x: 27, y: 10, facing: 'up' } });
+  await page.click('#start');
+  await page.keyboard.press('m');
+  check((await page.locator('.way').count()) === 2, 'map: says which two rooms lead somewhere new');
+  check((await page.locator('#area-dream').count()) === 0, 'map: does not say where');
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('dialog', { state: 'detached' });
+  await page.screenshot({ path: shot('bed') });
+  await page.keyboard.down('ArrowUp');
+  await isAt(page, '^dream:6,16:', 'lies down');
+  check(/^running:dream:\d+:clock:/.test(await heard(page)), `sound: the dreamt house has its own music, not ${await heard(page)}`);
+  await page.keyboard.up('ArrowUp');
+  await page.waitForTimeout(500);
+  await page.screenshot({ path: shot('dream-arrive') });
+  await page.keyboard.down('ArrowLeft');
+  await isAt(page, '^upstairs:27,10:', 'gets up again beside the bed');
+  await page.keyboard.up('ArrowLeft');
+  await isAt(page, 'still$', 'stands up');
+  await page.keyboard.press('m');
+  check((await page.locator('.way').count()) === 1, 'map: one room left that leads somewhere new');
+  check((await page.locator('#area-dream').count()) === 1, 'map: shows the house once you have been there');
+  await page.screenshot({ path: shot('map-dream') });
+  await page.context().close();
+
+  const down = await open(wide, { read: [], notebook: '', at: { map: 'dream', x: 28, y: 34, facing: 'down' } });
+  await down.click('#start');
+  await down.waitForTimeout(400);
+  await down.keyboard.down('ArrowDown');
+  await down.waitForTimeout(500);
+  await down.keyboard.up('ArrowDown');
+  check((await at(down)).startsWith('dream:28,34:'), 'the slab is shut at first');
+  await down.keyboard.press('Enter');
+  for (let i = 0; i < 2; i++) await down.keyboard.press('Space');
+  await down.waitForTimeout(100);
+  await down.screenshot({ path: shot('dream-open') });
+  await down.keyboard.down('ArrowDown');
+  await isAt(down, '^dream:28,39:.*still', 'climbs down through the open slab');
+  await down.keyboard.up('ArrowDown');
+  await down.waitForTimeout(700);
+  await down.screenshot({ path: shot('dream-under') });
+  await down.keyboard.down('ArrowLeft');
+  await isAt(down, '^dream:1[0-2],4[1-3]:', 'drops into the lowest cave');
+  await down.keyboard.up('ArrowLeft');
+  await down.reload();
+  await down.click('#start');
+  await isAt(down, '^dream:1[0-9],4[13]:', 'wakes in the cave after a reload');
+  await down.keyboard.down('ArrowRight');
+  await isAt(down, '^upstairs:27,10:', 'leaves through the light and is back beside the bed');
+  await down.keyboard.up('ArrowRight');
+  await down.context().close();
 }
 
 /** What you've read can be found back: by searching, by place and by time. */
@@ -275,7 +333,8 @@ async function findBack() {
   await page.keyboard.press('Escape');
   await page.keyboard.press('m');
   check((await page.locator('.room .title').count()) === 3, 'map: lists the three pages read');
-  check((await page.locator('.plan .nr').count()) === entries.length, 'map: every page has its number on a plan');
+  const dreamt = LEVELS.find((l) => l.id === 'dream')!.placed.filter((m) => m.thing.kind === 'entry').length;
+  check((await page.locator('.plan .nr').count()) === entries.length - dreamt, 'map: every page has its number on a plan, except in the dream not yet dreamt');
   check((await page.locator('.plan .nr.read').count()) === 3, 'map: three numbers are filled in');
   check((await page.locator('#area-below').count()) === 1, 'map: shows the descent to someone who has read something there');
   check((await page.locator('.you').count()) === 1, 'map: shows where you are');
@@ -420,7 +479,7 @@ async function otherwise() {
   check((await key('Look at something', 0, 'j')) === 'J: look at something.', `keys: says what J does now, not "${await says()}"`);
   check((await key('Open the map', 0, 'n'))!.includes('“Open the notebook” is now on M'), `keys: two actions trade keys, not "${await says()}"`);
   check((await key('Look at something', 1, 'Escape')) === 'Left as it was.' && await page.locator('.settings').isVisible(), 'keys: Escape cancels and leaves the panel open');
-  check((await key('Look at something', 1, 'Space'))!.includes('Below ground a shared key jumps') === false, 'keys: Space can come back as a second key');
+  check((await key('Look at something', 1, 'Space'))!.includes('In a dream a shared key jumps') === false, 'keys: Space can come back as a second key');
   check((await key('Jump', 1, 'j'))!.includes('Looking needs one'), `keys: keeps a way to look below ground, not "${await says()}"`);
   check((await key('Open the map', 1, 'F5'))!.includes('can’t be used'), 'keys: leaves the browser its own');
   await page.screenshot({ path: shot('settings-keys') });
@@ -500,8 +559,10 @@ async function largest() {
 }
 
 const part = Math.ceil(things.length / 4);
-const results = await Promise.allSettled([walkThrough(), boatAndPackets(), goDown(), visitBelow(), findBack(), phone(), listenIn(), otherwise(), largest(), ...[0, 1, 2, 3].map((i) => visitEverything(things.slice(i * part, (i + 1) * part)))]);
+const figures = LEVELS.flatMap((level) => level.placed.filter((m) => m.thing.kind !== 'door').map((mark) => ({ level, mark })));
+const results = await Promise.allSettled([walkThrough(), boatAndPackets(), goDown(), lieDown(), titles(), findBack(), phone(), listenIn(), otherwise(), largest(), ...[0, 1, 2, 3].map((i) => visitEverything(things.slice(i * part, (i + 1) * part))),
+  ...[0, 1, 2].map((i) => visitFigures(figures.filter((_, n) => n % 3 === i)))]);
 for (const r of results) if (r.status === 'rejected') problems.push(String(r.reason));
 await browser.close();
 if (problems.length) { console.error(`Playthrough found problems:\n${problems.map((p) => `  - ${p}`).join('\n')}`); process.exit(1); }
-console.log(`Playthrough passed: ${things.length + LEVELS.flatMap((l) => l.placed).filter((m) => m.thing.kind !== 'door').length} things visited, word test and packets completed, the boat taken both ways, descent entered and left both ways, pages found back on the map, phone and largest text checked, sound heard and silenced, keys changed.`);
+console.log(`Playthrough passed: ${things.length + figures.length} things visited, word test and packets completed, the boat taken both ways, both dreams entered and left both ways, pages found back on the map, phone and largest text checked, sound heard and silenced, keys changed.`);

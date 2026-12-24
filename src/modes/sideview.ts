@@ -3,14 +3,16 @@ import { EGA, EGA_SHADES } from '../art/ega.ts';
 import { gradeMark } from '../art/marks.ts';
 import type { Pixels } from '../art/pixels.ts';
 import type { Grade } from '../content-types.ts';
-import type { Door, Layer, Level, Placed } from '../world/level.ts';
+import type { Door, Layer, Level, Look, Placed } from '../world/level.ts';
 import type { Effect, Ground } from '../sound/synth.ts';
 import type { Sight } from '../world/types.ts';
 import { BODY_H, bodyAt, CELL, cellOf, centre, holds, step, type Body, type Held } from './body.ts';
 import { bobAt, drawTag } from './marks.ts';
+import { Dark } from './dark.ts';
 
 const STEP_S = 1 / 120;
 const REACH = 22;
+const UNDERFOOT: Record<Look, Ground> = { stage: 'wood', cellar: 'wood', deep: 'stone', attic: 'wood', salon: 'wood', hall: 'stone', vault: 'stone', cave: 'path' };
 
 interface Hooks {
   onThing(thing: Sight): void;
@@ -38,6 +40,7 @@ export class SideView {
   private walked = 0;
   private view = { x: 0, y: 0, set: false };
   private readonly pictures = new Map<string, HTMLCanvasElement>();
+  private readonly dark = new Dark();
 
   constructor(level: Level, hooks: Hooks) {
     this.hooks = hooks;
@@ -53,12 +56,15 @@ export class SideView {
   /** Goes in at the beginning, or at a square remembered from last time if it can still be stood on. */
   enter(level: Level, at?: { x: number; y: number }) {
     this.level = level;
+    // Whoever slept below the slab has already opened it.
+    level.open = !!at && at.y > level.rows.findIndex((r) => r.includes('S'));
     const known = at && level.cellAt(at.x, at.y) === 'air' && holds(level.cellAt, at.x, at.y + 1) && level.markAt(at.x, at.y)?.thing.kind !== 'door';
     this.body = known ? bodyAt(at.x, at.y) : this.beginning();
     this.fade = 1;
     this.leaving = null;
     this.view.set = false;
     this.layer = level.layerAt(cellOf(this.body)[1]);
+    this.dark.set(this.layer.light);
     this.hooks.onLayer(this.layer);
   }
   /** Fades out and leaves by a given way. */
@@ -71,6 +77,7 @@ export class SideView {
 
   update(dt: number, held: Held) {
     this.clock += dt;
+    this.dark.towards(this.layer.light, dt);
     if (this.leaving) {
       this.fade = Math.min(1, this.fade + dt / 260);
       if (this.fade === 1) this.hooks.onOut(this.leaving);
@@ -84,7 +91,7 @@ export class SideView {
     this.walked += Math.abs(this.body.x + this.body.y - before);
     if (Math.floor(this.walked / 18) > paces) {
       if (this.body.climbing) this.hooks.onSound('rung');
-      else if (this.body.ground && ground) this.hooks.onStep(this.layer.look === 'deep' ? 'stone' : 'wood');
+      else if (this.body.ground && ground) this.hooks.onStep(UNDERFOOT[this.layer.look]);
     }
     if ((ground || climbing) && !this.body.ground && this.body.vy < -60) this.hooks.onSound('jump');
     if (!ground && !climbing && this.body.ground && vy > 120) this.hooks.onSound('land');
@@ -96,21 +103,24 @@ export class SideView {
   }
 
   /** The nearest thing within arm's reach. */
-  ahead(): Sight | undefined {
+  ahead() { return this.beside()?.thing as Sight | undefined; }
+  private beside(): Placed | undefined {
     if (this.body.climbing) return;
     const [bx, by] = centre(this.body);
-    let best: Sight | undefined;
+    let best: Placed | undefined;
     let least = REACH;
     for (const m of this.level.placed) {
-      if (m.thing.kind === 'door') continue;
+      if (m.thing.kind === 'door' || (m.lifts && this.level.open)) continue;
       const [dx, dy] = [Math.abs(m.x * CELL + CELL / 2 - bx), Math.abs(m.y * CELL + CELL / 2 - by)];
-      if (dy < 18 && dx < least) { least = dx; best = m.thing; }
+      if (dy < 18 && dx < least) { least = dx; best = m; }
     }
     return best;
   }
   act() {
-    const thing = this.busy ? undefined : this.ahead();
-    if (thing) this.hooks.onThing(thing);
+    const mark = this.busy ? undefined : this.beside();
+    if (!mark) return;
+    this.hooks.onThing(mark.thing as Sight);
+    if (mark.lifts) { this.level.open = true; this.hooks.onSound('gate'); }
   }
 
   private picture(name: string, make: () => Pixels, palette: readonly string[] = EGA) {
@@ -126,7 +136,7 @@ export class SideView {
   }
 
   draw(ctx: CanvasRenderingContext2D, w: number, h: number) {
-    const level = this.picture(`scene/${this.level.id}`, () => scene(this.level));
+    const level = this.picture(`scene/${this.level.id}/${this.level.open}`, () => scene(this.level));
     const [bx, by] = centre(this.body);
     // Centred when the window is larger than the level, otherwise following the player.
     const aim = (p: number, view: number, size: number, room = 0) => (size + room <= view ? (size - room - view) / 2 : Math.max(-room, Math.min(size - view, p - view / 2)));
@@ -143,7 +153,7 @@ export class SideView {
 
     const paint = (m: Placed) => {
       if (!m.figure) return;
-      const name = m.figure;
+      const name = m.lifts && this.level.open ? 'slab' : m.figure;
       const img = this.picture(name, () => figure(name));
       const [x, y] = placeOf({ w: img.width, h: img.height }, m.x, m.y, m.aside);
       ctx.drawImage(img, x - cx, y - cy);
@@ -157,6 +167,7 @@ export class SideView {
     if (this.body.facing < 0 && !this.body.climbing) { ctx.translate(px * 2 + 16, 0); ctx.scale(-1, 1); }
     ctx.drawImage(img, px, py);
     ctx.restore();
+    this.dark.draw(ctx, w, h, { cx, cy, x: bx, y: by }, this.level.lights);
 
     const near = this.ahead();
     for (const m of this.level.placed) {

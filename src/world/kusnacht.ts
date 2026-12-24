@@ -25,7 +25,7 @@ export const kusnacht: Place = {
         '#...............=.........,.....#',
         '#.,....,........=...............#',
         'k===============================q',
-        '#...............=......,........#',
+        '#...............=h.....,........#',
         '#..T....,.......=...........T...#',
         '#.....1.........=.......RRRRR...#',
         '#.......j..,....=....,..RRRRR.,.#',
@@ -45,11 +45,12 @@ export const kusnacht: Place = {
         1: { tile: 'Y', thing: { kind: 'entry', id: 'march1917' } },
         2: { tile: '+', thing: { kind: 'entry', id: 'october1913' } },
         g: { tile: '!', thing: { kind: 'say', lines: ['A long bone on the shingle, worn smooth.', 'Was it here before you came, or did you bring it?'] } },
+        h: { tile: 'P', thing: { kind: 'say', lines: ['House. Boathouse. Lake.', 'Behind the word boathouse, someone has scratched an arrow that points straight down.'] } },
         j: {
           tile: '.',
           thing: {
             kind: 'person', name: 'Man with a rake', facing: 'left', look: { hair: 0, coat: 1, legs: 0, hat: true },
-            lines: ['Every autumn I clear the lawn, and every autumn the trees take it as a challenge.', 'Go in if you like. The door is open. It’s the leaving that takes people a while.'],
+            lines: ['Every autumn I clear the lawn, and every autumn the trees take it as a challenge.', 'Go in if you like. The door is open. It’s the leaving that takes people a while.', 'The boathouse I leave to itself. There’s a hatch in the floor there. I shut it every evening, and every morning it’s open.'],
           },
         },
       },
