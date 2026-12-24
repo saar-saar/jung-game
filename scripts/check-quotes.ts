@@ -1,11 +1,43 @@
-/** Downloads each quotable source and confirms every quotation is really in it. Needs the network. */
+/**
+ * Downloads each quotable source and confirms every quotation is really in it. Needs the network, and pdftotext for PDFs.
+ * Texts are kept for a week in node_modules/.cache/sources; delete that folder to fetch them again.
+ */
+import { createHash } from 'node:crypto';
+import { spawnSync } from 'node:child_process';
+import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { quotesIn } from '../src/content-rules.ts';
 import type { Paragraph } from '../src/content-types.ts';
 import { entries, sources } from './load-content.ts';
 
 /** Letters and digits only, so scanning noise, hyphenation and italics marks don't matter. */
 const flat = (s: string) =>
-  s.replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;|&#\d+;/gi, ' ').normalize('NFKD').toLowerCase().replace(/[^a-z0-9]/g, '');
+  s.replace(/&[a-z]+;|&#\d+;/gi, ' ').normalize('NFKD').toLowerCase().replace(/[^a-z0-9]/g, '');
+
+const cache = new URL('../node_modules/.cache/sources/', import.meta.url);
+mkdirSync(cache, { recursive: true });
+const WEEK = 7 * 24 * 3600e3;
+
+/** The text of a page or PDF. */
+async function read(id: string, url: string) {
+  const file = new URL(`${id}-${createHash('sha1').update(url).digest('hex').slice(0, 8)}.txt`, cache);
+  if (existsSync(file) && Date.now() - statSync(file).mtimeMs < WEEK) return readFileSync(file, 'utf8');
+  const get = () => fetch(url, { signal: AbortSignal.timeout(50_000) }).then(async (res) => {
+    if (!res.ok) throw new Error(`${id}: HTTP ${res.status}`);
+    return { bytes: Buffer.from(await res.arrayBuffer()), type: res.headers.get('content-type') ?? '' };
+  });
+  const text = asText(await get().catch(get));
+  writeFileSync(file, text);
+  return text;
+}
+
+function asText({ bytes, type }: { bytes: Buffer; type: string }) {
+  if (bytes.subarray(0, 4).toString() !== '%PDF') {
+    return /html|xml/.test(type) ? bytes.toString().replace(/<[^>]+>/g, ' ') : bytes.toString();
+  }
+  const out = spawnSync('pdftotext', ['-', '-'], { input: bytes, maxBuffer: 64e6 });
+  if (out.status !== 0) throw new Error(`pdftotext: ${out.error ?? out.stderr}`);
+  return out.stdout.toString();
+}
 
 const wanted = new Map<string, { where: string; quote: string }[]>();
 const jobs: { where: string; quote: string; ids: string[] }[] = [];
@@ -22,11 +54,7 @@ for (const e of entries) {
 }
 const texts = new Map(
   await Promise.all(
-    [...wanted.keys()].map(async (id): Promise<[string, string]> => {
-      const res = await fetch(sources[id].textUrl!, { signal: AbortSignal.timeout(50_000) });
-      if (!res.ok) throw new Error(`${id}: HTTP ${res.status}`);
-      return [id, flat(await res.text())];
-    }),
+    [...wanted.keys()].map(async (id): Promise<[string, string]> => [id, flat(await read(id, sources[id].textUrl!))]),
   ),
 );
 let bad = 0;

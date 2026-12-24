@@ -123,7 +123,7 @@ async function seeThrough(page: any, thing: Sight, where: string, next: string) 
     check((await page.locator('.entry h2').textContent({ timeout: 3000 })) === entry.title, `${thing.id}: opens`);
     check((await page.locator('.entry .sources li').count()) > 0, `${thing.id}: lists sources`);
     check(await page.evaluate(() => { const d = document.querySelector('dialog')!; return d.scrollWidth <= d.clientWidth; }), `${thing.id}: fits its width`);
-    if (['complex', 'shoemaker', 'africa', 'page9', 'presidency', 'october1913', 'philemon', 'types', 'redbook'].includes(thing.id)) await page.screenshot({ path: shot(`entry-${thing.id}`) });
+    if (['complex', 'shoemaker', 'africa', 'page9', 'presidency', 'october1913', 'spielrein', 'sun', 'verdicts', 'toni', 'hero', 'philemon', 'types', 'redbook'].includes(thing.id)) await page.screenshot({ path: shot(`entry-${thing.id}`) });
     await page.keyboard.press('Escape');
     await page.waitForSelector('dialog', { state: 'detached', timeout: 2000 }).catch(() => problems.push(`${thing.id}: Escape should close it`));
     return;

@@ -30,18 +30,23 @@
         "cites": [{ "s": "fordham1915", "at": "Introduction, p. 2" }]
       },
       {
-        "text": "Freud answered with an old joke about a knife. Jung “has changed the hilt, has inserted into it a new blade, and because the same trademark is engraved on it he requires of us that we regard the instrument as the former one”.",
+        "text": "Three months later he wasn’t polite any more. On 18 December 1912 he wrote to Freud: “You go around sniffing out all the symptomatic actions in your vicinity, thus reducing everyone to the level of sons and daughters”. Freud’s answer came on 3 January. He proposed to end all personal relations. “I shall lose nothing by it”.",
+        "cites": [{ "s": "doran2017", "at": "section 1, quoting the letters" }]
+      },
+      {
+        "text": "In print, a year later, Freud used an old joke about a knife. Jung “has changed the hilt, has inserted into it a new blade, and because the same trademark is engraved on it he requires of us that we regard the instrument as the former one”.",
         "cites": [{ "s": "freud1914", "at": "p. 58" }]
       },
       {
-        "text": "Christine Doran reads the quarrel through what the two men felt as much as through what they taught. Rage and anxiety ran high on both sides, and by this account they got into the theories too.",
-        "cites": [{ "s": "doran2017", "at": "abstract" }]
+        "text": "Christine Doran looks for the fear underneath. Twice Freud had fainted in Jung’s presence, in Bremen in 1909 and in Munich in 1912. Jung had once asked to be a son to him and not an equal. By now he had given up his standing with other psychiatrists for Freud, and was afraid of losing psychoanalysis as well.",
+        "cites": [{ "s": "doran2017", "at": "section 4" }]
       }
     ],
     "question": "The last time you fell out with someone over an idea, how much of it was the idea?",
     "further": [
       { "s": "freud1914", "note": "Freud’s version, written while it still hurt. The last part is about Jung." },
       { "s": "fordham1915", "note": "Jung’s version, two years earlier and much more polite." },
+      { "s": "doran2017", "note": "Quotes the angriest letters and asks what both men were afraid of." },
       { "s": "letters", "note": "Jung’s side of the correspondence: 193 letters in German, in his own handwriting." }
     ]
   },
@@ -182,27 +187,32 @@
     "grade": "documented",
     "body": [
       {
-        "text": "Toni Wolff, born in 1888, came to Jung for analysis. She became his assistant, then an analyst herself, and his lover. Her work for him, as Maggy Anthony describes it, was mostly research into the images that were coming up out of his own unconscious.",
+        "text": "Toni Wolff (1888–1953) came to Jung for analysis after her father’s death. He wrote to Freud about her intelligence and her feeling for philosophy and religion, and had her work on the book that came out in 1912. She became an analyst herself, and his lover.",
         "cites": [
-          { "s": "anthony2017b", "at": "abstract" },
+          { "s": "perussolo2025", "at": "pp. 4–5" },
           { "s": "stephens2018", "at": "abstract" },
           { "s": "adams2003", "at": "abstract" }
         ]
       },
       {
-        "text": "Gerhard Wehr credits her with the idea of the Psychological Club in Zurich, where people met to work on this psychology together. The first scholarly book about her appeared in 2017.",
+        "text": "Her diary has her side of it. What he has reached now, she writes, rests on her. He told her that she was his mirror, and all her feeling and thinking went to work for him. She has an effect but no substance. She gave him his life. Now he should give her hers, and be a mirror to her.",
+        "cites": [{ "s": "perussolo2025", "at": "p. 5, quoting the diary" }]
+      },
+      {
+        "text": "She presided over the Psychological Club in Zurich for more than twenty years. Gerhard Wehr says the Club was her idea, and Riccardo Bernardini that she gave the whole theory its second name, complex psychology. When Jung brought out the book of 1912 again, almost forty years later, he thanked his wife for her support in those days. Pedro Perússolo asks why he didn’t mention Toni Wolff.",
         "cites": [
-          { "s": "adams2003", "at": "abstract" },
-          { "s": "stephens2018", "at": "abstract" }
+          { "s": "perussolo2025", "at": "pp. 3 and 5" },
+          { "s": "adams2003", "at": "abstract" }
         ]
       },
       {
-        "text": "What the arrangement cost, and whom, is told differently by different people. Susan Roberts puts her in a line with Helene Preiswerk and Sabina Spielrein: women who guided Jung into the unconscious and whom he then left behind.",
+        "text": "Susan Roberts puts her in a line with Helene Preiswerk and Sabina Spielrein: women who guided Jung into the unconscious and whom he then left behind.",
         "cites": [{ "s": "roberts2020", "at": "abstract" }]
       }
     ],
     "question": "Three people knew this arrangement from the inside. Whose account would you want to read first, and what do you expect it to leave out?",
     "further": [
+      { "s": "perussolo2025", "note": "About what she wrote and not about the affair. In Portuguese, with an English summary." },
       { "s": "stephens2018", "note": "A review of Nan Savage Healy’s biography. A good way to decide whether to read the book." },
       { "s": "roberts2020", "note": "The case against him, argued with some anger." }
     ]
@@ -225,16 +235,14 @@
         "cites": [{ "s": "zfp1934c", "at": "minutes, p. 134; statutes, art. 2, p. 135" }]
       },
       {
-        "text": "That neutrality had been his condition for taking the post, Ann Lammers writes. In 1934 he also worked with a Zurich lawyer, Wladimir Rosenbaum, to soften what the anti-Jewish laws did to German Jewish colleagues. And he wanted his own school to gain ground in Germany, as William Schoenl shows.",
-        "cites": [
-          { "s": "lammers2012", "at": "abstract" },
-          { "s": "schoenl2016", "at": "abstract" }
-        ]
+        "text": "Jung worked the statutes out with Wladimir Rosenbaum, a Jewish lawyer in Zurich. No country could have more than forty per cent of the votes, and German Jews could join directly, without passing through Göring’s society. He objected to the page about Mein Kampf and threatened to resign over it, but he stayed until 1940. In these first years, Giovanni Sorge concludes from the files, he was mainly out to promote his own ideas.",
+        "cites": [{ "s": "sorge2016", "at": "pp. 26, 74, 76 and 77" }]
       }
     ],
     "question": "At what point does staying in the room in order to help become lending the room your name?",
     "further": [
       { "s": "zfp1933", "note": "The issue itself, in German. Jung’s foreword is on page 139, Göring’s call on page 140." },
+      { "s": "sorge2016", "note": "The society’s own files, letter by letter. In German, and the best thing there is on this desk." },
       { "s": "lammers2012", "note": "Works from letters of the 1930s that had not been published before, some of them printed in translation." },
       { "s": "cocks1997", "note": "The history of the whole profession under Nazism. Jung is one figure in it, not the centre." }
     ]
@@ -265,37 +273,39 @@
   },
   {
     "id": "verdicts",
-    "title": "What they concluded",
+    "title": "What the letters say",
     "grade": "disputed",
     "body": [
       {
-        "text": "Criticism came early. In February 1934 Gustav Bally took him on in the Neue Zürcher Zeitung, and Schoenl finds him warier from that spring on, both of the Nazis and of what he said about Jews. Maurice Léon, of a Wall Street law firm, wanted him tried at Nuremberg.",
-        "cites": [
-          { "s": "schoenl2016", "at": "abstract" },
-          { "s": "moriarty2021", "at": "abstract" }
-        ]
+        "text": "The society’s papers are kept at the ETH in Zurich. In May 1933 Jung worried in a letter that his cause might be thrown together with Freud’s, though it was “so antijüdisch wie möglich”, as anti-Jewish as possible. In November 1935 he wrote that the growing persecution of Jews in Germany was making it harder to keep the society going. A month later the Dutch withdrew their offer to host its congress, over the measures against Jews and the muzzling of opinion in Germany. He accused them of political resentment.",
+        "cites": [{ "s": "sorge2016", "at": "p. 74 n. 147; p. 79 n. 170; pp. 79–81" }]
       },
       {
-        "text": "Schoenl and Danielle Peck hold that nobody can maintain he was a Nazi sympathiser after May 1934. For January 1933 to February 1934, they say, one can still argue it either way. By October 1936 he was telling an audience in London worse things about Nazi Germany than he had ever said before.",
+        "text": "The same archive holds letters he wrote for people who had to flee, most of them Jews: testimonials, introductions abroad, requests to the Swiss immigration police. About forty names are known so far. He kept at it into the war.",
+        "cites": [{ "s": "sorge2016", "at": "pp. 97–99" }]
+      },
+      {
+        "text": "In February 1934 Gustav Bally attacked him in the Neue Zürcher Zeitung. By 1935 at the latest Jung had stopped discussing race and psychotherapy in public. Sorge notes that his reasons were not moral ones: the subject was being politicised. In London, in October 1936, he said worse things about Nazi Germany than ever before.",
         "cites": [
-          { "s": "schoenl2012", "at": "abstract" },
+          { "s": "sorge2016", "at": "pp. 84 and 92" },
+          { "s": "schoenl2016", "at": "abstract" },
           { "s": "schoenl2014", "at": "abstract" }
         ]
       },
       {
-        "text": "Daniel Burston puts the question further back. In 1914 Freud wrote that Jung had seemed ready, for his sake, to give up “certain race-prejudices which he had so far permitted himself to indulge”. Jung denied it. Burston holds that his publications, speeches and letters bear Freud out, and finds next to it a warmth that Jung kept for Jewish mystics.",
+        "text": "And the verdict? William Schoenl and Danielle Peck hold that nobody can maintain he was a Nazi sympathiser after May 1934. For January 1933 to February 1934, they say, one can still argue it either way. Daniel Burston finds that his writings bear out what Freud had said in 1914 about his “race-prejudices”, and next to it a warmth that he kept for Jewish mystics. Ann Lammers, with unpublished letters in hand, thinks the record is in some places worse than people assume and in others better. Maurice Léon, of a Wall Street law firm, wanted him tried at Nuremberg.",
         "cites": [
+          { "s": "schoenl2012", "at": "abstract" },
+          { "s": "burston2025", "at": "abstract" },
           { "s": "freud1914", "at": "p. 35" },
-          { "s": "burston2025", "at": "abstract" }
+          { "s": "lammers2012", "at": "abstract" },
+          { "s": "moriarty2021", "at": "abstract" }
         ]
-      },
-      {
-        "text": "Ann Lammers, with the unpublished letters in hand, came away thinking the record is in some places worse than people assume and in others better.",
-        "cites": [{ "s": "lammers2012", "at": "abstract" }]
       }
     ],
     "question": "What would he have had to do in 1933 for you to call it enough? Would you have done it?",
     "further": [
+      { "s": "sorge2016", "note": "Takes the usual claims, for and against him, one at a time and holds them against the files. In German." },
       { "s": "schoenl2012", "note": "Takes the years 1933 to 1936 apart, which is the only way this question makes sense." },
       { "s": "burston2025", "note": "The strongest case against him among these." }
     ]
@@ -376,21 +386,25 @@
     "grade": "disputed",
     "body": [
       {
-        "text": "A month after Munich the visions began, and he started writing them down in a journal. Three more came in June and early July of 1914. In August came the war. To Jung that proved the visions right: they had been about more than himself.",
+        "text": "A month after Munich Jung was on a train to Schaffhausen. In a tunnel a vision came over him: Europe under a flood. More followed, and he started writing them down in a journal. Three more came in June and early July of 1914. In August came the war. To Jung that proved the visions right: they had been about more than himself.",
         "cites": [
+          { "s": "schaller2019", "at": "pp. 3 and 10" },
           { "s": "zervas2025", "at": "abstract" },
           { "s": "odajnyk2010", "at": "abstract" }
         ]
       },
       {
-        "text": "He was thirty-eight and afraid that he was losing his mind. In Freud’s circle some were sure of it: Freud wrote to colleagues that Jung was “crazy”, and Ernest Jones called him “mentally deranged to a serious extent”. In 1961 R. F. C. Hull, the translator of his Collected Works, read the Red Book, still unpublished, and called it “the work of a lunatic”.",
+        "text": "Until then he had been afraid. “If this means anything, it means that I am hopelessly off”, he remembered thinking. Quentin Schaller shows why he of all people would think so. In his own book of 1912, old mythical images breaking into the mind were a symptom of psychosis.",
+        "cites": [{ "s": "schaller2019", "at": "abstract and p. 11" }]
+      },
+      {
+        "text": "In Freud’s circle some were sure of it. Freud wrote to colleagues that Jung was “crazy”, and Ernest Jones called him “mentally deranged to a serious extent”. In 1961 R. F. C. Hull, the translator of his Collected Works, read the Red Book, still unpublished, and called it “the work of a lunatic”.",
         "cites": [{ "s": "incekara2024", "at": "introduction, quoting the letters and Deirdre Bair’s biography" }]
       },
       {
         "text": "Researchers still don’t agree on what to call it. Lucinda Hill writes of a breakdown that lasted from 1912 to 1916. Fatih Incekara and Jan Dirk Blom went through the published journals. Some of what he reports, above all the hallucinations by day, does fall under psychotic symptoms, they write. But symptoms are not yet a disorder, and they don’t see one here. They see a man with extraordinarily vivid mental images, something for which there was no word at the time.",
         "cites": [
           { "s": "lhill2022", "at": "abstract" },
-          { "s": "ferrell2015", "at": "abstract" },
           { "s": "incekara2024", "at": "sections Hallucinations and Discussion" }
         ]
       }
@@ -398,6 +412,7 @@
     "question": "If an image came to you that strongly, whom would you tell? What would you want that person not to say?",
     "further": [
       { "s": "incekara2024", "note": "Two researchers read his journals for what he saw, heard and sensed, and in what state he was at the time." },
+      { "s": "schaller2019", "note": "Against the legend of the mad genius, which his admirers spread as well." },
       { "s": "odajnyk2010", "note": "How he himself tied the visions to the war." }
     ]
   },
@@ -407,8 +422,11 @@
     "grade": "idea",
     "body": [
       {
-        "text": "Between 1913 and 1916 Jung experimented on himself. He would let himself drop into a fantasy, watch what came, and if a figure in it spoke, he answered. Later he called it active imagination.",
-        "cites": [{ "s": "lopes2024", "at": "abstract" }]
+        "text": "On 12 December 1913 Jung tried something out on himself. “I devised such a boring method by fantasizing that I was digging a hole”, he told a seminar later. Then he fell, past grey rock, into a black cave. That is how he went on in the years that followed. He would let himself drop into a fantasy, watch what came, and if a figure in it spoke, he answered. Later he called it active imagination.",
+        "cites": [
+          { "s": "shamdasani2021", "at": "p. 169" },
+          { "s": "lopes2024", "at": "abstract" }
+        ]
       },
       {
         "text": "In public he gave the theory and kept the diary to himself. Fantasy, he told his Zurich colleagues in 1916, has a bad name because people take it literally. Yet it is “the creative soil for everything that has ever brought development to humanity”.",
@@ -492,16 +510,26 @@
     "grade": "account",
     "body": [
       {
+        "text": "In 1925 Jung told a seminar about a dream from this time: the murder of Siegfried. That was also the name of the son Sabina Spielrein had once imagined having with him, who was to be “the greatest genius”. Nothing we have read says that the one has to do with the other.",
+        "cites": [
+          { "s": "schaller2019", "at": "p. 9" },
+          { "s": "launer2015", "at": "What was their relationship like prior to their affair?" }
+        ]
+      },
+      {
         "text": "In the Red Book Jung finds that he must give up the hero in himself. Sonu Shamdasani and John Beebe don’t read that as a private matter only. By their reading, Jung thought he had had a share in the self-regarding spirit that led up to the war, and meant to answer for it.",
         "cites": [{ "s": "shamdasani2010", "at": "abstract" }]
       },
       {
-        "text": "Then the way goes down. He is led on a journey to Hell, in fantasy, and takes up what he calls the lament of the dead.",
-        "cites": [{ "s": "shamdasani2010", "at": "abstract" }]
+        "text": "Then the way goes down, to Hell, and Hell isn’t what he expected. In one fantasy he has to spend the night in a castle out of a cheap novel. Of all things! He had always despised such books. “Your Hell is made up of all the things that you always ejected from your sanctuary with a curse and a kick of the foot.”",
+        "cites": [{ "s": "shamdasani2021", "at": "p. 170, quoting the Red Book" }]
       }
     ],
     "question": "Which of your victories would you be better off without?",
-    "further": [{ "s": "shamdasani2010", "note": "The conversation in which they work this out." }]
+    "further": [
+      { "s": "shamdasani2021", "note": "Follows him through Hell, with Dante, Swedenborg and Blake for company." },
+      { "s": "shamdasani2010", "note": "The conversation in which they work this out." }
+    ]
   },
   {
     "id": "elijah",
@@ -509,10 +537,11 @@
     "grade": "account",
     "body": [
       {
-        "text": "Two figures from the Bible who never meet there turn up here together: the prophet Elijah, and Salome. Jung talked with both.",
+        "text": "On 21 December 1913 two figures from the Bible turned up who never meet there: the prophet Elijah, and Salome, blind, as his daughter. A serpent was with them. Jung talked with both.",
         "cites": [
-          { "s": "boechat2017", "at": "abstract" },
-          { "s": "boccassini2025", "at": "abstract" }
+          { "s": "shamdasani2021", "at": "p. 168" },
+          { "s": "zervas2019", "at": "p. 62 n. 1" },
+          { "s": "boechat2017", "at": "abstract" }
         ]
       },
       {
@@ -540,12 +569,19 @@
     "grade": "account",
     "body": [
       {
-        "text": "Of all the figures he talked with, this old man became one of the most important. He didn’t come from nowhere. Fabiana Lopes da Silveira shows that Jung remade him from Ovid’s Metamorphoses and Goethe’s Faust, with a good deal of late antique magic, alchemy and Hermetic writing that Jung had been reading.",
-        "cites": [{ "s": "lopes2024", "at": "abstract" }]
+        "text": "This old man first came in January 1914, and became one of the most important of all the figures Jung talked with. He didn’t come from nowhere. Fabiana Lopes da Silveira shows that Jung remade him from Ovid’s Metamorphoses and Goethe’s Faust, with a good deal of late antique magic, alchemy and Hermetic writing that Jung had been reading.",
+        "cites": [
+          { "s": "zervas2019", "at": "p. 68 n. 11" },
+          { "s": "lopes2024", "at": "abstract" }
+        ]
       },
       {
         "text": "On hot summer days in June 1916 he saw and heard Philemon in his garden, in daylight, and talked with him there. Two researchers who went through the journals, Fatih Incekara and Jan Dirk Blom, count this among the hallucinations, not among the vivid mental images that explain a good part of the rest.",
         "cites": [{ "s": "incekara2024", "at": "section Hallucinations" }]
+      },
+      {
+        "text": "The wings and the bull’s horns came later, in a painting of 1919 that is now lost. Some five years after that he got a page of his own in the Red Book, and then, it seems, a wall in the tower at Bollingen.",
+        "cites": [{ "s": "zervas2019", "at": "pp. 63–64" }]
       },
       {
         "text": "From him the line runs on to what Jung later described as the archetype of the wise old man. First came the figure, then the theory.",
@@ -576,7 +612,7 @@
         "cites": [{ "s": "sermons1916", "at": "Sermo I; introduction" }]
       },
       {
-        "text": "Ginny Hill thinks that the weeks around that winter set him the work of the second half of his life: making the Red Book, and founding a community around his psychology. The dead themselves were no strangers to him. In 1899 and 1900 he had sat at a table where dead relatives were said to speak, and then he made it his medical dissertation.",
+        "text": "Ginny Hill thinks that the weeks around that winter set him the work of the second half of his life: making the Red Book, and founding a community around his psychology. The dead were no strangers to him. As a student he had sat at a table where dead relatives were said to speak, and later he made it his medical dissertation.",
         "cites": [
           { "s": "ghill2025", "at": "abstract" },
           { "s": "cp1920", "at": "ch. I, p. 16" },
@@ -610,9 +646,10 @@
       }
     ],
     "since": {
-      "text": "Lucinda Hill finds that he understood his own worst years by the old Greek word for such a journey, nekyia: down to the underworld and back. Whether the story really is the same everywhere is another matter. The hero myth is exactly the example Christian Roesler picks when he says the evidence isn’t there.",
+      "text": "Lucinda Hill finds that he understood his own worst years by the old Greek word for such a journey, nekyia: down to the underworld and back. Around 1910 a friend had read that part of the Odyssey aloud to him, on a sailing boat. Whether the story really is the same everywhere is another matter. The hero myth is exactly the example Christian Roesler picks when he says the evidence isn’t there.",
       "cites": [
         { "s": "lhill2022", "at": "abstract" },
+        { "s": "shamdasani2021", "at": "p. 168" },
         { "s": "roesler2012", "at": "abstract" }
       ]
     },

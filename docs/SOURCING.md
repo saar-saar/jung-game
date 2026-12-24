@@ -12,13 +12,14 @@
 4. Real people never speak invented lines. They are quoted or paraphrased with a source. Only fictional, unnamed characters talk, and they never state facts about Jung, the hospital or psychology.
 5. ● Each source records how it was read:
    - `passages`: the cited passages were read in the source itself. This does not mean the whole book was read.
-   - `abstract`: only the abstract or summary was read. ● It may be paraphrased, never quoted, and only for what the abstract itself says.
+   - `abstract`: only the abstract or summary was read. ● It may be paraphrased, never quoted, and only for what the abstract itself says. Read the whole text if it can be had: an abstract can mislead by what it leaves out.
    - `unopened`: may not be cited. It may be listed under further reading, where the game says that it was not opened.
 
    `access` says whether a reader can open the source for free. It comes from OpenAlex, or from the page itself.
 6. ● Quotations are 40 words at most and written in “curly” quotation marks, which are used for nothing else. `npm run check:quotes` compares them with the source. A text we could only read in German is quoted in German, with our own English beside it, outside the quotation marks.
 7. *Memories, Dreams, Reflections* never counts as independent confirmation of something Jung said elsewhere. Aniela Jaffé compiled and edited it.
-8. Wikipedia is a signpost to sources, never a source.
+8. A quotation taken from an article that quotes it is cited to that article. `docs/PRINT-CHECKS.md` lists them.
+9. Wikipedia is a signpost to sources, never a source.
 
 ## Copyright
 

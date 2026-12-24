@@ -21,7 +21,7 @@ export function openAbout(palette: Palette, startOver: () => void, onClose: () =
     h('p', null, 'A mark floats over anything you haven’t read yet.'),
     h('h3', null, 'What is made up'),
     h('p', null, 'The buildings are not floor plans of the real Burghölzli or of the house in Küsnacht, and what stands on the desks was put there by us. The porter, the nurse, the gardener and everyone else you can talk to are invented, and they never tell you facts. Real people don’t speak in this game. You read what they wrote, or what others wrote about them.'),
-    h('p', null, 'The boathouse and the descent under it are our invention: a set to walk through, not a map of anyone’s mind. Jung described the figures you meet there. How they look is our own drawing, and nothing is copied from the Red Book.'),
+    h('p', null, 'The boathouse and the descent under it are our invention: a set to walk through, not a map of anyone’s mind. Jung described the figures you meet there. How they look is our own drawing, and no picture is copied from the Red Book.'),
     h('p', null, 'Jung wrote about patients, and about people outside Europe, in the language of his time. Quotations keep that language. Where a quotation is in German, the English beside it is our own translation.'),
     h('p', null, 'None of this is medical advice. If something here stirs up more than you want to carry alone, talk to someone you trust or to a doctor.'),
     h('h3', null, 'Sources so far'),

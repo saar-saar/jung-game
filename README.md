@@ -25,7 +25,7 @@ Walk with the arrow keys or WASD, look with Space or Enter, open the notebook wi
 | Command | What it does |
 |---|---|
 | `npm run check` | Sourcing rules, types and unit tests. Includes a search through every position in the descent: everything can be reached and there is nowhere you can get stuck. |
-| `npm run check:quotes` | Downloads the sources and confirms every quotation word for word. Needs the network. |
+| `npm run check:quotes` | Downloads the sources and confirms every quotation word for word. Needs the network and `pdftotext`. |
 | `npm run build` then `npm run test:play` | Plays the built game in a browser (needs Playwright) and saves screenshots in `shots/`. |
 
 ## Where things are
