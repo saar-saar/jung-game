@@ -6,7 +6,7 @@ A walkable world about the life and above all the work of C. G. Jung, from labor
 
 **Playable now:** the Burghölzli in Zurich, with a word-association test you can take yourself and a bed that leads into a house Jung said he dreamt; Küsnacht, with a descent under the boathouse; and Bollingen, with three packets of marriages drawn by lot, to set beside Jung’s astrological experiment. A path along the lake joins them, and a boat. Outside, something sometimes lies on your path, purely by chance; you say whether it means anything, and the game does the sums. The waking world is seen from above in four Game Boy shades, the two dreams from the side in the sixteen colours of an EGA screen.
 **Sound and settings:** a piece of music for each place, water, birds, a fire and footsteps, all worked out in code while you play. You can set the volumes, the text size, the amount of movement and your own keys.
-**Not yet:** it isn’t online anywhere. Before that, the quotation rights need checking.
+**Online:** GitHub Pages serves the `main` branch at https://saar-saar.github.io/jung-game/, once Pages is switched on (Settings, Pages, Source: GitHub Actions). Every push to `main` is checked, built and put online by `.github/workflows/pages.yml`.
 
 ## Run it
 
@@ -19,7 +19,7 @@ npm run dev
 
 `npm run build` writes a single file, `dist/index.html`. It opens straight from disk and makes no network calls.
 
-Walk with the arrow keys or WASD, look with Space or Enter, open the map with M and the notebook with N. The map shows every room with numbered spots, filled in once you’ve read them, and searches everything you’ve read. It also lays everything out along Jung’s life, year by year, and shows with a question mark where a dream begins. There, Space jumps, Enter looks and Escape wakes you up. Every key except Escape can be changed under the settings button, top right. On a phone there is a cross with buttons beside it, held upright or sideways.
+Walk with the arrow keys or WASD, look with Space or Enter, open the map with M and the notebook with N. The map shows every room with numbered spots, filled in once you’ve read them, and searches everything you’ve read. It also lays everything out along Jung’s life, year by year. The two dreams are question marks until you’ve found them. There, Space jumps, Enter looks and Escape wakes you up. Every key except Escape can be changed under the settings button, top right. On a phone there is a cross with buttons beside it, held upright or sideways.
 
 ## Check it
 

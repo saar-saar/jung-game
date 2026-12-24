@@ -7,7 +7,7 @@
       "then": "He hadn’t come to Zurich yet.",
       "body": [
         {
-          "text": "Jung was born in 1875 in Kesswil, a village on Lake Constance. His father was a Protestant pastor, and his mother came from a family of pastors. As a child he felt that he was two people: an ordinary Swiss boy, and somebody else, who might be very old. He studied medicine in Basel and finished in 1900.",
+          "text": "Jung was born on 26 July 1875 in Kesswil, a village on Lake Constance. His father was a Protestant pastor, and his mother came from a family of pastors. As a child he felt that he was two people: an ordinary Swiss boy, and somebody else, who might be very old. He studied medicine in Basel and finished in 1900.",
           "cites": [
             {
               "s": "iaap",
@@ -16,6 +16,10 @@
             {
               "s": "incekara2024",
               "at": "abstract"
+            },
+            {
+              "s": "grafnold2005",
+              "at": "first paragraph"
             }
           ]
         }
@@ -28,7 +32,7 @@
       "then": "He was a doctor at the Burghölzli.",
       "body": [
         {
-          "text": "On 10 December 1900, aged 25, he started at the Burghölzli, the psychiatric hospital of Zurich. Three weeks later it counted 391 patients. He had rooms there as well. The director was Eugen Bleuler. The word test they worked on had given Jung a name in psychiatry by the time he was thirty. In between he spent a winter in Paris, studying with Pierre Janet.",
+          "text": "On 10 December 1900, aged 25, he started at the Burghölzli, the psychiatric hospital of Zurich. Three weeks later it counted 391 patients. He had rooms there as well. The director was Eugen Bleuler. The word test they worked on had given Jung a name in psychiatry by the time he was thirty. In between he spent a winter in Paris, studying with Pierre Janet. In 1903 he married Emma Rauschenbach, whose father manufactured watches.",
           "cites": [
             {
               "s": "huggins2021",
@@ -41,6 +45,10 @@
             {
               "s": "saban2019",
               "at": "p. 73 n. 9"
+            },
+            {
+              "s": "grafnold2005",
+              "at": "first paragraph"
             }
           ]
         }
@@ -132,11 +140,15 @@
       "then": "He had taken over a society of psychotherapists with a German majority.",
       "body": [
         {
-          "text": "In 1933 Jung took over the presidency of a society of psychotherapists that had most of its members in Germany. He gave it up step by step, and was only out of it in July 1940. It is the part of his life that has been argued about most. In the same years he lectured at the technical university in Zurich, from 1933 to 1941, and was made a professor there in 1935.",
+          "text": "In 1933 Jung took over the presidency of a society of psychotherapists that had most of its members in Germany. He gave it up step by step, and was only out of it in July 1940. It is the part of his life that has been argued about most. In the same years he lectured at the technical university in Zurich, from 1933 to 1941. He was given the title of professor there in 1934 or 1935; our sources differ. In 1938 three Indian universities made him an honorary doctor: Calcutta, Benares and Allahabad.",
           "cites": [
             {
               "s": "sorge2016",
               "at": "pp. 9–10, 22 and 100 with n. 247"
+            },
+            {
+              "s": "grafnold2005",
+              "at": "fourth and fifth paragraphs"
             }
           ]
         }

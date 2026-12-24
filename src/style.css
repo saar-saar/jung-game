@@ -178,7 +178,6 @@ input[type='range']:disabled { opacity: .4; cursor: default; }
 .signs i { font-style: normal; }
 .signs .here { background: var(--ink); color: var(--paper); border-color: var(--paper); }
 .signs .here span { color: var(--soft); }
-.signs .unknown { font-size: min(1.5rem, 17px); border-style: dashed; }
 .searching .signs > :not(.hit) { background: var(--soft); }
 .searching .signs > .hit { background: var(--ink); color: var(--paper); }
 .find { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 20px 0 6px; }
@@ -188,7 +187,7 @@ input[type='range']:disabled { opacity: .4; cursor: default; }
 .find button + button { margin-left: -2px; }
 .find [aria-pressed='true'] { background: var(--ink); color: var(--paper); }
 .quiet { color: var(--mid); }
-.findings section, .way { scroll-margin-top: 10px; }
+.findings section { scroll-margin-top: 10px; }
 .about-place { margin-bottom: 1.2em; }
 .from { color: var(--mid); font-size: 1.55rem; }
 .year, .span { font-variant-numeric: lining-nums tabular-nums; }
@@ -205,7 +204,6 @@ input[type='range']:disabled { opacity: .4; cursor: default; }
 .nr.read { color: var(--shade-3); background: var(--shade-0); }
 .plan .nr { position: absolute; transform: translate(-50%, -50%); outline: 2px solid var(--shade-3); }
 .plan .nr.read { cursor: pointer; }
-.plan .nr.ask { cursor: default; border-radius: 50%; }
 .findings ol, .findings ul { margin: 0; padding: 0; list-style: none; }
 .title { display: flex; gap: 11px; align-items: center; width: 100%; min-height: 0; padding: 5px 0; border: 0; background: none; text-align: left; font: 1.9rem/1.3 'Old Standard', serif; }
 .title:hover { background: none; }

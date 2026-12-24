@@ -52,7 +52,8 @@ Of the 65 entries, three rest on abstracts alone: Emma Jung’s desk, in Bolling
 |---|---|---|
 | Diaconis and Mosteller 1989 | The same thing twice | The four causes in their own words, and what exactly they say about synchronicity |
 | Sherry 2010 | The line on Bollingen | As above |
-| IAAP, the page on Jung (free) | His birth and death, Kesswil, his parents, Paris, North America | Read in full, but it has no date and no author. A signed source would be better. The year he married and the journeys to New Mexico and India are missing because we have no source for them. So is his day of birth: we have it only in the title of an obituary (K. W. Bash, *Deutsche Medizinische Wochenschrift* 86, 1961, pp. 1525–1526: 26 July 1875). Two places to look, both free, but closed to programs, so open them yourself: the article on Jung in the Historical Dictionary of Switzerland (hls-dhs-dss.ch), and the obituary in the *British Medical Journal*, June 1961, pp. 1766–1767 (PubMed Central, PMC1954356). |
+| IAAP, the page on Jung (free) | His death, Kesswil, his parents, Paris, North America | Read in full, but it has no date and no author. A signed source would be better. |
+| Graf-Nold 2005 (free, in German) | Birth, marriage, professorship, honorary doctorates | Closed to programs. We read it in a copy made by hand. It mentions three Indian honorary doctorates in 1938, not a journey, so the game doesn’t say that he went. The journey to New Mexico is missing for the same reason. It dates the professor’s title at the ETH from 1934; Sorge 2016, p. 22, says 1935. The game gives both. The obituary in the *British Medical Journal*, June 1961, pp. 1766–1767 (free, PubMed Central, PMC1954356), may say more. |
 
 ### The dreamt house
 
@@ -109,4 +110,15 @@ The German translations are ours. Have someone who reads German well go over the
 ## Links
 Every DOI was looked up in the DOI register. Two sources have none and still link to a Consensus record: Walker 2005 and L. Hill 2022. The Seven Sermons link to a copy at the Internet Archive; its label “public domain” is not something to rely on.
 
-Not opened from the build machine: the publishers’ own pages, PubMed Central, the Library of Congress and the Küsnacht museum. The Journal of Jungian Scholarly Studies asks for a check that you are human. Click each of these once before release.
+On 24 December 2026 all 118 links were tried again. 106 answered: the page itself, or for a DOI its entry in the register. That says nothing about what the publisher shows behind it. The other twelve have to be clicked by hand, because the site turns programs away or could not be reached from the build machine:
+
+- PubMed Central: Maatz 2015, Bennet 1973
+- Europe PMC: Unterrainer 2025
+- UCL: Shamdasani 2015
+- Bangor University: Gledhill 2024
+- Cardiff University: Jones 2007
+- PhilPapers: Călian 2010
+- Library of Congress: the Red Book exhibition
+- Consensus: Walker 2005, L. Hill 2022
+- Historical Dictionary of Switzerland: Graf-Nold 2005 (the address was copied from the page)
+- Wikipedia, on Maud Oakes (too many requests at the time)

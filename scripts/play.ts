@@ -338,8 +338,8 @@ async function findBack() {
   await page.keyboard.press('m');
   check((await page.locator('.room .title').count()) === 3, 'map: lists the three pages read');
   const dreamt = LEVELS.find((l) => l.id === 'dream')!.placed.filter((m) => m.thing.kind === 'entry').length;
-  check((await page.locator('.plan .nr:not(.ask)').count()) === entries.length - dreamt, 'map: every page has its number on a plan, except in the dream not yet dreamt');
-  check((await page.locator('.plan .nr.read:not(.ask)').count()) === 3, 'map: three numbers are filled in');
+  check((await page.locator('.plan .nr').count()) === entries.length - dreamt, 'map: every page has its number on a plan, except in the dream not yet dreamt');
+  check((await page.locator('.plan .nr.read').count()) === 3, 'map: three numbers are filled in');
   check((await page.locator('#area-below').count()) === 1, 'map: shows the descent to someone who has read something there');
   check((await page.locator('.you').count()) === 1, 'map: shows where you are');
   check((await page.locator('details').count()) === 0, 'map: keeps no conversation that was not finished');
@@ -479,7 +479,7 @@ async function onThePath() {
   }
 }
 
-/** The map on every shape of screen, his life year by year, and how it says where a dream begins. */
+/** The map on every shape of screen, his life year by year, and nothing given away about dreams not found yet. */
 async function lakeAndLife() {
   const shapes = { desktop: wide, 'iphone-13': devices['iPhone 13'], 'iphone-se': devices['iPhone SE'], sideways: devices['iPhone 13 landscape'], tablet: devices['iPad Mini'] };
   await Promise.all(Object.entries(shapes).flatMap(([name, options]) => [[], LEVELS.map((l) => l.id)].map(async (down) => {
@@ -508,11 +508,7 @@ async function lakeAndLife() {
     check(!clash.length, `map, ${name}${down.length ? '' : ', nothing dreamt'}: ${clash.join('; ')}`);
     check(await fits(page), `map, ${name}: fits its width`);
     await page.screenshot({ path: shot(`lake-${name}${down.length ? '' : '-new'}`) });
-    if (!down.length) {
-      await page.locator('.unknown').first().click();
-      const seen = await page.evaluate(() => { const b = document.querySelector('.ask')!.getBoundingClientRect(); return b.width > 0 && document.querySelectorAll('.ask').length === 2; });
-      check(seen, `map, ${name}: a question mark on the plan shows where a dream begins`);
-    }
+    check((await page.locator('.signs button').count()) === 4 + down.length, `map, ${name}: a dream nobody has found has no name yet`);
     await page.context().close();
   })));
 

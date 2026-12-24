@@ -40,7 +40,8 @@ export function openAbout(palette: Palette, settings: Settings, hasKeys: boolean
     h('p', null, 'None of this is medical advice. If something here stirs up more than you want to carry alone, talk to someone you trust or to a doctor.'),
     h('h3', null, 'Sources so far'),
     h('ul', { class: 'sources' }, Object.values(sources).sort((a, b) => a.author.localeCompare(b.author) || a.year - b.year).map((s) => h('li', null, sourceLine(s), checkedLine(s)))),
-    h('p', null, 'Seeweg has no connection with the Jung family, the Foundation of the Works of C.G. Jung or any institute. Jung’s writings are quoted briefly, for comment. The older texts linked here are in the public domain in the United States but may still be protected where you live.'),
+    h('p', null, 'Seeweg has no connection with the Jung family, the Foundation of the Works of C.G. Jung or any institute. Whatever is in copyright is quoted briefly, for comment, with its author and its place. The older texts linked here are in the public domain in the United States but may still be protected where you live.'),
+    h('p', null, 'The letters are Old Standard, by the Old Standard Project Authors, and Pixelify Sans, by the Pixelify Sans Project Authors. Both may be passed on under the ', h('a', { href: 'https://scripts.sil.org/OFL', target: '_blank', rel: 'noopener noreferrer' }, 'SIL Open Font License'), '.'),
     h('div', { class: 'actions' }, again),
   ], onClose);
 }

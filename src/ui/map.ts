@@ -66,7 +66,7 @@ export function openMap(view: MapView, known: Known, palette: Palette, touch: bo
     view.query = field.value = '';
     view.order = 'place';
     show();
-    document.getElementById(id)?.scrollIntoView({ block: id.startsWith('down-') ? 'center' : 'start' });
+    document.getElementById(id)?.scrollIntoView({ block: 'start' });
   };
   const hereId = hereArea?.id;
   const spot = (id: string) => ['left', 'top'].map((side, i) => `--${side}:${(LYING.signs[id][i] / [LYING.w, LYING.h][i]) * 100}%;--${side}-up:${(STANDING.signs[id][i] / [STANDING.w, STANDING.h][i]) * 100}%`).join(';');
@@ -75,11 +75,8 @@ export function openMap(view: MapView, known: Known, palette: Palette, touch: bo
     return [a.id, h('button', { type: 'button', class: a.id === hereId ? 'here' : '', style: spot(a.id), onclick: () => goTo(`area-${a.id}`) },
       h('b', null, short(a)), a.id === hereId ? h('span', null, 'You are here') : what && h('span', null, what, when && h('i', null, `, ${when}`)))];
   }));
-  // A dream nobody has had yet shows as a question mark. It leads to the place where it begins, which says in which room.
-  const unknown = LEVELS.filter((l) => !known.down.includes(l.id)).map((l) => {
-    const above = AREAS.find((a) => a.rooms.some((r) => r.down?.to === l.id))!;
-    return h('button', { type: 'button', class: 'unknown', style: spot(l.id), 'aria-label': `Somewhere you haven’t been, by way of ${short(above)}`, onclick: () => goTo(`down-${l.id}`) }, 'How do I get there?');
-  });
+  // A dream nobody has had yet shows as a question mark, and nothing more. How to get there is for the visitor to find out.
+  const unknown = LEVELS.some((l) => !known.down.includes(l.id)) && h('p', { class: 'hidden' }, 'There are places you haven’t found yet.');
   const drawings = [LYING, STANDING].map((d, i) => {
     const canvas = lakeMap(d, known.here.map in d.you ? known.here.map : hereId, known.down).toCanvas(LAKE_COLOURS);
     canvas.className = i ? 'standing' : 'lying';
@@ -87,7 +84,7 @@ export function openMap(view: MapView, known: Known, palette: Palette, touch: bo
     return canvas;
   });
   const lake = h('div', { class: 'lake', style: `--shape:${LYING.w / LYING.h};--shape-up:${STANDING.w / STANDING.h}` },
-    h('div', { class: 'picture' }, drawings, h('div', { class: 'signs' }, [...signs.values()], unknown)));
+    h('div', { class: 'picture' }, drawings, h('div', { class: 'signs' }, [...signs.values()])), unknown);
 
   /* ---- place by place ---- */
   const roomBlock = (area: Area, room: Room) => {
@@ -99,8 +96,6 @@ export function openMap(view: MapView, known: Known, palette: Palette, touch: bo
       style: `left:${((s.x + 0.5) / cols) * 100}%;top:${((s.y + 0.5) / rows) * 100}%`,
       onclick: has.has(s.key) && (() => go(s.key)),
     }, String(i + 1)));
-    const way = room.down && !known.down.includes(room.down.to) ? room.down : undefined;
-    if (way) spots.push(h('span', { class: 'nr read ask', style: `left:${((way.x + 0.5) / cols) * 100}%;top:${((way.y + 0.5) / rows) * 100}%` }, '?'));
     const missing = room.entries.flatMap((s, i) => (has.has(s.key) ? [] : [i + 1]));
     const asides = room.asides.filter((s) => has.has(s.key)).map((s) => WHERE.get(s.key)!);
     return h('div', { class: 'room' },
@@ -111,7 +106,7 @@ export function openMap(view: MapView, known: Known, palette: Palette, touch: bo
           ? [h('li', null, h('button', { type: 'button', class: 'title', 'data-id': s.key, onclick: () => go(s.key) }, h('span', { class: 'nr read' }, String(i + 1)), h('span', null, entries.get(s.key)!.title), mark(s.key)))]
           : []))),
         missing.length > 0 && h('p', { class: 'quiet' }, `Not read yet: ${andList(missing)}`),
-        way && h('p', { class: 'quiet way', id: `down-${way.to}` }, 'The question mark leads somewhere you haven’t been.'),
+        room.down && !known.down.includes(room.down) && h('p', { class: 'quiet way' }, 'Something in here leads somewhere you haven’t been.'),
         asides.length > 0 && h('details', null, h('summary', null, 'Heard and noticed here'), asides.map((w) => h('p', null, speaker(w) && h('b', null, `${speaker(w)}: `), linesOf(w))))));
   };
   const byPlace = () => areas.map((a) => h('section', { id: `area-${a.id}` }, h('h3', null, a.name), h('div', { class: 'about-place' }, cited(life.places[a.id].body)), a.rooms.map((r) => roomBlock(a, r))));

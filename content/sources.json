@@ -1331,5 +1331,16 @@
     "textUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11125470/fullTextXML",
     "checked": "passages",
     "checkedOn": "2026-12-24"
+  },
+  "grafnold2005": {
+    "author": "Angela Graf-Nold",
+    "title": "Jung, Carl Gustav",
+    "detail": "Historisches Lexikon der Schweiz (HLS), version of 2005, edited 2 October 2014. In German",
+    "year": 2005,
+    "url": "https://hls-dhs-dss.ch/de/articles/014425/2014-10-02/",
+    "where": "Historical Dictionary of Switzerland",
+    "access": "free",
+    "checked": "passages",
+    "checkedOn": "2026-12-24"
   }
 }
