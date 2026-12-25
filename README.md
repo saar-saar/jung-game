@@ -1,6 +1,6 @@
 # Seeweg
 
-A walkable world about the life and above all the work of C. G. Jung, from laboratory science to the mystical. You wander; there is nothing to win. Every claim has a source you can open, and a mark that shows what kind of claim it is.
+A walkable world about the life and above all the work of C. G. Jung, from laboratory science to the mystical. You wander; there is nothing to win. Each page lists where it comes from, and carries a mark that shows what kind of claim it is.
 
 In German a *Seeweg* is the way by sea, and a *See* is also a lake. Here it’s the path along Lake Zurich, and the way down into the dreams.
 
@@ -17,7 +17,7 @@ npm install
 npm run dev
 ```
 
-`npm run build` writes a single file, `dist/index.html`. It opens straight from disk and makes no network calls.
+`npm run build` puts the whole game in one file, `dist/index.html`. It opens straight from disk and makes no network calls. The picture beside it, `share.png`, is what people see when somebody shares the link.
 
 Walk with the arrow keys or WASD, look with Space or Enter, open the map with M and the notebook with N. The map shows every room with numbered spots, filled in once you’ve read them, and searches everything you’ve read. It also lays everything out along Jung’s life, year by year. The three dreams are question marks until you’ve found them. There, Space jumps, Enter looks and Escape wakes you up. Every key except Escape can be changed under the settings button, top right. On a phone there is a cross with buttons beside it, held upright or sideways.
 
